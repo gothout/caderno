@@ -1,0 +1,3 @@
+[
+  "| Variável | Padrão | O que define |\n| --- | --- | --- |\n| `FEATURE_STORE` | `database` quando há `DATABASE_URL`. Caso contrário, `memory`. | Se as escolhas ficam no banco ou só na memória. |\n| `DB_FEATURE_CONNECTION` | Conexão padrão do banco. | Uma das [conexões disponíveis](database.md#using-more-than-one-database) em `cfg.Database.Connections`. |\n| `DB_FEATURE_TABLE` | `features` | Tabela usada pelo store `database`. |"
+]

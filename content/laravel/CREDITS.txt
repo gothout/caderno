@@ -1,0 +1,7 @@
+Laravel Go em português brasileiro
+
+O curso começa com cinco aulas próprias sobre arquitetura. A partir de Instalação, os 63 capítulos acompanham a documentação de Laravel Holdings Inc. na linha main, em desenvolvimento, consultada em 16 de dezembro de 2026.
+https://github.com/laravel/go-framework/tree/4eaacc945af8d240f2fb3a599e0d3486b3c65fe1/docs
+https://github.com/laravel/go-framework/blob/0.x/LICENSE.md
+
+Esta edição independente reconta as seções em português brasileiro com linguagem de estudo. O texto foi escrito a partir dos assuntos e exemplos da documentação, com explicações próprias, perguntas e condensação de trechos. As seções e os exemplos de código acompanham a versão indicada. Um rascunho inicial de tradução automática foi substituído na preparação das aulas. A revisão desta edição não é oficial. Confira as diferenças entre a fonte de cada capítulo e a versão que você usa. Os créditos e a licença deste diretório também acompanham a adaptação em áudio.

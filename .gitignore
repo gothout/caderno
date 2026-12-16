@@ -1,0 +1,14 @@
+node_modules/
+dist/
+public/audio/
+public/biblioteca/
+.taste-skill/
+.env*
+*.log
+.cache/
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+src/catalog.json
+public/marcas/

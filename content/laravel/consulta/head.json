@@ -1,0 +1,3 @@
+[
+  "| Verificação | O que o teste espera encontrar |\n| --- | --- |\n| `AssertTitle(text)` | Uma única tag `<title>` com esse texto. |\n| `AssertMeta(name, content)` | Uma tag `<meta>` com esse `name` ou `property` e o conteúdo indicado. |\n| `AssertMetaMissing(name)` | Nenhuma tag `<meta>` com esse `name` ou `property`. |\n| `AssertLink(rel, href)` | Uma tag `<link>` com essa relação e esse endereço. |"
+]

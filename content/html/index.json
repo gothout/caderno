@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "primeira-pagina",
+    "title": "Do arquivo à primeira página",
+    "group": "Primeiras páginas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+  },
+  {
+    "slug": "estrutura",
+    "title": "Cabeçalho, navegação e conteúdo",
+    "group": "Primeiras páginas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/main"
+  },
+  {
+    "slug": "texto",
+    "title": "Títulos, listas e significado",
+    "group": "Primeiras páginas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/ol"
+  },
+  {
+    "slug": "links",
+    "title": "Links, caminhos e fragmentos",
+    "group": "Primeiras páginas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/a"
+  },
+  {
+    "slug": "imagens",
+    "title": "Imagens em telas diferentes",
+    "group": "Conteúdo e acessibilidade",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/img"
+  },
+  {
+    "slug": "midia",
+    "title": "Áudio, vídeo e transcrições",
+    "group": "Conteúdo e acessibilidade",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/audio"
+  },
+  {
+    "slug": "tabelas",
+    "title": "Tabelas que fazem sentido",
+    "group": "Conteúdo e acessibilidade",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/table"
+  },
+  {
+    "slug": "formularios",
+    "title": "Formulários e envio de dados",
+    "group": "Conteúdo e acessibilidade",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form"
+  },
+  {
+    "slug": "validacao",
+    "title": "Validação e mensagens de ajuda",
+    "group": "Conteúdo e acessibilidade",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/input"
+  },
+  {
+    "slug": "interacao",
+    "title": "Teclado e controles nativos",
+    "group": "Uma página para estudar",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/details"
+  },
+  {
+    "slug": "metadados",
+    "title": "Metadados e carregamento de arquivos",
+    "group": "Uma página para estudar",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/meta"
+  },
+  {
+    "slug": "estante",
+    "title": "Projeto de uma estante de aulas",
+    "group": "Uma página para estudar",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/article"
+  }
+]

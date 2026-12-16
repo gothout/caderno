@@ -1,0 +1,16 @@
+# Capa da área de estudo
+
+A ilustração em `public/refugio.png` foi gerada com a ferramenta integrada ImageGen. O texto utilizado foi o seguinte.
+
+Ultra wide 3:1 panoramic, full bleed original hand-crafted 16-bit pixel art landscape illustration as banner art for a calm programmer's study app. Pure artwork, no letters, no words, no interface, no border. Cinematic twilight in a remote pine forest overlooking a tranquil winding lake, glowing reflections, atmospheric layers of blue mountains, deep navy indigo sky with many tiny sharp pixel stars and two wispy blue clouds. A luminous pale yellow crescent moon in the upper middle right. On the RIGHT THIRD a beautiful small wooden A-frame cabin on a pine covered promontory, roof, amber lit big triangular study window, a chimney with gentle smoke, cozy golden glowing pixels on the ground, evergreen silhouettes framing the right. Strong azure blues, cyan-blue light on the horizon and a narrow line of soft peach-pink evening light, rich navy shadows, restrained amber as contrast. High-grade indie pixel art with visible precise crisp square pixels, lovely details, peaceful, slightly nostalgic. Wide establishing shot. COMPOSITION IMPORTANT: all the action is on the right, centered near x=75% y=54%. Keep the entire LEFT 40% very dark navy negative space with just faint silhouetted pines and quiet sky for overlaying text later. Keep cabin including roof and moon away from top and bottom edges, fully visible in the center 65 percent of image height. No lettering or typography.
+
+A arte das seis trilhas em `public/trilhas.png` também foi gerada com a ferramenta integrada ImageGen.
+
+Create a single 3:2 rectangular full bleed pixel-art sprite sheet, with EXACTLY a 3-column by 2-row grid of SIX equal SQUARE full bleed pixel illustrations edge to edge. No gutters, lines, borders, frames, text, symbols, words, logos or UI. Edges are strictly 33.33% and 66.66% horizontal and 50% vertical. Six distinct tiny night time scenes, a set for a developer's learning dashboard. Each tile has a pure dark near black blue (#101722) sky backdrop to its top and left, with the colorful pixel art vignette in the center and right portion. A cohesive high-quality, detailed but restrained hand-placed chunky 16-bit pixel art style, very limited colors per tile, square pixel edges, pinprick stars, depth, atmospheric, dark and calm. Each tile should look like an independent scene, no blending between tiles. Strict assignment:
+TOP LEFT SQUARE: Fire-red japanese torii gate, a red sun behind, dark red maples and dark hillside.
+TOP MIDDLE SQUARE: cyan snow-capped alpine mountain, small cyan moon, silhouetted spruces.
+TOP RIGHT SQUARE: warm orange city skyline with amber windows and a tall radio antenna on a rooftop, orange horizon.
+BOTTOM LEFT SQUARE: sapphire blue floating rocky island with a glowing blue waterfall in a blue night sky, drifting clouds.
+BOTTOM MIDDLE SQUARE: golden yellow ringed planet hovering over dark rocky alien terrain, ochre-yellow stars, yellow horizon.
+BOTTOM RIGHT SQUARE: luminous emerald-green pine forest in mist with a small pine fire lookout tower, glow of green northern lights.
+Maintain a dark sky across the top of EACH tile. No typography.

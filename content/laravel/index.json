@@ -1,0 +1,410 @@
+[
+  {
+    "slug": "arquitetura",
+    "title": "Como o Laravel Go funciona",
+    "group": "Excursão pela arquitetura",
+    "source": "https://laravel.com/go/docs/main/lifecycle"
+  },
+  {
+    "slug": "projeto",
+    "title": "Por dentro das pastas",
+    "group": "Excursão pela arquitetura",
+    "source": "https://laravel.com/go/docs/main/structure"
+  },
+  {
+    "slug": "requisicao",
+    "title": "Da rota ao banco de dados",
+    "group": "Excursão pela arquitetura",
+    "source": "https://laravel.com/go/docs/main/handlers"
+  },
+  {
+    "slug": "interface",
+    "title": "Do servidor à tela",
+    "group": "Excursão pela arquitetura",
+    "source": "https://laravel.com/go/docs/main/inertia"
+  },
+  {
+    "slug": "bastidores",
+    "title": "O que acontece em segundo plano",
+    "group": "Excursão pela arquitetura",
+    "source": "https://laravel.com/go/docs/main/queues"
+  },
+  {
+    "slug": "installation",
+    "title": "Instalação",
+    "group": "Primeiros passos",
+    "source": "https://laravel.com/go/docs/main/installation"
+  },
+  {
+    "slug": "configuration",
+    "title": "Configuração",
+    "group": "Primeiros passos",
+    "source": "https://laravel.com/go/docs/main/configuration"
+  },
+  {
+    "slug": "structure",
+    "title": "Estrutura de diretórios",
+    "group": "Primeiros passos",
+    "source": "https://laravel.com/go/docs/main/structure"
+  },
+  {
+    "slug": "deployment",
+    "title": "Implantação",
+    "group": "Primeiros passos",
+    "source": "https://laravel.com/go/docs/main/deployment"
+  },
+  {
+    "slug": "lifecycle",
+    "title": "Ciclo de vida da requisição",
+    "group": "Arquitetura",
+    "source": "https://laravel.com/go/docs/main/lifecycle"
+  },
+  {
+    "slug": "context",
+    "title": "O contexto",
+    "group": "Arquitetura",
+    "source": "https://laravel.com/go/docs/main/context"
+  },
+  {
+    "slug": "routing",
+    "title": "Rotas",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/routing"
+  },
+  {
+    "slug": "handlers",
+    "title": "Handlers",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/handlers"
+  },
+  {
+    "slug": "middleware",
+    "title": "Middleware",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/middleware"
+  },
+  {
+    "slug": "requests",
+    "title": "Requisições",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/requests"
+  },
+  {
+    "slug": "validation",
+    "title": "Validação",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/validation"
+  },
+  {
+    "slug": "responses",
+    "title": "Respostas",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/responses"
+  },
+  {
+    "slug": "urls",
+    "title": "Geração de URLs",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/urls"
+  },
+  {
+    "slug": "session",
+    "title": "Sessão",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/session"
+  },
+  {
+    "slug": "cookies",
+    "title": "Cookies",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/cookies"
+  },
+  {
+    "slug": "csrf",
+    "title": "Proteção contra CSRF",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/csrf"
+  },
+  {
+    "slug": "errors",
+    "title": "Tratamento de erros",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/errors"
+  },
+  {
+    "slug": "logging",
+    "title": "Registro de logs",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/logging"
+  },
+  {
+    "slug": "tracing",
+    "title": "Rastreamento",
+    "group": "Fundamentos",
+    "source": "https://laravel.com/go/docs/main/tracing"
+  },
+  {
+    "slug": "inertia",
+    "title": "Inertia com React, Vue ou Svelte",
+    "group": "Front-end",
+    "source": "https://laravel.com/go/docs/main/inertia"
+  },
+  {
+    "slug": "views",
+    "title": "Views",
+    "group": "Front-end",
+    "source": "https://laravel.com/go/docs/main/views"
+  },
+  {
+    "slug": "templates",
+    "title": "Templates",
+    "group": "Front-end",
+    "source": "https://laravel.com/go/docs/main/templates"
+  },
+  {
+    "slug": "head",
+    "title": "Metadados da página",
+    "group": "Front-end",
+    "source": "https://laravel.com/go/docs/main/head"
+  },
+  {
+    "slug": "vite",
+    "title": "Compilação com Vite",
+    "group": "Front-end",
+    "source": "https://laravel.com/go/docs/main/vite"
+  },
+  {
+    "slug": "broadcasting",
+    "title": "Transmissão de eventos",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/broadcasting"
+  },
+  {
+    "slug": "cache",
+    "title": "Cache",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/cache"
+  },
+  {
+    "slug": "tasks",
+    "title": "Concorrência e tarefas",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/tasks"
+  },
+  {
+    "slug": "console",
+    "title": "Console",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/console"
+  },
+  {
+    "slug": "events",
+    "title": "Eventos",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/events"
+  },
+  {
+    "slug": "feature-flags",
+    "title": "Feature flags",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/feature-flags"
+  },
+  {
+    "slug": "filesystem",
+    "title": "Armazenamento de arquivos",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/filesystem"
+  },
+  {
+    "slug": "http-client",
+    "title": "Cliente HTTP",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/http-client"
+  },
+  {
+    "slug": "packages",
+    "title": "Desenvolvimento de pacotes",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/packages"
+  },
+  {
+    "slug": "processes",
+    "title": "Processos",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/processes"
+  },
+  {
+    "slug": "queues",
+    "title": "Filas",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/queues"
+  },
+  {
+    "slug": "rate-limiting",
+    "title": "Limitação de requisições",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/rate-limiting"
+  },
+  {
+    "slug": "scheduling",
+    "title": "Agendamento de tarefas",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/scheduling"
+  },
+  {
+    "slug": "workflows",
+    "title": "Fluxos de trabalho",
+    "group": "Recursos avançados",
+    "source": "https://laravel.com/go/docs/main/workflows"
+  },
+  {
+    "slug": "database",
+    "title": "Introdução ao banco de dados",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/database"
+  },
+  {
+    "slug": "queries",
+    "title": "Construtor de consultas",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/queries"
+  },
+  {
+    "slug": "pagination",
+    "title": "Paginação",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/pagination"
+  },
+  {
+    "slug": "schema",
+    "title": "Construtor de esquemas",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/schema"
+  },
+  {
+    "slug": "migrations",
+    "title": "Migrações",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/migrations"
+  },
+  {
+    "slug": "seeding",
+    "title": "Carga inicial de dados",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/seeding"
+  },
+  {
+    "slug": "redis",
+    "title": "Redis",
+    "group": "Banco de dados",
+    "source": "https://laravel.com/go/docs/main/redis"
+  },
+  {
+    "slug": "models",
+    "title": "Introdução aos modelos",
+    "group": "Modelos",
+    "source": "https://laravel.com/go/docs/main/models"
+  },
+  {
+    "slug": "model-relationships",
+    "title": "Relacionamentos",
+    "group": "Modelos",
+    "source": "https://laravel.com/go/docs/main/model-relationships"
+  },
+  {
+    "slug": "factories",
+    "title": "Fábricas de modelos",
+    "group": "Modelos",
+    "source": "https://laravel.com/go/docs/main/factories"
+  },
+  {
+    "slug": "authentication",
+    "title": "Autenticação",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/authentication"
+  },
+  {
+    "slug": "authorization",
+    "title": "Autorização",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/authorization"
+  },
+  {
+    "slug": "verification",
+    "title": "Verificação de e-mail",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/verification"
+  },
+  {
+    "slug": "encryption",
+    "title": "Criptografia",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/encryption"
+  },
+  {
+    "slug": "hashing",
+    "title": "Hashing",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/hashing"
+  },
+  {
+    "slug": "passwords",
+    "title": "Redefinição de senhas",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/passwords"
+  },
+  {
+    "slug": "social-login",
+    "title": "Login com redes sociais",
+    "group": "Segurança",
+    "source": "https://laravel.com/go/docs/main/social-login"
+  },
+  {
+    "slug": "mail",
+    "title": "E-mail",
+    "group": "Comunicação",
+    "source": "https://laravel.com/go/docs/main/mail"
+  },
+  {
+    "slug": "notifications",
+    "title": "Notificações",
+    "group": "Comunicação",
+    "source": "https://laravel.com/go/docs/main/notifications"
+  },
+  {
+    "slug": "slack",
+    "title": "Slack",
+    "group": "Comunicação",
+    "source": "https://laravel.com/go/docs/main/slack"
+  },
+  {
+    "slug": "sms",
+    "title": "SMS",
+    "group": "Comunicação",
+    "source": "https://laravel.com/go/docs/main/sms"
+  },
+  {
+    "slug": "time",
+    "title": "Datas e horários",
+    "group": "Utilitários",
+    "source": "https://laravel.com/go/docs/main/time"
+  },
+  {
+    "slug": "lottery",
+    "title": "Sorteios",
+    "group": "Utilitários",
+    "source": "https://laravel.com/go/docs/main/lottery"
+  },
+  {
+    "slug": "strings",
+    "title": "Strings e números",
+    "group": "Utilitários",
+    "source": "https://laravel.com/go/docs/main/strings"
+  },
+  {
+    "slug": "testing",
+    "title": "Testes",
+    "group": "Testes",
+    "source": "https://laravel.com/go/docs/main/testing"
+  }
+]

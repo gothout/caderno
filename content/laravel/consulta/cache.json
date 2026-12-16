@@ -1,0 +1,3 @@
+[
+  "| Store | Onde os dados ficam |\n| --- | --- |\n| `memory` | Na memória do processo, até ele encerrar. Cada processo tem a própria cópia. É a opção padrão. |\n| `database` | Em uma [tabela compartilhada](#the-database-store) pelos servidores. |\n| `redis` | Em um [servidor Redis](#the-redis-store) acessível a todas as instâncias. |\n| `failover` | No primeiro [store da lista](#the-failover-store) que funcionar. |\n| `discard` | Em lugar nenhum. Toda leitura se comporta como se o valor estivesse ausente. |"
+]

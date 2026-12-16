@@ -1,0 +1,3 @@
+[
+  "| Campo ou método | O que você obtém |\n| --- | --- |\n| `r.Root()` | Protocolo e host, como `https://example.com`. |\n| `r.FullURL()` | Endereço completo, com os parâmetros de consulta. |\n| `r.Host` | Host com a porta, quando ela aparece na URL. |\n| `r.Hostname()` | Host sem a porta. |\n| `r.IsSecure()` | Indicação de que o pedido chegou por HTTPS. |\n| `r.IP()` | Endereço IP do cliente, como `203.0.113.5`. |"
+]

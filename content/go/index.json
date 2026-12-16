@@ -1,0 +1,494 @@
+[
+  {
+    "slug": "instalacao",
+    "title": "Instalação e ambiente de trabalho",
+    "group": "Primeiros passos",
+    "source": "https://go.dev/doc/install"
+  },
+  {
+    "slug": "getting-started",
+    "title": "Seu primeiro programa em Go",
+    "group": "Primeiros passos",
+    "source": "https://go.dev/doc/tutorial/getting-started"
+  },
+  {
+    "slug": "rota",
+    "title": "Do editor à execução",
+    "group": "Primeiros passos",
+    "source": "https://go.dev/learn/"
+  },
+  {
+    "slug": "tour-pacotes",
+    "title": "Pacotes, funções e retornos",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/basics/1"
+  },
+  {
+    "slug": "tour-variaveis",
+    "title": "Variáveis, tipos e constantes",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/basics/8"
+  },
+  {
+    "slug": "tour-condicoes",
+    "title": "Laços, condições e raiz quadrada",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/flowcontrol/1"
+  },
+  {
+    "slug": "tour-switch",
+    "title": "Switch e chamadas adiadas",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/flowcontrol/9"
+  },
+  {
+    "slug": "tour-ponteiros",
+    "title": "Ponteiros, estruturas e arrays",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/moretypes/1"
+  },
+  {
+    "slug": "tour-slices",
+    "title": "Slices, capacidade e range",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/moretypes/7"
+  },
+  {
+    "slug": "tour-mapas",
+    "title": "Maps, funções e closures",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/moretypes/19"
+  },
+  {
+    "slug": "tour-metodos",
+    "title": "Métodos e receptores",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/methods/1"
+  },
+  {
+    "slug": "tour-interfaces",
+    "title": "Interfaces, tipos e valores nulos",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/methods/9"
+  },
+  {
+    "slug": "tour-erros",
+    "title": "Erros, leitores e imagens",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/methods/17"
+  },
+  {
+    "slug": "tour-genericos",
+    "title": "Parâmetros de tipo e genéricos",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/generics/1"
+  },
+  {
+    "slug": "tour-canais",
+    "title": "Goroutines, canais e select",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/concurrency/1"
+  },
+  {
+    "slug": "tour-mutex",
+    "title": "Árvores, exclusão mútua e coleta concorrente",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/concurrency/7"
+  },
+  {
+    "slug": "respostas-tour",
+    "title": "Soluções dos exercícios do Tour",
+    "group": "Tour da linguagem",
+    "source": "https://go.dev/tour/list"
+  },
+  {
+    "slug": "create-module",
+    "title": "Crie uma biblioteca",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/create-module"
+  },
+  {
+    "slug": "call-module-code",
+    "title": "Importe seu código em outro módulo",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/call-module-code"
+  },
+  {
+    "slug": "handle-errors",
+    "title": "Retorne e trate erros",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/handle-errors"
+  },
+  {
+    "slug": "random-greeting",
+    "title": "Escolha uma saudação aleatória",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/random-greeting"
+  },
+  {
+    "slug": "greetings-multiple-people",
+    "title": "Crie saudações para várias pessoas",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/greetings-multiple-people"
+  },
+  {
+    "slug": "add-a-test",
+    "title": "Escreva e rode um teste",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/add-a-test"
+  },
+  {
+    "slug": "compile-install",
+    "title": "Compile e instale a aplicação",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/compile-install"
+  },
+  {
+    "slug": "module-conclusion",
+    "title": "Revisão do projeto de saudações",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/tutorial/module-conclusion"
+  },
+  {
+    "slug": "code",
+    "title": "Organização do código em Go",
+    "group": "Seu primeiro módulo",
+    "source": "https://go.dev/doc/code"
+  },
+  {
+    "slug": "workspaces",
+    "title": "Projetos com vários módulos",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/workspaces"
+  },
+  {
+    "slug": "generics",
+    "title": "Funções e restrições genéricas",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/generics"
+  },
+  {
+    "slug": "json",
+    "title": "Leitura e escrita de JSON",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/json"
+  },
+  {
+    "slug": "database-access",
+    "title": "Banco de dados relacional com Go",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/database-access"
+  },
+  {
+    "slug": "transacoes",
+    "title": "Transações, contexto e conexões",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/database/index"
+  },
+  {
+    "slug": "web-service-gin",
+    "title": "API REST com Go e Gin",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/web-service-gin"
+  },
+  {
+    "slug": "fuzz",
+    "title": "Testes com entradas geradas por fuzzing",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/fuzz"
+  },
+  {
+    "slug": "govulncheck",
+    "title": "Correção de dependências com govulncheck",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/govulncheck"
+  },
+  {
+    "slug": "govulncheck-ide",
+    "title": "Verificações de segurança no VS Code",
+    "group": "Ferramentas e aplicações",
+    "source": "https://go.dev/doc/tutorial/govulncheck-ide"
+  },
+  {
+    "slug": "concorrencia",
+    "title": "Cancelamento e limites de concorrência",
+    "group": "Laboratório de Go",
+    "source": "https://go.dev/blog/pipelines"
+  },
+  {
+    "slug": "api-resumo",
+    "title": "Projeto de revisão com net/http",
+    "group": "Laboratório de Go",
+    "source": "https://go.dev/pkg/net/http/"
+  },
+  {
+    "slug": "teste-http",
+    "title": "Testes HTTP e diagnóstico de falhas",
+    "group": "Laboratório de Go",
+    "source": "https://go.dev/pkg/net/http/httptest/"
+  },
+  {
+    "slug": "medir",
+    "title": "Medições, memória e desempenho",
+    "group": "Laboratório de Go",
+    "source": "https://go.dev/doc/diagnostics"
+  },
+  {
+    "slug": "publicar",
+    "title": "Versões, publicação e manutenção",
+    "group": "Laboratório de Go",
+    "source": "https://go.dev/doc/modules/publishing"
+  },
+  {
+    "slug": "efetivo-estilo",
+    "title": "Estilo, formatação e nomes",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#introduction"
+  },
+  {
+    "slug": "efetivo-fluxo",
+    "title": "Fluxo de controle e funções",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#semicolons"
+  },
+  {
+    "slug": "efetivo-dados",
+    "title": "Alocação, coleções e impressão",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#data"
+  },
+  {
+    "slug": "efetivo-metodos",
+    "title": "Inicialização, métodos e interfaces",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#initialization"
+  },
+  {
+    "slug": "efetivo-composicao",
+    "title": "Identificador em branco e composição",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#blank"
+  },
+  {
+    "slug": "efetivo-concorrencia",
+    "title": "Comunicação e concorrência",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#concurrency"
+  },
+  {
+    "slug": "efetivo-erros",
+    "title": "Erros, panic e recover",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#errors"
+  },
+  {
+    "slug": "efetivo-servidor",
+    "title": "Servidor web com templates",
+    "group": "Effective Go",
+    "source": "https://go.dev/doc/effective_go#web_server"
+  },
+  {
+    "slug": "mod-versoes",
+    "title": "Módulos, pacotes e versões",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#introduction"
+  },
+  {
+    "slug": "mod-gomod",
+    "title": "Diretivas e sintaxe de go.mod",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#go-mod-file"
+  },
+  {
+    "slug": "mod-selecao",
+    "title": "Seleção de versões e poda do grafo",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#minimal-version-selection"
+  },
+  {
+    "slug": "mod-workspace",
+    "title": "Workspaces e compatibilidade",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#workspaces"
+  },
+  {
+    "slug": "mod-comandos",
+    "title": "Comandos de módulos",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#mod-commands"
+  },
+  {
+    "slug": "mod-proxies",
+    "title": "Proxies de módulos",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#module-proxy"
+  },
+  {
+    "slug": "mod-vcs",
+    "title": "Controle de versão e arquivos ZIP",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#vcs"
+  },
+  {
+    "slug": "mod-privados",
+    "title": "Módulos privados e cache",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#private-modules"
+  },
+  {
+    "slug": "mod-checksums",
+    "title": "Autenticidade e verificações",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#authenticating"
+  },
+  {
+    "slug": "mod-ambiente",
+    "title": "Variáveis de ambiente",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#environment-variables"
+  },
+  {
+    "slug": "mod-glossario",
+    "title": "Glossário de módulos",
+    "group": "Referência de módulos",
+    "source": "https://go.dev/ref/mod#glossary"
+  },
+  {
+    "slug": "mem-modelo",
+    "title": "Modelo de memória e consistência",
+    "group": "Modelo de memória",
+    "source": "https://go.dev/ref/mem#introduction"
+  },
+  {
+    "slug": "mem-sincronizacao",
+    "title": "Sincronização de tarefas",
+    "group": "Modelo de memória",
+    "source": "https://go.dev/ref/mem#synchronization"
+  },
+  {
+    "slug": "mem-incorreta",
+    "title": "Sincronização e compilação incorretas",
+    "group": "Modelo de memória",
+    "source": "https://go.dev/ref/mem#badsync"
+  },
+  {
+    "slug": "spec-notacao",
+    "title": "Notação, caracteres e código-fonte",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Introduction"
+  },
+  {
+    "slug": "spec-lexico",
+    "title": "Tokens, identificadores e literais",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Lexical_elements"
+  },
+  {
+    "slug": "spec-constantes",
+    "title": "Constantes e variáveis",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Constants"
+  },
+  {
+    "slug": "spec-tipos",
+    "title": "Tipos básicos, compostos e funções",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Types"
+  },
+  {
+    "slug": "spec-interfaces",
+    "title": "Interfaces, mapas e canais",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Interface_types"
+  },
+  {
+    "slug": "spec-propriedades",
+    "title": "Propriedades dos tipos e dos valores",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Properties_of_types_and_values"
+  },
+  {
+    "slug": "spec-escopo",
+    "title": "Blocos, escopo e declarações de tipos",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Blocks"
+  },
+  {
+    "slug": "spec-declaracoes",
+    "title": "Parâmetros, variáveis e métodos",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Type_parameter_declarations"
+  },
+  {
+    "slug": "spec-literais",
+    "title": "Operandos e literais compostos",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Expressions"
+  },
+  {
+    "slug": "spec-seletores",
+    "title": "Seletores, métodos, índices e slices",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Primary_expressions"
+  },
+  {
+    "slug": "spec-chamadas",
+    "title": "Asserções, chamadas e instanciações",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Type_assertions"
+  },
+  {
+    "slug": "spec-inferencia",
+    "title": "Inferência e unificação de tipos",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Type_inference"
+  },
+  {
+    "slug": "spec-operadores",
+    "title": "Operadores e precedência",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Operators"
+  },
+  {
+    "slug": "spec-conversoes",
+    "title": "Conversões e ordem de avaliação",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Conversions"
+  },
+  {
+    "slug": "spec-atribuicao",
+    "title": "Instruções e atribuição",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Statements"
+  },
+  {
+    "slug": "spec-fluxo",
+    "title": "Condições, laços e desvios",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#If_statements"
+  },
+  {
+    "slug": "spec-funcoes",
+    "title": "Funções embutidas",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Built-in_functions"
+  },
+  {
+    "slug": "spec-pacotes",
+    "title": "Pacotes e inicialização",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Packages"
+  },
+  {
+    "slug": "spec-execucao",
+    "title": "Erros, sistema e alinhamento",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Errors"
+  },
+  {
+    "slug": "spec-apendice",
+    "title": "Versões e regras de unificação",
+    "group": "Especificação de Go 1.27",
+    "source": "https://go.dev/ref/spec#Appendix"
+  }
+]

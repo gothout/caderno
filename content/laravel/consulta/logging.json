@@ -1,0 +1,5 @@
+[
+  "| Variável | O que define | Padrão |\n| --- | --- | --- |\n| `LOG_LEVEL` | Menor nível registrado. | `info` |\n| `LOG_FORMAT` | Formato, `text` ou `json`. | `text` |\n| `LOG_CHANNEL` | Destinos, como `stderr,daily`. | `stderr` |\n| `LOG_DAILY_LEVEL`, `LOG_STDERR_LEVEL`, `LOG_STDOUT_LEVEL` | Nível por canal. | `LOG_LEVEL` |\n| `LOG_DAILY_FORMAT`, `LOG_STDERR_FORMAT`, `LOG_STDOUT_FORMAT` | Formato por canal. | `LOG_FORMAT` |\n| `LOG_DAILY_DAYS` | Dias de histórico no canal `daily`. Zero mantém todos os arquivos. | `14` |",
+  "| Nível | Quando usar |\n| --- | --- |\n| `debug` | Detalhes para investigar durante o desenvolvimento. O Laravel registra as consultas ao banco nesse nível. |\n| `info` | Eventos esperados, como um pedido confirmado. É o padrão. |\n| `warning` | Algo inesperado que a aplicação conseguiu contornar. |\n| `error` | Falha que exige atenção. |",
+  "| Canal | Para onde vão as mensagens |\n| --- | --- |\n| `stderr` | Saída de erros do processo, geralmente coletada pelo contêiner ou gerenciador de processos. É o padrão. |\n| `stdout` | Saída padrão. |\n| `daily` | Um arquivo por dia em `storage/logs`, como `laravel-2026-11-12.log`. |"
+]

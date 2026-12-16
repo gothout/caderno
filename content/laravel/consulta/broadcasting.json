@@ -1,0 +1,5 @@
+[
+  "| Conexão | O que acontece com o evento |\n| --- | --- |\n| `reverb` | Envia ao servidor Reverb, que repassa o evento a quem acompanha o canal. |\n| `log` | Registra o nome do evento, os canais e os dados no log. Nenhum cliente recebe o aviso. |\n| `discard` | Descarta o evento sem gravar log. É o que acontece quando falta `BROADCAST_CONNECTION`. |",
+  "| Variável | Para que serve | Se você não definir |\n| --- | --- | --- |\n| `BROADCAST_QUEUE_CONNECTION` | Escolhe a [conexão de fila](queues.md#connections-and-queues) usada na publicação. | Usa `QUEUE_CONNECTION`. |\n| `BROADCAST_QUEUE` | Escolhe a fila para os eventos. | Usa a fila padrão da conexão. |",
+  "| Método | O que você controla |\n| --- | --- |\n| `BroadcastAs() string` | Nome que os clientes escutam. Se você não definir um, vale o nome do tipo, como `OrderShipped`. |\n| `BroadcastWhen() bool` | Se devolver `false`, o evento fica de fora. Útil quando só algumas alterações merecem aviso. |\n| `BroadcastVia() string` | Seleciona outra conexão cadastrada em `cfg.Broadcasting.Connections`. |"
+]

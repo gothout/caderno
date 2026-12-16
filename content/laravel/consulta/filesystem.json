@@ -1,0 +1,3 @@
+[
+  "| Disco | Onde ficam os arquivos | Quem consegue baixar |\n| --- | --- | --- |\n| `local` | `storage/app/private`, o disco padrão. | Os handlers da aplicação e quem receber uma [URL temporária](#temporary-urls). |\n| `public` | `storage/app/public`. | Qualquer pessoa pelo endereço `/storage`. |\n| `s3` | No bucket configurado por `AWS_*`. É preciso definir `AWS_BUCKET`. | Quem tiver permissão pela política do bucket. |"
+]

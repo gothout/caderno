@@ -1,0 +1,204 @@
+arquitetura Quando eu toco num livro no celular, como é que o título sai do banco de dados e aparece na minha tela?
+projeto Abri o projeto e tem um monte de pastas. Qual é a primeira que eu deveria abrir?
+requisicao E se a gente seguisse o livro quarenta e dois, agora dentro do código? Onde é que o número vira uma consulta?
+interface A resposta chegou ao navegador. Quem transforma esses dados numa página de verdade?
+bastidores Se o certificado demora pra ficar pronto, eu preciso ficar olhando pra tela até ele terminar?
+installation Tá, já entendi o caminho de uma requisição. O que eu preciso instalar pra fazer isso na minha máquina?
+configuration Como usar o mesmo programa no meu computador e no servidor se cada um tem uma senha diferente?
+structure Onde fica cada parte de um projeto Laravel Go, e o que muda se eu trocar as coisas de lugar?
+deployment Funcionou na minha máquina. Como é que eu coloco essa aplicação no ar?
+lifecycle O que acontece toda vez que eu clico, e o que o servidor só precisa fazer uma vez?
+context Como uma função descobre que o navegador desistiu de esperar pela resposta?
+routing Como o servidor sabe qual função chamar quando chega uma requisição?
+handlers O que exatamente um handler recebe? E o que ele tem que devolver?
+middleware Onde eu coloco uma verificação que vale pra várias páginas de uma vez?
+requests Como leio as informações que vieram no formulário?
+validation E se a pessoa enviar um endereço de e-mail sem arroba?
+responses Posso responder com uma página, um arquivo ou só um dado?
+urls Se o endereço de uma página mudar, preciso procurar todos os links no código?
+session Como é que o site lembra de mim quando eu troco de página?
+cookies O que o navegador guarda e envia de volta ao servidor?
+csrf Como o site percebe se uma ação foi disparada a partir de outra página?
+errors Quando uma operação dá errado, como eu aviso quem está usando a aplicação?
+logging Como descobrir o que aconteceu num servidor que eu nem estava vendo?
+tracing A página ficou lenta. Qual parte do caminho demorou mais?
+inertia Dá pra trocar de tela sem baixar a página inteira outra vez?
+views Como entrego uma página pronta direto do servidor?
+templates Como fazer uma mesma página mostrar os dados de pessoas diferentes?
+head Como cada página ganha o próprio título e sua imagem de compartilhamento?
+vite O que acontece com os arquivos de estilo e os scripts quando eu publico o site?
+broadcasting Como avisar todo mundo, em tempo real, que chegou uma nova mensagem?
+cache Vale a pena repetir a mesma consulta toda vez que alguém abre a página?
+tasks Se duas operações são independentes, posso começar as duas ao mesmo tempo?
+console Como criar uma ação que eu possa chamar direto no terminal?
+events Depois que o pedido foi pago, quem avisa as outras partes da aplicação?
+feature-flags Como liberar uma novidade só pra quem vai testar primeiro?
+filesystem Como guardar arquivos e controlar quem pode baixar cada um?
+http-client E quando é o próprio servidor que precisa falar com outra API?
+packages Tenho um recurso que serve pra dois projetos. Como faço pra compartilhar esse código?
+processes Como executar outro programa a partir do meu código em Go?
+queues Tem como deixar um trabalho demorado pra depois e responder logo ao usuário?
+rate-limiting Como limitar quantas vezes uma função pode ser chamada por minuto?
+scheduling Quero rodar uma tarefa toda madrugada. Quem fica de olho no relógio?
+workflows Se um processo de várias etapas parar no meio, de onde a gente recomeça?
+database Como minha aplicação conversa com o banco de dados?
+queries Dá pra montar uma consulta adicionando um filtro por vez?
+pagination Como eu divido milhares de registros em páginas pequenas?
+schema Como descrevo as colunas e os índices de uma tabela?
+migrations Como faço todo mundo da equipe ter a mesma estrutura de banco de dados?
+seeding Como encher um banco vazio com alguns dados conhecidos?
+redis Em que situações faz sentido usar o Redis?
+models Como uma linha de uma tabela vira um valor dentro do meu programa?
+model-relationships Como encontrar todos os livros escritos por uma pessoa?
+factories E se eu precisar de cem registros diferentes só pra um teste?
+authentication Como o sistema confirma quem está entrando?
+authorization Já estou conectado. Isso significa que posso editar qualquer registro?
+verification Como saber se aquele endereço de e-mail pertence mesmo à pessoa?
+encryption Quando eu preciso recuperar um dado protegido, como faço isso?
+hashing Se a senha não fica guardada como texto, como o sistema confere se acertei?
+passwords Esqueci minha senha. Como funciona o caminho pra criar uma nova?
+social-login Como entrar numa aplicação usando uma conta que eu já tenho?
+mail Como montar e enviar uma mensagem de e-mail?
+notifications Tem como mandar o mesmo aviso por mais de um canal?
+slack Como enviar um aviso da aplicação direto pra um canal no Slack?
+sms O que preciso configurar pra mandar uma mensagem pro celular?
+time Como testar uma função que depende da data de amanhã?
+lottery E se eu quiser executar uma tarefa só em uma pequena parte das visitas?
+strings Como formatar textos e números sem reinventar as mesmas funções?
+testing Como descubro se minha última mudança quebrou uma parte que já funcionava?
+primeira-pagina Se eu só tenho um editor de texto e um navegador, já consigo fazer a minha primeira página?
+estrutura Como saber onde termina o menu e começa o conteúdo de verdade?
+texto O que muda quando eu uso um título em vez de só aumentar o tamanho da letra?
+links Como faço um link apontar pra outra parte da mesma página?
+imagens Como uma mesma foto pode funcionar bem no celular e numa tela grande?
+midia Como eu coloco áudio e vídeo na minha página?
+tabelas Como faço uma tabela continuar fazendo sentido pra quem usa um leitor de tela?
+formularios O que acontece com os valores depois que eu aperto enviar?
+validacao Como o navegador sabe que eu esqueci de preencher um campo?
+interacao Até onde dá pra ir sem escrever JavaScript?
+metadados De onde vem o título que aparece na aba do navegador?
+estante Como juntar tudo que a gente aprendeu numa página de estudos?
+folha Como um arquivo separado muda a aparência de uma página inteira?
+cascata Quando duas regras escolhem cores diferentes, qual delas vale?
+caixas Por que uma caixa às vezes ocupa mais espaço do que eu pedi?
+leitura O que faz um texto ficar confortável de ler no celular?
+cores Como escolher cores que continuem legíveis juntas?
+flex Como distribuir os itens de uma barra de navegação?
+grade Como criar colunas e linhas que se adaptam à tela?
+posicao Quando eu digo que um botão fica no canto, é no canto de quê?
+adaptacao Como sei a hora certa de mudar o desenho da página no celular?
+estados Como mostrar que um botão está em foco mesmo sem usar o mouse?
+diagnostico A regra está escrita, mas nada mudou na tela. Onde procuro o erro?
+estante-visual Vamos dar uma identidade visual à nossa estante?
+programa Como um arquivo de JavaScript começa a rodar no navegador?
+valores O número dois e o texto dois são a mesma coisa?
+decisoes Como o programa escolhe qual caminho seguir?
+funcoes Como dar um nome a uma tarefa que preciso repetir?
+colecoes Como representar uma lista de aulas no código?
+filtros Como mostrar só as aulas que eu ainda não terminei?
+documento Como o JavaScript encontra um elemento no meio do HTML?
+eventos Como o botão sabe que alguém clicou?
+armazenamento Dá pra fechar o navegador sem perder o ponto em que eu parei?
+modulos Quando o arquivo começa a crescer, como separar as responsabilidades?
+assincrono O que o navegador faz enquanto espera uma operação terminar?
+requisicoes Como buscar os dados da minha aplicação sem recarregar a tela?
+cancelamento Se eu mudar a busca, o que acontece com a busca anterior?
+testes-js Como garantir que uma função continua devolvendo o resultado certo?
+estante-interativa O que falta pra nossa estante reagir aos cliques?
+ambiente Como saímos do JavaScript puro pra um projeto em Vue?
+reatividade Se eu mudar um valor, quem atualiza a tela?
+template Como escrevo HTML que depende de dados?
+derivados Como calcular um resultado que muda junto com os dados?
+entrada Como manter o que a pessoa digita em sintonia com o programa?
+componentes Como reaproveitar um pedaço da interface sem copiar código?
+slots Posso deixar uma parte do componente pra quem for usá-lo preencher?
+efeitos Quando uma mudança de estado deve iniciar outra tarefa?
+composables Como dividir a mesma lógica entre vários componentes?
+api-go Como nosso componente Vue busca os dados no Laravel Go?
+proxy Como faço o navegador conversar com o servidor durante o desenvolvimento?
+estante-vue Como juntamos os componentes da estante numa tela só?
+teste-integrado A página abriu. Mas como saber se o caminho até o banco funcionou?
+inertia-vue E se o servidor escolhesse qual página Vue mostrar?
+publicacao Como faço o projeto que roda no meu computador chegar até os leitores?
+instalacao Eu quero aprender Go, mas nunca usei a linguagem. Por onde começo?
+getting-started Como eu escrevo e executo um programa em Go pela primeira vez?
+rota Já consigo rodar o programa. Como eu estudo daqui pra frente?
+tour-pacotes Como um programa em Go encontra o código de outro pacote?
+tour-variaveis O que o Go precisa saber antes de guardar um valor na memória?
+tour-condicoes Como repetir uma ação só enquanto uma condição for verdadeira?
+tour-switch E quando há muitas possibilidades pra uma mesma decisão?
+tour-ponteiros Como uma função muda um valor que está em outro lugar da memória?
+tour-slices O que acontece com uma lista em Go quando ela cresce?
+tour-mapas Como encontrar um valor a partir de uma chave?
+tour-metodos Como ligar uma função ao tipo que ela usa?
+tour-interfaces O que duas coisas diferentes precisam ter em comum pra eu usar as duas da mesma forma?
+tour-erros Quando alguma coisa dá errado em Go, como eu fico sabendo?
+tour-genericos Posso escrever uma função que trabalhe com mais de um tipo?
+tour-canais Como duas partes de um programa em execução trocam dados?
+tour-mutex Como evitar que duas tarefas mudem o mesmo dado ao mesmo tempo?
+respostas-tour Como eu confiro se a minha solução do exercício está no caminho certo?
+create-module E se eu quiser usar a mesma função em dois programas diferentes?
+call-module-code Como fazer um módulo encontrar outro que ainda está só na minha máquina?
+handle-errors Como a minha biblioteca avisa que recebeu um nome vazio?
+random-greeting Consigo escolher uma mensagem diferente a cada vez que o programa roda?
+greetings-multiple-people E se eu quiser cumprimentar várias pessoas numa chamada só?
+add-a-test Como faço pra conferir o resultado da função sem rodar tudo na mão?
+compile-install O que muda entre executar, compilar e instalar um programa?
+module-conclusion Se eu recomeçasse agora, quais seriam os passos pra criar essa biblioteca?
+code O que vai na mesma pasta? E quando é hora de separar pacotes?
+workspaces Dá pra desenvolver dois módulos em conjunto antes de publicar qualquer versão?
+generics Posso somar valores de tipos diferentes com a mesma função?
+json O que o Go precisa saber pra transformar um texto em dados?
+database-access O que acontece entre abrir uma conexão e percorrer os registros do banco?
+transacoes E se só metade das operações no banco der certo?
+web-service-gin Como eu crio uma API em Go que recebe e devolve dados de um catálogo?
+fuzz Como testar a função com valores que eu nem pensei em experimentar?
+govulncheck Qual dependência do meu programa precisa de uma atualização de segurança?
+govulncheck-ide Como conferir a segurança das dependências direto no editor?
+efetivo-estilo Como facilitar a leitura do meu código pra outra pessoa que programa em Go?
+efetivo-fluxo E se a minha função precisar devolver mais de um resultado?
+efetivo-dados O que se passa na memória quando crio uma coleção em Go?
+efetivo-metodos Quando um tipo passa a implementar uma interface?
+efetivo-composicao O que significa aquele traço embaixo no lugar do nome de uma variável?
+efetivo-concorrencia Como fazer partes do programa cooperarem sem disputar os mesmos dados?
+efetivo-erros Quando uma função devolve um erro e quando o programa entra em pânico?
+efetivo-servidor O que eu preciso pra gerar uma página no próprio Go?
+mod-versoes Qual é a diferença entre um módulo e um pacote?
+mod-gomod O que cada linha do arquivo de módulos diz sobre meu projeto?
+mod-selecao Duas bibliotecas pedem versões diferentes de um pacote. Qual versão entra no programa?
+mod-workspace Como eu testo vários módulos juntos, sem mudar as dependências de todos?
+mod-comandos Qual comando eu devo usar pra atualizar as dependências do projeto?
+mod-proxies De onde vem o código que o Go baixa?
+mod-vcs Como o histórico de um repositório se transforma em versões de um módulo?
+mod-privados Como trabalhar com uma dependência que só a minha equipe pode acessar?
+mod-checksums Como sei se o módulo que baixei hoje tem o mesmo conteúdo de ontem?
+mod-ambiente Quais configurações mudam a maneira como o Go procura um módulo?
+mod-glossario O que significam os termos que aparecem quando a gente trabalha com módulos?
+mem-modelo Se uma tarefa escreve um valor, quando outra tarefa consegue enxergar a mudança?
+mem-sincronizacao Que operações colocam uma ordem entre duas tarefas concorrentes?
+mem-incorreta Por que um programa pode parecer correto e ainda ter um problema de sincronização?
+spec-notacao Como ler as regras formais que definem a linguagem Go?
+spec-lexico Como o compilador separa um arquivo de texto em partes que ele entende?
+spec-constantes Quando o valor de uma expressão precisa ser conhecido?
+spec-tipos Que tipos de dados eu posso representar em Go?
+spec-interfaces Como o Go descreve operações e coleções que têm comportamentos diferentes?
+spec-propriedades Quando a linguagem considera dois tipos iguais?
+spec-escopo Em que parte do código posso usar um nome que acabei de declarar?
+spec-declaracoes Qual é a forma correta de declarar variáveis, parâmetros e métodos?
+spec-literais Como escrevo diretamente no código um valor com várias partes?
+spec-seletores Como o Go decide o que significa o nome depois de um ponto?
+spec-chamadas O que acontece quando instancio um tipo genérico?
+spec-inferencia Como o compilador consegue descobrir os tipos que eu não escrevi?
+spec-operadores Quando a expressão tem várias operações, qual delas tem prioridade?
+spec-conversoes Quando um valor pode ser convertido pra outro tipo?
+spec-atribuicao O que acontece quando uma instrução troca dois valores ao mesmo tempo?
+spec-fluxo Como a linguagem define que trecho de um programa vai rodar em seguida?
+spec-funcoes Quais funções já estão disponíveis sem importar nenhum pacote?
+spec-pacotes Como o Go sabe qual pacote precisa ser inicializado primeiro?
+spec-execucao Quais são os limites que dependem do ambiente onde o programa roda?
+spec-apendice Como eu descubro em qual versão do Go uma regra foi introduzida?
+concorrencia Como evitar que uma aplicação abra mais tarefas do que ela consegue atender?
+teste-http Como verificar a resposta de uma API sem precisar abrir o navegador?
+api-resumo Como junto tudo que aprendi em uma API pequena que eu consigo explicar?
+medir Como posso medir o desempenho do código antes de tentar deixá-lo mais rápido?
+publicar Que verificações vale a pena fazer antes de publicar um programa em Go?

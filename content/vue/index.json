@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "ambiente",
+    "title": "Prepare o projeto com Vite",
+    "group": "Vue 3 na prática",
+    "source": "https://pt.vuejs.org/guide/quick-start.html"
+  },
+  {
+    "slug": "reatividade",
+    "title": "Estado e reatividade com ref",
+    "group": "Vue 3 na prática",
+    "source": "https://pt.vuejs.org/guide/essentials/reactivity-fundamentals.html"
+  },
+  {
+    "slug": "template",
+    "title": "Condições, eventos e listas",
+    "group": "Vue 3 na prática",
+    "source": "https://pt.vuejs.org/guide/essentials/list.html"
+  },
+  {
+    "slug": "derivados",
+    "title": "Busca e valores calculados",
+    "group": "Vue 3 na prática",
+    "source": "https://pt.vuejs.org/guide/essentials/computed.html"
+  },
+  {
+    "slug": "entrada",
+    "title": "Formulários com v-model",
+    "group": "Vue 3 na prática",
+    "source": "https://pt.vuejs.org/guide/essentials/forms.html"
+  },
+  {
+    "slug": "componentes",
+    "title": "Componentes, propriedades e eventos",
+    "group": "Componentes e estado",
+    "source": "https://pt.vuejs.org/guide/components/props.html"
+  },
+  {
+    "slug": "slots",
+    "title": "Composição de conteúdo com slots",
+    "group": "Componentes e estado",
+    "source": "https://pt.vuejs.org/guide/components/slots.html"
+  },
+  {
+    "slug": "efeitos",
+    "title": "Efeitos, observadores e limpeza",
+    "group": "Componentes e estado",
+    "source": "https://pt.vuejs.org/guide/essentials/watchers.html"
+  },
+  {
+    "slug": "composables",
+    "title": "Reutilização com composables",
+    "group": "Componentes e estado",
+    "source": "https://pt.vuejs.org/guide/reusability/composables.html"
+  },
+  {
+    "slug": "api-go",
+    "title": "Crie uma API de aulas em Go",
+    "group": "Integração com Laravel Go",
+    "source": "https://laravel.com/go/docs/main/routing"
+  },
+  {
+    "slug": "proxy",
+    "title": "Conecte o navegador à API",
+    "group": "Integração com Laravel Go",
+    "source": "https://vite.dev/config/server-options.html#server-proxy"
+  },
+  {
+    "slug": "estante-vue",
+    "title": "Projeto de catálogo em Vue e Go",
+    "group": "Integração com Laravel Go",
+    "source": "https://laravel.com/go/docs/main/responses"
+  },
+  {
+    "slug": "teste-integrado",
+    "title": "Verifique o contrato de dados",
+    "group": "Integração com Laravel Go",
+    "source": "https://laravel.com/go/docs/main/testing"
+  },
+  {
+    "slug": "inertia-vue",
+    "title": "Quando usar Vue com Inertia",
+    "group": "Integração com Laravel Go",
+    "source": "https://laravel.com/go/docs/main/inertia"
+  },
+  {
+    "slug": "publicacao",
+    "title": "Build e publicação na mesma origem",
+    "group": "Integração com Laravel Go",
+    "source": "https://vite.dev/guide/static-deploy.html"
+  }
+]

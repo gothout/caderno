@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "programa",
+    "title": "Como executar e depurar JavaScript",
+    "group": "Fundamentos da linguagem",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Introduction"
+  },
+  {
+    "slug": "valores",
+    "title": "Variáveis, tipos e conversões",
+    "group": "Fundamentos da linguagem",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Grammar_and_types"
+  },
+  {
+    "slug": "decisoes",
+    "title": "Condições e operadores",
+    "group": "Fundamentos da linguagem",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Control_flow_and_error_handling"
+  },
+  {
+    "slug": "funcoes",
+    "title": "Funções, escopo e memória",
+    "group": "Fundamentos da linguagem",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Functions"
+  },
+  {
+    "slug": "colecoes",
+    "title": "Objetos, listas e laços",
+    "group": "Fundamentos da linguagem",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Indexed_collections"
+  },
+  {
+    "slug": "filtros",
+    "title": "Filtrar, transformar e somar",
+    "group": "Fundamentos da linguagem",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array"
+  },
+  {
+    "slug": "documento",
+    "title": "DOM e criação de elementos",
+    "group": "JavaScript no navegador",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/API/Document/createElement"
+  },
+  {
+    "slug": "eventos",
+    "title": "Eventos, formulários e delegação",
+    "group": "JavaScript no navegador",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/API/EventTarget/addEventListener"
+  },
+  {
+    "slug": "armazenamento",
+    "title": "Progresso local e JSON",
+    "group": "JavaScript no navegador",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/API/Window/localStorage"
+  },
+  {
+    "slug": "modulos",
+    "title": "Módulos e importações",
+    "group": "JavaScript no navegador",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Modules"
+  },
+  {
+    "slug": "assincrono",
+    "title": "Promessas e ordem de execução",
+    "group": "Dados externos e projeto",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Using_promises"
+  },
+  {
+    "slug": "requisicoes",
+    "title": "Consultar uma API com fetch",
+    "group": "Dados externos e projeto",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/API/Fetch_API/Using_Fetch"
+  },
+  {
+    "slug": "cancelamento",
+    "title": "Busca com atraso e cancelamento",
+    "group": "Dados externos e projeto",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/API/AbortController"
+  },
+  {
+    "slug": "testes-js",
+    "title": "Testes para regras de negócio",
+    "group": "Dados externos e projeto",
+    "source": "https://nodejs.org/api/test.html"
+  },
+  {
+    "slug": "estante-interativa",
+    "title": "Projeto de uma estante interativa",
+    "group": "Dados externos e projeto",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model"
+  }
+]

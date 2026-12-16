@@ -1,0 +1,32 @@
+Go em português brasileiro
+=========================
+
+O Caderno é um projeto de estudos independente. Esta trilha apresenta aulas redigidas em português brasileiro, com explicações próprias, exemplos comentados, exercícios resolvidos e adaptações da documentação do projeto Go. A sequência dos assuntos, os exemplos adicionais e as notas de estudo foram organizados para leitura e narração. Este material não é uma edição oficial nem tem o endosso do projeto Go.
+
+Fontes e atribuição
+-------------------
+
+The Go Authors e colaboradores do projeto Go. As aulas indicam a página de referência correspondente em inglês. Trechos de código, definições formais, exemplos de saída e casos de uso foram preservados ou adaptados das fontes a seguir.
+
+A Tour of Go, tutoriais, How to Write Go Code, Effective Go e Go Modules Reference
+https://go.dev/tour/
+https://go.dev/doc/tutorial/
+https://go.dev/doc/code
+https://go.dev/doc/effective_go
+https://go.dev/ref/mod
+https://github.com/golang/website/tree/ab22a67e6e471ae7f2d6dbbf77eb336788cb9673/_content
+
+The Go Programming Language Specification e The Go Memory Model
+https://go.dev/ref/spec
+https://go.dev/ref/mem
+https://github.com/golang/go/tree/go1.27.4/doc
+
+Termos de uso das fontes de referência
+---------------------------------------
+
+Conforme https://go.dev/copyright, salvo indicação em contrário, o conteúdo de go.dev é disponibilizado sob Creative Commons Atribuição 4.0 Internacional (https://creativecommons.org/licenses/by/4.0/). O código do projeto Go usa a licença BSD de três cláusulas reproduzida em LICENSE.txt nesta pasta. Estes créditos também se aplicam às versões narradas das aulas e aos exemplos de código preservados nas adaptações.
+
+Escopo
+------
+
+A trilha explica os principais assuntos cobertos pelas fontes acima. Alguns trechos foram condensados, reorganizados ou atualizados para facilitar a prática local. Por exemplo, o servidor de QR Code usa a biblioteca rsc.io/qr para gerar a imagem no computador. Consulte a fonte de cada aula para o texto integral, condições formais e exceções. A trilha não reproduz integralmente os manuais de todos os packages de pkg.go.dev, as notas históricas das versões ou os materiais externos indicados pelos guias.

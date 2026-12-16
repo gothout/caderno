@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "folha",
+    "title": "Conecte a folha de estilos",
+    "group": "As primeiras regras",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+  },
+  {
+    "slug": "cascata",
+    "title": "Seletores, herança e cascata",
+    "group": "As primeiras regras",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade/Introduction"
+  },
+  {
+    "slug": "caixas",
+    "title": "A caixa de cada elemento",
+    "group": "As primeiras regras",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/Properties/box-sizing"
+  },
+  {
+    "slug": "leitura",
+    "title": "Larguras e tipografia para leitura",
+    "group": "As primeiras regras",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/clamp"
+  },
+  {
+    "slug": "cores",
+    "title": "Cores, contraste e temas",
+    "group": "Composição de telas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/At-rules/@media/prefers-color-scheme"
+  },
+  {
+    "slug": "flex",
+    "title": "Alinhamento com Flexbox",
+    "group": "Composição de telas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Flexible_box_layout/Basic_concepts"
+  },
+  {
+    "slug": "grade",
+    "title": "Grades que se ajustam com Grid",
+    "group": "Composição de telas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/Properties/grid-template-columns"
+  },
+  {
+    "slug": "posicao",
+    "title": "Posição, rolagem e sobreposição",
+    "group": "Composição de telas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/Properties/position"
+  },
+  {
+    "slug": "adaptacao",
+    "title": "Do celular para o computador",
+    "group": "Composição de telas",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Media_queries/Using"
+  },
+  {
+    "slug": "estados",
+    "title": "Foco e movimento reduzido",
+    "group": "Acabamento e prática",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@media/prefers-reduced-motion"
+  },
+  {
+    "slug": "diagnostico",
+    "title": "Como investigar uma tela quebrada",
+    "group": "Acabamento e prática",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Reference/Properties/overflow"
+  },
+  {
+    "slug": "estante-visual",
+    "title": "Projeto de uma estante responsiva",
+    "group": "Acabamento e prática",
+    "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout/Basic_concepts"
+  }
+]

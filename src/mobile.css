@@ -1,0 +1,614 @@
+@media (max-height: 810px) and (min-width: 901px) {
+  .brand-wrap {
+    height: 76px;
+  }
+  .nav a {
+    min-height: 39px;
+  }
+  .side-tracks {
+    margin-top: 14px;
+    padding-top: 16px;
+  }
+  .side-tracks a {
+    min-height: 37px;
+  }
+  .side-bottom {
+    padding-bottom: 8px;
+  }
+  .goal {
+    padding: 10px;
+  }
+  .side-config {
+    margin-top: 5px;
+  }
+  .bar {
+    min-height: 83px;
+  }
+}
+@media (max-width: 1190px) {
+  :root {
+    --rail: 218px;
+  }
+  .sidebar-content {
+    padding: 0 12px;
+  }
+  .wrap,
+  .reading .wrap {
+    width: calc(100% - 58px);
+  }
+  .track {
+    padding: 20px 18px 15px;
+  }
+  .scene {
+    width: 166px;
+  }
+  .track .scene {
+    top: 5px;
+  }
+  .grid {
+    gap: 14px;
+  }
+  .hero {
+    min-height: 255px;
+  }
+  .hero-body {
+    max-width: 78%;
+    padding: 32px;
+  }
+  .reading-grid {
+    display: block;
+    padding: 8px 0 25px;
+  }
+  .toc {
+    display: none;
+  }
+  .compact-toc {
+    display: block;
+    margin: 20px 0;
+    background: var(--panel);
+    border: 1px solid var(--stroke);
+    border-radius: 12px;
+    padding: 0 6px;
+  }
+  .compact-toc summary {
+    justify-content: start;
+  }
+  .compact-toc summary svg:last-child {
+    margin-left: auto;
+  }
+  .compact-toc a {
+    display: block;
+    font-size: 15px;
+    color: var(--muted);
+    padding: 10px 14px;
+  }
+  .player {
+    gap: 9px;
+    padding: 10px 18px;
+  }
+}
+@media (max-width: 1000px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hero-body {
+    max-width: 90%;
+  }
+  .hero h2 {
+    font-size: 30px;
+  }
+  .player-options {
+    gap: 1px;
+  }
+  .now {
+    max-width: 24%;
+  }
+  .bar-tools {
+    gap: 13px;
+  }
+}
+@media (max-width: 900px) {
+  :root,
+  .reading {
+    --rail: 0px;
+  }
+  .sidebar:not([open]) {
+    display: none;
+  }
+  .sidebar[open] {
+    width: min(325px, 90vw);
+  }
+  .sidebar-content {
+    padding: 0 18px;
+  }
+  .mobile-brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin-left: -9px;
+  }
+  .mobile-brand .brand {
+    font-size: 22px;
+    gap: 7px;
+  }
+  .mobile-brand .brand img {
+    width: 29px;
+    height: 29px;
+  }
+  .page-title,
+  .bar-back {
+    display: none;
+  }
+  .mobile-title {
+    display: block;
+    margin: 10px 0 19px;
+  }
+  .bar {
+    min-height: 74px;
+  }
+  .hero {
+    min-height: 245px;
+    background-position: center;
+  }
+  .reading .wrap {
+    max-width: 720px;
+  }
+  .player {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto auto;
+    grid-template-areas: 'now transport expand close' 'seek seek seek seek';
+    row-gap: 2px;
+    padding: 10px 17px 15px;
+  }
+  .now {
+    grid-area: now;
+    max-width: none;
+  }
+  .transport {
+    grid-area: transport;
+  }
+  .seek {
+    grid-area: seek;
+    min-height: 27px;
+  }
+  .player .expand {
+    grid-area: expand;
+    display: flex;
+  }
+  .player .close {
+    grid-area: close;
+  }
+  .player-options {
+    display: none;
+    grid-column: 1/-1;
+    gap: 16px;
+    justify-content: center;
+  }
+  .expanded .player-options {
+    display: flex;
+  }
+  .with-player .sidebar {
+    padding-bottom: 0;
+  }
+  .with-player main {
+    padding-bottom: 165px;
+  }
+  .reading-grid {
+    padding-top: 18px;
+  }
+  .bar-tools .icon {
+    height: 40px;
+  }
+  .hero .scene,
+  .track-detail .scene {
+    max-width: 66%;
+  }
+  .brand-wrap {
+    height: 72px;
+  }
+  .nav a {
+    min-height: 44px;
+  }
+}
+@media (max-width: 680px) {
+  .wrap,
+  .reading .wrap {
+    width: calc(100% - 36px);
+    padding-bottom: 100px;
+  }
+  .bar {
+    min-height: 67px;
+    gap: 3px;
+  }
+  .bar-tools {
+    gap: 1px;
+    margin-right: -6px;
+  }
+  .streak {
+    font-size: 13px;
+    gap: 4px;
+    margin: 0 5px;
+  }
+  .streak svg {
+    width: 17px;
+  }
+  .theme,
+  .search {
+    border: none;
+    background: none;
+    border-radius: 8px;
+    min-width: 40px;
+    padding: 0;
+    color: var(--body);
+    justify-content: center;
+  }
+  .search span,
+  kbd {
+    display: none;
+  }
+  .search svg {
+    width: 20px;
+  }
+  .mobile-title {
+    font-size: 25px;
+    margin: 12px 0 17px;
+  }
+  .hero {
+    min-height: 315px;
+    align-items: end;
+    background:
+      linear-gradient(0deg, #06122b 1%, #06142cfa 27%, #041531db 47%, #03112634 75%, transparent),
+      url('/refugio.png') 88% 0 / auto 73% no-repeat,
+      #08132b;
+    border-radius: 16px;
+  }
+  .hero-body,
+  .track-info {
+    max-width: none;
+    width: 100%;
+    padding: 132px 19px 20px;
+  }
+  .hero h2,
+  .track-detail h1 {
+    margin: 10px 0;
+    font-size: clamp(24px, 6.7vw, 31px);
+    line-height: 1.15;
+  }
+  .hero-meta {
+    font-size: 13px;
+    gap: 7px;
+  }
+  .hero-meta img {
+    width: 19px;
+    height: 19px;
+  }
+  .hero-detail {
+    font-size: 12px;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .hero-detail i {
+    margin: 0 2px;
+  }
+  .hero .actions,
+  .track-detail .actions {
+    margin-top: 19px;
+    gap: 9px;
+  }
+  .hero .btn,
+  .track-detail .btn {
+    flex: 1;
+    padding: 0 7px;
+    gap: 6px;
+    white-space: nowrap;
+    font-size: 13px;
+    min-height: 44px;
+  }
+  .btn svg {
+    width: 16px;
+    height: 16px;
+  }
+  .section-heading {
+    margin: 25px 0 14px;
+    flex-wrap: wrap;
+  }
+  .section-heading h2 {
+    font-size: 20px;
+  }
+  .catalog .section-heading {
+    align-items: start;
+    flex-direction: column;
+    gap: 13px;
+  }
+  .tabs {
+    padding: 3px;
+    width: 100%;
+  }
+  .tabs button {
+    flex: 1;
+    min-height: 38px;
+    font-size: 14px;
+    padding: 0 5px;
+  }
+  .grid {
+    gap: 12px;
+  }
+  .track {
+    padding: 15px 13px 11px;
+    border-radius: 13px;
+  }
+  .track h3 {
+    font-size: 17px;
+    margin: 10px 0 0;
+  }
+  .track-logo {
+    width: 28px;
+    height: 28px;
+  }
+  .track-logo[src*='go.svg'] {
+    width: 42px;
+  }
+  .count,
+  .meter {
+    font-size: 12px;
+  }
+  .meter {
+    gap: 8px;
+    margin-top: 9px;
+  }
+  .track .scene {
+    top: 0;
+    max-width: 68%;
+    mask-image:
+      linear-gradient(to right, transparent, #000 70%),
+      linear-gradient(to top, transparent 5%, #000 63%);
+    opacity: 0.76;
+  }
+  .line {
+    height: 4px;
+  }
+  .rows {
+    border-radius: 13px;
+  }
+  .row {
+    padding: 11px 12px;
+    font-size: 14px;
+  }
+  .row,
+  .row-link {
+    gap: 8px;
+  }
+  .row small {
+    font-size: 12px;
+  }
+  .row .time {
+    font-size: 12px;
+  }
+  .row .icon {
+    min-width: 33px;
+  }
+  .row .num {
+    min-width: 21px;
+    font-size: 12px;
+  }
+  .row .round {
+    width: 38px;
+    min-height: 38px;
+  }
+  .filters {
+    gap: 7px;
+  }
+  .filters button {
+    padding: 5px 10px;
+    gap: 6px;
+    min-height: 42px;
+  }
+  .phase a {
+    padding-left: 26px;
+  }
+  .intro {
+    font-size: 15px;
+  }
+  .track-info {
+    padding-top: 65px;
+  }
+  .track-detail .scene {
+    max-width: 70%;
+    opacity: 0.68;
+  }
+  .mobile-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    inset-inline: 0;
+    z-index: 4;
+    background: var(--side);
+    border-top: 1px solid var(--stroke);
+    padding: 7px 6px calc(7px + env(safe-area-inset-bottom));
+  }
+  .mobile-nav a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 47px;
+    gap: 4px;
+    flex: 1;
+    font-size: 11px;
+    font-weight: 550;
+    color: var(--muted);
+  }
+  .mobile-nav a[aria-current] {
+    color: var(--accent);
+  }
+  .with-player .mobile-nav {
+    display: none;
+  }
+  .player {
+    padding: 10px 12px calc(9px + env(safe-area-inset-bottom));
+    column-gap: 3px;
+  }
+  .player .now {
+    font-size: 13px;
+    gap: 9px;
+  }
+  .now small {
+    font-size: 12px;
+  }
+  .player .icon {
+    min-width: 37px;
+    min-height: 44px;
+  }
+  .player:not(.expanded) .skip15 {
+    display: none;
+  }
+  .player.expanded {
+    grid-template-areas: 'now now expand close' 'seek seek seek seek' 'transport transport transport transport';
+    padding-top: 16px;
+    row-gap: 6px;
+  }
+  .expanded .transport {
+    justify-content: center;
+    gap: 18px;
+  }
+  .expanded .round {
+    width: 50px;
+    height: 50px;
+  }
+  .seek input {
+    height: 26px;
+    background: linear-gradient(90deg, var(--accent) var(--pos), var(--stroke) var(--pos)) center/100%
+      5px no-repeat;
+  }
+  .reading-grid {
+    padding: 12px 0;
+  }
+  .breadcrumb {
+    font-size: 12px;
+    gap: 7px;
+  }
+  .reader-tools {
+    gap: 6px;
+    margin: 20px 0;
+    padding-bottom: 18px;
+  }
+  .reader-tools .icon {
+    min-width: 40px;
+  }
+  .reader-tools .btn,
+  .article-end .btn {
+    font-size: 13px;
+    padding: 0 11px;
+    gap: 6px;
+  }
+  .reader-tools .wide-only {
+    display: none;
+  }
+  .reader-tools .btn span {
+    font-size: 11px;
+  }
+  .prose blockquote,
+  .review,
+  .journey {
+    padding: 16px;
+  }
+  .journey {
+    font-size: 16px;
+  }
+  .route-stops {
+    gap: 3px;
+  }
+  .route-stops button {
+    width: 37px;
+    height: 39px;
+    border-radius: 9px;
+  }
+  .route-stops button svg {
+    width: 18px;
+  }
+  .prose pre {
+    padding: 13px 14px;
+  }
+  .prose h2 {
+    font-size: 1.38em;
+  }
+  .pager {
+    font-size: 14px;
+  }
+  .dialog-inner {
+    padding: 17px 18px 23px;
+  }
+  .dialog-inner h2 {
+    font-size: 20px;
+  }
+  .dialog .btn {
+    font-size: 14px;
+    padding: 0 12px;
+  }
+  .settings,
+  .dialog select {
+    font-size: 16px;
+  }
+  .toast {
+    font-size: 13px;
+    width: max-content;
+  }
+}
+@media (max-width: 373px) {
+  .wrap,
+  .reading .wrap {
+    width: calc(100% - 26px);
+  }
+  .hero-body,
+  .track-info {
+    padding-inline: 14px;
+  }
+  .hero .btn,
+  .track-detail .btn {
+    font-size: 12px;
+    padding: 0 4px;
+  }
+  .hero .primary svg,
+  .reader-tools .btn span,
+  .hero-detail > svg:first-child,
+  .row-link .time {
+    display: none;
+  }
+  .grid {
+    gap: 9px;
+  }
+  .track h3 {
+    font-size: 16px;
+  }
+  .track {
+    padding: 12px;
+  }
+  .hero-detail {
+    font-size: 11.5px;
+  }
+  .mobile-brand {
+    gap: 1px;
+  }
+  .mobile-brand .brand {
+    font-size: 20px;
+  }
+  .bar-tools .streak {
+    display: none;
+  }
+  .reader-tools .btn {
+    padding: 0 7px;
+  }
+  .reader-tools .icon {
+    min-width: 38px;
+  }
+  .dialog-inner .actions {
+    gap: 5px;
+  }
+  .dialog-inner .btn {
+    padding: 0 7px;
+  }
+  .row .time {
+    white-space: normal;
+    max-width: 52px;
+  }
+}

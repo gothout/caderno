@@ -1,0 +1,3 @@
+[
+  "| Opção | O que aparece no terminal |\n| --- | --- |\n| `-q` ou `--quiet` | Apenas mensagens de `c.Error` e falhas do comando. |\n| Sem opção | Resultados, mensagens e progresso. |\n| `-v` | Acrescenta as linhas de `Verbose`. |\n| `-vv` | Inclui também as linhas de `VeryVerbose`. |\n| `-vvv` | Mostra até as mensagens de `Debug`. |"
+]
