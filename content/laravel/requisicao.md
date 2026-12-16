@@ -1,4 +1,4 @@
-Vamos transformar a viagem do livro 42 em pequenos trechos de Go. O exemplo acompanha a versão `main`. Ele pressupõe uma aplicação com banco configurado e uma tabela `books` com colunas `id` e `title`. Nesta etapa, basta acompanhar os valores de uma função para outra.
+Vamos transformar a viagem do livro 42 em pequenos trechos de Go. O exemplo usa os pacotes do módulo `go.laravel.com`. Ele pressupõe uma aplicação com banco configurado e uma tabela `books` com colunas `id` e `title`. Nesta etapa, basta acompanhar os valores de uma função para outra.
 
 ## A porta de entrada da API
 
@@ -34,8 +34,8 @@ package livros
 
 import (
     "app/models"
-    "github.com/laravel/go-framework/model"
-    "github.com/laravel/go-framework/web"
+    "go.laravel.com/model"
+    "go.laravel.com/web"
 )
 
 func Show(r *web.Request) *web.Response {

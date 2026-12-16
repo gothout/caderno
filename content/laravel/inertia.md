@@ -16,11 +16,11 @@ Em `bootstrap/app.go`, registre `inertia.Middleware` no grupo web depois da aute
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/web"
+	laravel "go.laravel.com"
+	"go.laravel.com/auth"
+	"go.laravel.com/config"
+	"go.laravel.com/inertia"
+	"go.laravel.com/web"
 
 	"app/models"
 	"app/resources"
@@ -104,9 +104,9 @@ O primeiro exemplo executa `inertia.Render` no handler. Leia `Users/Show` como u
 package users
 
 import (
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -174,9 +174,9 @@ Para carregar mais resultados, `Merge` acrescenta itens. `Prepend` coloca os nov
 package users
 
 import (
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -300,10 +300,9 @@ package bootstrap
 import (
 	"context"
 
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/session"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/config"
+	"go.laravel.com/inertia"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -313,7 +312,7 @@ func share(r *web.Request) (inertia.Props, error) {
 		"name":      config.From(r).App.Name,
 		"auth.user": models.CurrentUser(r),
 		"cartCount": inertia.Lazy(func(context.Context) (int, error) {
-			cart, _ := session.Value[[]string](r.Session(), "cart")
+			cart, _ := r.Session().Value[[]string]("cart")
 
 			return len(cart), nil
 		}),
@@ -526,10 +525,10 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/laravel/go-framework/broadcast"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/broadcast"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )

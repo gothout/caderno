@@ -53,8 +53,8 @@ package digest
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/tracing"
+	"go.laravel.com/model"
+	"go.laravel.com/tracing"
 	"go.opentelemetry.io/otel/attribute"
 
 	"app/models"
@@ -85,8 +85,8 @@ import (
 	"context"
 	"time"
 
-	"github.com/laravel/go-framework/console"
-	"github.com/laravel/go-framework/tracing"
+	"go.laravel.com/console"
+	"go.laravel.com/tracing"
 )
 
 func (*WatchFeeds) LongRunning() bool { return true }
@@ -136,7 +136,7 @@ package main
 import (
 	"log"
 
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 	"go.opentelemetry.io/otel/exporters/stdout/stdouttrace"
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 

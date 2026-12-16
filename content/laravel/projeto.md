@@ -8,7 +8,7 @@ A função `main` é a primeira função executada pelo programa. Nela, `bootstr
 package main
 
 import (
-    laravel "github.com/laravel/go-framework"
+    laravel "go.laravel.com"
     "app/bootstrap"
 )
 

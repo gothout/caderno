@@ -20,6 +20,9 @@ import {
 import {
   state,
   track,
+  trackLink,
+  pathLessons,
+  nextOnPath,
   lesson,
   link,
   nextLesson,
@@ -136,7 +139,7 @@ function complete() {
   <div class="reading-grid">
     <article :style="{ '--reading-size': state.font + 'px' }">
       <div class="breadcrumb">
-        <a :href="'#/trilha/' + track.id"
+        <a :href="trackLink(item)"
           ><img :src="'./marcas/' + track.id + '.svg'" alt="" />{{ track.title }}</a
         >
         / {{ item.group }}
@@ -191,7 +194,7 @@ function complete() {
         </button>
       </div>
       <div class="notice" v-if="track.id === 'laravel' && item.number > 5">
-        Versão <strong>main</strong> em desenvolvimento.
+        Exemplos com o módulo <strong>go.laravel.com</strong>.
         <a href="https://laravel.com/go/docs/installation" target="_blank" rel="noopener"
           >Consultar a versão 0.x</a
         >
@@ -234,6 +237,12 @@ function complete() {
           <button class="btn" :class="done ? 'secondary' : 'primary'" @click="complete">
             <Check />{{ done ? 'Concluída · Reabrir' : 'Concluir aula' }}
           </button>
+        </div>
+        <div v-if="done && pathLessons.includes(item)" class="path-next">
+          <a href="#/plano" class="text-link">Linha do tempo</a>
+          <a v-if="nextOnPath && nextOnPath.id !== item.id" :href="link(nextOnPath)" class="text-link"
+            >Seguir para {{ nextOnPath.title }} <ArrowRight
+          /></a>
         </div>
         <div class="pager">
           <a v-if="prev" :href="link(prev)"

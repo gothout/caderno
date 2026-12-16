@@ -70,5 +70,180 @@
     "title": "Projeto de uma estante responsiva",
     "group": "Acabamento e prática",
     "source": "https://developer.mozilla.org/pt-BR/docs/Web/CSS/Guides/Grid_layout/Basic_concepts"
+  },
+  {
+    "slug": "css-ref-sintaxe",
+    "title": "Regras, declarações e recuperação de erros",
+    "group": "Como o navegador interpreta CSS",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Syntax"
+  },
+  {
+    "slug": "css-ref-seletores",
+    "title": "Seletores, combinadores e namespaces",
+    "group": "Como o navegador interpreta CSS",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors"
+  },
+  {
+    "slug": "css-ref-cascata",
+    "title": "Origens, camadas, herança e especificidade",
+    "group": "Como o navegador interpreta CSS",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascade"
+  },
+  {
+    "slug": "css-ref-escopo",
+    "title": "Nesting, escopo e estilos de componentes",
+    "group": "Como o navegador interpreta CSS",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Nesting"
+  },
+  {
+    "slug": "css-ref-medidas",
+    "title": "Unidades, viewport e variáveis de ambiente",
+    "group": "Como o navegador interpreta CSS",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Values_and_units"
+  },
+  {
+    "slug": "css-ref-variaveis",
+    "title": "Custom properties, registro de tipos e funções",
+    "group": "Como o navegador interpreta CSS",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Cascading_variables"
+  },
+  {
+    "slug": "css-ref-caixa",
+    "title": "Display, box model e tamanho intrínseco",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Display"
+  },
+  {
+    "slug": "css-ref-flex",
+    "title": "Flexbox, eixos e espaço livre",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Flexible_box_layout"
+  },
+  {
+    "slug": "css-ref-grid",
+    "title": "Grid, áreas, auto-placement e subgrid",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Grid_layout"
+  },
+  {
+    "slug": "css-ref-posicao",
+    "title": "Posicionamento, camadas e âncoras",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Positioned_layout"
+  },
+  {
+    "slug": "css-ref-responsivo",
+    "title": "Media queries, container queries e feature queries",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Media_queries"
+  },
+  {
+    "slug": "css-ref-fluxo",
+    "title": "Modos de escrita, linhas e anotações ruby",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Writing_modes"
+  },
+  {
+    "slug": "css-ref-colunas",
+    "title": "Colunas, quebras, tabelas e impressão",
+    "group": "Layout e dimensionamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Multicol_layout"
+  },
+  {
+    "slug": "css-ref-cores",
+    "title": "Cores, contraste e preferências do sistema",
+    "group": "Tipografia e acabamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Colors"
+  },
+  {
+    "slug": "css-ref-fontes",
+    "title": "Fontes, arquivos e carregamento",
+    "group": "Tipografia e acabamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Fonts"
+  },
+  {
+    "slug": "css-ref-texto",
+    "title": "Quebras, decoração e destaques de texto",
+    "group": "Tipografia e acabamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Text"
+  },
+  {
+    "slug": "css-ref-fundos",
+    "title": "Imagens, fundos, bordas e cantos",
+    "group": "Tipografia e acabamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Backgrounds_and_borders"
+  },
+  {
+    "slug": "css-ref-efeitos",
+    "title": "Máscaras, filtros, formas e composição",
+    "group": "Tipografia e acabamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Masking"
+  },
+  {
+    "slug": "css-ref-listas",
+    "title": "Listas, contadores e conteúdo gerado",
+    "group": "Tipografia e acabamento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Lists"
+  },
+  {
+    "slug": "css-ref-foco",
+    "title": "Controles, seleção e foco no teclado",
+    "group": "Interações, movimento e rolagem",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Basic_user_interface"
+  },
+  {
+    "slug": "css-ref-overflow",
+    "title": "Overflow, barras e encadeamento da rolagem",
+    "group": "Interações, movimento e rolagem",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Overflow"
+  },
+  {
+    "slug": "css-ref-rolagem",
+    "title": "Pontos de parada, âncoras e medidas da tela",
+    "group": "Interações, movimento e rolagem",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Scroll_snap"
+  },
+  {
+    "slug": "css-ref-transicoes",
+    "title": "Transforms, transitions e curvas de tempo",
+    "group": "Interações, movimento e rolagem",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Transforms"
+  },
+  {
+    "slug": "css-ref-animacoes",
+    "title": "Keyframes, trajetórias e animações por rolagem",
+    "group": "Interações, movimento e rolagem",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations"
+  },
+  {
+    "slug": "css-ref-vistas",
+    "title": "Transição entre páginas e estados",
+    "group": "Interações, movimento e rolagem",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/View_transitions"
   }
 ]

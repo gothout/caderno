@@ -57,7 +57,7 @@
     "slug": "api-go",
     "title": "Crie uma API de aulas em Go",
     "group": "Integração com Laravel Go",
-    "source": "https://laravel.com/go/docs/main/routing"
+    "source": "https://laravel.com/go/docs/routing"
   },
   {
     "slug": "proxy",
@@ -69,24 +69,591 @@
     "slug": "estante-vue",
     "title": "Projeto de catálogo em Vue e Go",
     "group": "Integração com Laravel Go",
-    "source": "https://laravel.com/go/docs/main/responses"
+    "source": "https://laravel.com/go/docs/responses"
   },
   {
     "slug": "teste-integrado",
     "title": "Verifique o contrato de dados",
     "group": "Integração com Laravel Go",
-    "source": "https://laravel.com/go/docs/main/testing"
+    "source": "https://laravel.com/go/docs/testing"
   },
   {
     "slug": "inertia-vue",
     "title": "Quando usar Vue com Inertia",
     "group": "Integração com Laravel Go",
-    "source": "https://laravel.com/go/docs/main/inertia"
+    "source": "https://laravel.com/go/docs/inertia"
   },
   {
     "slug": "publicacao",
     "title": "Build e publicação na mesma origem",
     "group": "Integração com Laravel Go",
     "source": "https://vite.dev/guide/static-deploy.html"
+  },
+  {
+    "slug": "vue-ref-introducao",
+    "title": "Como o Vue transforma estado em interface",
+    "group": "Guia • Primeiros passos",
+    "source": "https://vuejs.org/guide/introduction.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-inicio-rapido",
+    "title": "Playground, Vite e uso direto no HTML",
+    "group": "Guia • Primeiros passos",
+    "source": "https://vuejs.org/guide/quick-start.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-aplicacao",
+    "title": "A instância da aplicação e o componente raiz",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/application.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-sintaxe",
+    "title": "Texto, atributos e diretivas no template",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/template-syntax.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-estado",
+    "title": "Refs, proxies e as regras da reatividade",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/reactivity-fundamentals.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-computed",
+    "title": "Valores derivados e cache de computed",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/computed.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-estilos",
+    "title": "Classes condicionais e estilos calculados",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/class-and-style.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-condicionais",
+    "title": "Escolha entre v-if e v-show",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/conditional.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-listas",
+    "title": "Listas, identidade dos itens e ordenação",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/list.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-eventos-dom",
+    "title": "Eventos do DOM e modificadores",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/event-handling.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-formularios",
+    "title": "O contrato de v-model nos campos nativos",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/forms.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-watchers",
+    "title": "Watchers, cancelamento e momento da execução",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/watchers.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-template-refs",
+    "title": "Acesso ao DOM com template refs",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/template-refs.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-bases-componentes",
+    "title": "Componentes como unidades de interface",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/component-basics.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-ciclo",
+    "title": "Ciclo de vida e limpeza de recursos",
+    "group": "Guia • Fundamentos",
+    "source": "https://vuejs.org/guide/essentials/lifecycle.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-registro",
+    "title": "Registro e resolução de componentes",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/registration.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-props",
+    "title": "Props, validação e fluxo de dados",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/props.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-eventos-componentes",
+    "title": "Eventos públicos e payloads",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/events.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-modelos",
+    "title": "v-model em componentes de formulário",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/v-model.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-atributos",
+    "title": "Fallthrough attributes e destino dos listeners",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/attrs.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-conteudo",
+    "title": "Slots nomeados, condicionais e scoped slots",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/slots.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-injecao",
+    "title": "Provide, inject e estado compartilhado por uma árvore",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/provide-inject.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-assincronos",
+    "title": "Componentes assíncronos e hidratação sob demanda",
+    "group": "Guia • Componentes em detalhe",
+    "source": "https://vuejs.org/guide/components/async.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-composables",
+    "title": "Composables com entrada flexível e descarte",
+    "group": "Guia • Reutilização",
+    "source": "https://vuejs.org/guide/reusability/composables.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-diretivas",
+    "title": "Diretivas personalizadas para operações no DOM",
+    "group": "Guia • Reutilização",
+    "source": "https://vuejs.org/guide/reusability/custom-directives.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-plugins",
+    "title": "Plugins e configuração por aplicação",
+    "group": "Guia • Reutilização",
+    "source": "https://vuejs.org/guide/reusability/plugins.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-transition",
+    "title": "Entrada e saída de um elemento com Transition",
+    "group": "Guia • Componentes integrados",
+    "source": "https://vuejs.org/guide/built-ins/transition.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-transition-group",
+    "title": "Reordenação animada com TransitionGroup",
+    "group": "Guia • Componentes integrados",
+    "source": "https://vuejs.org/guide/built-ins/transition-group.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-keep-alive",
+    "title": "Estado de abas com KeepAlive",
+    "group": "Guia • Componentes integrados",
+    "source": "https://vuejs.org/guide/built-ins/keep-alive.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-teleport",
+    "title": "Onde Teleport coloca o conteúdo",
+    "group": "Guia • Componentes integrados",
+    "source": "https://vuejs.org/guide/built-ins/teleport.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-suspense",
+    "title": "Coordenação de dependências com Suspense",
+    "group": "Guia • Componentes integrados",
+    "source": "https://vuejs.org/guide/built-ins/suspense.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-sfc",
+    "title": "Como um arquivo .vue vira um componente",
+    "group": "Guia • Aplicações maiores",
+    "source": "https://vuejs.org/guide/scaling-up/sfc.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-ferramentas",
+    "title": "Ferramentas de desenvolvimento e diagnóstico",
+    "group": "Guia • Aplicações maiores",
+    "source": "https://vuejs.org/guide/scaling-up/tooling.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-rotas",
+    "title": "Navegação com Vue Router e rotas no servidor",
+    "group": "Guia • Aplicações maiores",
+    "source": "https://vuejs.org/guide/scaling-up/routing.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-estado-global",
+    "title": "Onde guardar o estado e como usar Pinia",
+    "group": "Guia • Aplicações maiores",
+    "source": "https://vuejs.org/guide/scaling-up/state-management.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-testes",
+    "title": "Testes de funções, componentes e jornadas",
+    "group": "Guia • Aplicações maiores",
+    "source": "https://vuejs.org/guide/scaling-up/testing.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-ssr",
+    "title": "HTML no servidor e hidratação no cliente",
+    "group": "Guia • Aplicações maiores",
+    "source": "https://vuejs.org/guide/scaling-up/ssr.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-producao",
+    "title": "Preparação e diagnóstico do build de produção",
+    "group": "Guia • Boas práticas",
+    "source": "https://vuejs.org/guide/best-practices/production-deployment.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-desempenho",
+    "title": "Como medir carregamento e atualizações",
+    "group": "Guia • Boas práticas",
+    "source": "https://vuejs.org/guide/best-practices/performance.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-acessibilidade",
+    "title": "Navegação, foco e formulários acessíveis",
+    "group": "Guia • Boas práticas",
+    "source": "https://vuejs.org/guide/best-practices/accessibility.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-seguranca",
+    "title": "Texto confiável, HTML e limites do cliente",
+    "group": "Guia • Boas práticas",
+    "source": "https://vuejs.org/guide/best-practices/security.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-typescript",
+    "title": "TypeScript no projeto e no template",
+    "group": "Guia • TypeScript",
+    "source": "https://vuejs.org/guide/typescript/overview.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-ts-composition",
+    "title": "Tipos para props, eventos, refs e injeção",
+    "group": "Guia • TypeScript",
+    "source": "https://vuejs.org/guide/typescript/composition-api.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-ts-options",
+    "title": "TypeScript na Options API e no objeto this",
+    "group": "Guia • TypeScript",
+    "source": "https://vuejs.org/guide/typescript/options-api.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-arquiteturas",
+    "title": "Vue em páginas tradicionais, SPAs e sites estáticos",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/ways-of-using-vue.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-composition-faq",
+    "title": "Por que usar Composition API",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/composition-api-faq.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-reatividade-interna",
+    "title": "Como Vue acompanha dependências reativas",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/reactivity-in-depth.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-renderizacao",
+    "title": "Do template ao virtual DOM",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/rendering-mechanism.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-render-jsx",
+    "title": "Render functions, JSX e componentes funcionais",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/render-function.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-web-components",
+    "title": "Vue e Custom Elements",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/web-components.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-animacao",
+    "title": "Animações guiadas por classes e estado",
+    "group": "Guia • Tópicos avançados",
+    "source": "https://vuejs.org/guide/extras/animation.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-aplicacao",
+    "title": "Criação, configuração e encerramento da aplicação",
+    "group": "API global",
+    "source": "https://vuejs.org/api/application.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-funcoes",
+    "title": "Versão, nextTick e definição de componentes",
+    "group": "API global",
+    "source": "https://vuejs.org/api/general.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-setup",
+    "title": "O contrato da função setup",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/composition-api-setup.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-reatividade",
+    "title": "Núcleo reativo e controle de efeitos",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/reactivity-core.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-utilitarios",
+    "title": "Conversões e inspeção de valores reativos",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/reactivity-utilities.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-avancada",
+    "title": "Reatividade superficial, customRef e escopos",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/reactivity-advanced.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-hooks",
+    "title": "Hooks da Composition API por fase",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/composition-api-lifecycle.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-injecao",
+    "title": "Injeção de dependências e valores opcionais",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/composition-api-dependency-injection.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-helpers",
+    "title": "Helpers de contexto, modelos e identificadores",
+    "group": "API • Composition API",
+    "source": "https://vuejs.org/api/composition-api-helpers.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-options-estado",
+    "title": "Estado e contratos na Options API",
+    "group": "API • Options API",
+    "source": "https://vuejs.org/api/options-state.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-options-render",
+    "title": "Templates e funções de renderização na Options API",
+    "group": "API • Options API",
+    "source": "https://vuejs.org/api/options-rendering.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-options-ciclo",
+    "title": "Hooks da Options API e ordem da instância",
+    "group": "API • Options API",
+    "source": "https://vuejs.org/api/options-lifecycle.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-options-composicao",
+    "title": "Composição de opções, dependências e mixins",
+    "group": "API • Options API",
+    "source": "https://vuejs.org/api/options-composition.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-options-registro",
+    "title": "Nome, herança de atributos e registros locais",
+    "group": "API • Options API",
+    "source": "https://vuejs.org/api/options-misc.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-instancia",
+    "title": "Propriedades e métodos da instância pública",
+    "group": "API • Options API",
+    "source": "https://vuejs.org/api/component-instance.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-diretivas",
+    "title": "Diretivas integradas do Vue",
+    "group": "API • Recursos integrados",
+    "source": "https://vuejs.org/api/built-in-directives.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-componentes",
+    "title": "Componentes integrados e suas responsabilidades",
+    "group": "API • Recursos integrados",
+    "source": "https://vuejs.org/api/built-in-components.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-elementos",
+    "title": "Elementos especiais no template",
+    "group": "API • Recursos integrados",
+    "source": "https://vuejs.org/api/built-in-special-elements.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-atributos",
+    "title": "Atributos especiais key, ref e is",
+    "group": "API • Recursos integrados",
+    "source": "https://vuejs.org/api/built-in-special-attributes.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-sfc",
+    "title": "Especificação dos blocos de um SFC",
+    "group": "API • Single-File Components",
+    "source": "https://vuejs.org/api/sfc-spec.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-script-setup",
+    "title": "Macros e escopo de script setup",
+    "group": "API • Single-File Components",
+    "source": "https://vuejs.org/api/sfc-script-setup.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-css",
+    "title": "CSS com escopo local, módulos e variáveis reativas",
+    "group": "API • Single-File Components",
+    "source": "https://vuejs.org/api/sfc-css-features.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-custom-elements",
+    "title": "Construtores e host de Custom Elements",
+    "group": "API • Integração e ferramentas",
+    "source": "https://vuejs.org/api/custom-elements.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-vnodes",
+    "title": "Construção e transformação de VNodes",
+    "group": "API • Integração e ferramentas",
+    "source": "https://vuejs.org/api/render-function.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-servidor",
+    "title": "Renderização em string, streams e contexto de SSR",
+    "group": "API • Integração e ferramentas",
+    "source": "https://vuejs.org/api/ssr.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-tipos",
+    "title": "Tipos utilitários e extensão do Vue",
+    "group": "API • Integração e ferramentas",
+    "source": "https://vuejs.org/api/utility-types.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-renderer",
+    "title": "Um renderizador Vue fora do DOM",
+    "group": "API • Integração e ferramentas",
+    "source": "https://vuejs.org/api/custom-renderer.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-api-flags",
+    "title": "Flags de compilação e diagnóstico em produção",
+    "group": "API • Integração e ferramentas",
+    "source": "https://vuejs.org/api/compile-time-flags.html",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-glossario",
+    "title": "Glossário aplicado de Vue 3",
+    "group": "Referências práticas",
+    "source": "https://vuejs.org/glossary/",
+    "kind": "doc"
+  },
+  {
+    "slug": "vue-ref-erros",
+    "title": "Códigos de erro de produção do Vue 3",
+    "group": "Referências práticas",
+    "source": "https://vuejs.org/error-reference/",
+    "kind": "doc"
   }
 ]

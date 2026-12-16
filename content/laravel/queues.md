@@ -133,7 +133,7 @@ package jobs
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/model"
 
 	"app/models"
 	"app/store"
@@ -279,9 +279,9 @@ Chame `queue.Dispatch` depois de registrar os dados necessários ao trabalho. No
 package podcasts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/queue"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/queue"
+	"go.laravel.com/web"
 
 	"app/jobs"
 	"app/models"
@@ -466,7 +466,7 @@ package jobs
 import (
 	"context"
 
-	"github.com/laravel/go-framework/rate"
+	"go.laravel.com/rate"
 )
 
 func MailRateLimit(ctx context.Context, next func(ctx context.Context) error) error {
@@ -905,8 +905,8 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/queuetest"
+	"go.laravel.com/model"
+	"go.laravel.com/queuetest"
 
 	"app/jobs"
 	"app/models"

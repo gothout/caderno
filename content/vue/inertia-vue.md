@@ -2,9 +2,9 @@ Na estante anterior, o Vue inicia a busca e o servidor responde JSON. Quando os 
 
 ## Veja o caminho dos dados
 
-Na linha `main`, o projeto inicial usa React. A rota de boas-vindas aponta para `handlers/welcome` e o handler retorna uma página chamada `Welcome` com a propriedade `laravelVersion`. O middleware do grupo web prepara a navegação com Inertia. A primeira requisição recebe o documento HTML. Nas visitas seguintes feitas pelos componentes de navegação do Inertia, o cliente pode receber apenas os dados de página.
+O projeto inicial do Laravel Go que usamos aqui inclui React. A rota de boas-vindas aponta para `handlers/welcome` e o handler retorna uma página chamada `Welcome` com a propriedade `laravelVersion`. O middleware do grupo web prepara a navegação com Inertia. A primeira requisição recebe o documento HTML. Nas visitas seguintes feitas pelos componentes de navegação do Inertia, o cliente pode receber apenas os dados de página.
 
-Para experimentar, use uma cópia de estudo da aplicação Go ao lado de `go-framework` e mantenha a estante Vue anterior como está. Se o laboratório ainda não tiver banco e tabelas de sessão, configure `SESSION_DRIVER=file` no arquivo local `.env` deste exercício. Mantenha a chave gerada na instalação e confirme que a pasta `storage` é gravável.
+Para experimentar, use uma cópia de estudo da aplicação Laravel Go e mantenha a estante Vue anterior como está. Se o laboratório ainda não tiver banco e tabelas de sessão, configure `SESSION_DRIVER=file` no arquivo local `.env` deste exercício. Mantenha a chave gerada na instalação e confirme que a pasta `storage` é gravável.
 
 ## Adapte a entrada do cliente
 

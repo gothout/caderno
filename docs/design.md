@@ -7,8 +7,11 @@ A paleta combina fundo de noite #0b0f17, superfícies #121823, linhas #242d3b, t
     Navegação    Meus estudos                 Busca    Sequência    Tema
                  Aula atual + Ler e Ouvir       | Paisagem noturna
     Trilhas      Trilhas de estudo              Filtro por área
-                 Laravel Go       Go            HTML
-                 CSS              JavaScript    Vue
+                 Go               HTML          CSS
+                 JavaScript       Laravel Go    Vue
     Meta diária  Próximas aulas
 
 No celular, o menu vira uma gaveta e o player continua acessível ao alternar de aula. No leitor, o índice substitui os atalhos laterais e o artigo ocupa o centro. A paisagem dá identidade às trilhas e sai do caminho durante a leitura. Acentos de cor também são identificados por nome e ícone. O desenho segue princípios de legibilidade, alvos de toque, movimento reduzido e contraste das skills Taste e Frontend Design, adaptados a um leitor de documentação com rolagem livre.
+
+
+O plano de estudos tem seis etapas abertas. Na linha do tempo, o ponto atual aparece em texto e com contorno, e as etapas concluídas recebem um ícone de marcação. O bloco Para hoje calcula a seleção pela meta de minutos. A posição do percurso fica separada da última leitura da biblioteca. A consulta técnica abre dentro da trilha e traz a explicação antes da sintaxe para orientar quem ainda está aprendendo os nomes.

@@ -21,8 +21,8 @@ Com `urls.Route`, informe o nome e os parâmetros necessários. Trate o erro se 
 package users
 
 import (
-	"github.com/laravel/go-framework/urls"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/urls"
+	"go.laravel.com/web"
 )
 
 func Store(r *web.Request) *web.Response {
@@ -121,9 +121,9 @@ package commands
 import (
 	"context"
 
-	"github.com/laravel/go-framework/console"
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/urls"
+	"go.laravel.com/console"
+	"go.laravel.com/date"
+	"go.laravel.com/urls"
 )
 
 // ReportLink prints a signed link to this month's report.
@@ -191,9 +191,9 @@ Associe `ValidateSignature` à rota. A ausência de assinatura, uma alteração 
 package routes
 
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
+	"go.laravel.com/routing"
 
 	"app/handlers/newsletter"
 )
@@ -232,8 +232,8 @@ package bootstrap
 import (
 	"errors"
 
-	"github.com/laravel/go-framework/urls"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/urls"
+	"go.laravel.com/web"
 )
 
 func renderError(r *web.Request, err error) *web.Response {
@@ -257,7 +257,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/laravel/go-framework/urls"
+	"go.laravel.com/urls"
 
 	"app/tests"
 )

@@ -24,7 +24,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createFeaturesTable(ctx context.Context) error {
@@ -51,8 +51,8 @@ package features
 import (
 	"context"
 
-	"github.com/laravel/go-framework/feature"
-	"github.com/laravel/go-framework/lottery"
+	"go.laravel.com/feature"
+	"go.laravel.com/lottery"
 
 	"app/models"
 )
@@ -97,7 +97,7 @@ package features
 import (
 	"context"
 
-	"github.com/laravel/go-framework/feature"
+	"go.laravel.com/feature"
 
 	"app/models"
 	"app/services"
@@ -156,8 +156,8 @@ func (u *User) FeatureScope() string {
 package servers
 
 import (
-	"github.com/laravel/go-framework/feature"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/feature"
+	"go.laravel.com/web"
 
 	"app/features"
 	"app/handlers/servers/v1"
@@ -247,34 +247,29 @@ active, err := feature.Active(r, features.MaintenanceBanner)
 <a name="middleware"></a>
 ### Proteger a rota
 
-Adicione `middleware.EnsureFeatureIsActive` e a função que localiza o escopo na requisição. Uma pessoa sem o recurso recebe 400 por padrão. É possível fornecer uma resposta alternativa. Para exigir duas condições, registre as duas verificações. Em uma regra de equipe, obtenha a equipe correta antes de avaliar a disponibilidade.
+Use `middleware.RequireFeature` na rota. Ele identifica o usuário da requisição quando a flag é individual. Para uma flag global, a verificação vale para a aplicação inteira. Se a flag estiver inativa, a resposta padrão é 400. Passe uma função a `Otherwise` para orientar a pessoa a escolher um plano. Para indicar outro escopo, use `For`.
 
 ```go
 package routes
 
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/routing"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
+	"go.laravel.com/routing"
+	"go.laravel.com/web"
 
 	"app/features"
 	"app/handlers/servers"
-	"app/models"
 )
 
 func API(route *routing.Router, cfg *config.Config) {
-	route.Middleware(middleware.EnsureFeatureIsActive(features.NewAPI, loggedIn)).
+	route.Middleware(middleware.RequireFeature(features.NewAPI)).
 		Get("/servers", servers.Index)
-}
-
-func loggedIn(r *web.Request) (*models.User, error) {
-	return r.User[models.User](), nil
 }
 ```
 
 ```go
-route.Middleware(middleware.EnsureFeatureIsActive(features.NewAPI, loggedIn).Otherwise(func(r *web.Request) *web.Response {
+route.Middleware(middleware.RequireFeature(features.NewAPI).Otherwise(func(r *web.Request) *web.Response {
 	return web.Redirect("/upgrade")
 })).Get("/servers", servers.Index)
 ```
@@ -388,9 +383,9 @@ package admin
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/feature"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/feature"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -451,7 +446,7 @@ return laravel.Options{
 <a name="testing"></a>
 ## Testes previsíveis
 
-O armazenamento em memória começa vazio em cada teste. Com `laraveltest.FakeFeature`, fixe a decisão para todos os escopos e verifique a tela esperada. Para conferir diferenças entre contas, atribua variantes específicas a cada usuário. Controle o resultado de sorteios para que o teste não dependa da sorte.
+O armazenamento em memória começa vazio em cada teste. Com `feature.Fake`, fixe a decisão para todos os escopos e verifique a tela esperada. Para conferir diferenças entre contas, atribua variantes específicas a cada usuário. Controle o resultado de sorteios para que o teste não dependa da sorte.
 
 ```go
 package feature_test
@@ -459,17 +454,16 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
+	"go.laravel.com/feature"
 
 	"app/features"
 	"app/tests"
 )
 
 func TestTheNewAPIListsServers(t *testing.T) {
-	client := tests.New(t,
-		laraveltest.FakeFeature(features.NewAPI, true),
-		laraveltest.FakeFeature(features.PurchaseButton, features.TartOrange),
-	)
+	client := tests.New(t)
+	feature.Fake(client.Context(), features.NewAPI, true)
+	feature.Fake(client.Context(), features.PurchaseButton, features.TartOrange)
 
 	client.Get("/api/servers").AssertOK()
 }

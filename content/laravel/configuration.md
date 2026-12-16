@@ -44,8 +44,8 @@ package emails
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/config"
+	"go.laravel.com/web"
 )
 
 func Preview(r *web.Request) *web.Response {
@@ -85,8 +85,8 @@ Imagine um banco para a loja e outro para relatórios. Uma única URL já não r
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
 )
 
 func Options() laravel.Options {
@@ -117,8 +117,8 @@ package services
 import (
 	"context"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
 
 	"app/billing"
 )
@@ -149,7 +149,7 @@ timeout := config.Value(env, "BILLING_TIMEOUT", 10*time.Second, time.ParseDurati
 package invoices
 
 import (
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 
 	"app/services"
 )
@@ -194,7 +194,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
+	"go.laravel.com/laraveltest"
 
 	"app/bootstrap"
 )

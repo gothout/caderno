@@ -19,8 +19,8 @@ Para saltar direto à página oito, use uma lista numerada. Se bastam os botões
 package subscribers
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/web"
 )
 
 type Subscriber struct {
@@ -53,8 +53,8 @@ Na consulta de um model, o tipo já está definido. Mantenha a ordenação está
 package posts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -215,9 +215,9 @@ Se o resultado veio de SQL direto, use `page.Offset()` para calcular quantas lin
 package subscribers
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/pagination"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/pagination"
+	"go.laravel.com/web"
 )
 
 type Subscriber struct {
@@ -319,9 +319,9 @@ package posts
 import (
 	"context"
 
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )

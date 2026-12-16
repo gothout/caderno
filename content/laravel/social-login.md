@@ -67,7 +67,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func addSocialLoginToUsersTable(ctx context.Context) error {
@@ -129,8 +129,8 @@ O nome precisa corresponder a Google, GitHub ou Microsoft nos formatos aceitos p
 package sociallogin
 
 import (
-	"github.com/laravel/go-framework/auth/social"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth/social"
+	"go.laravel.com/web"
 )
 
 func Redirect(r *web.Request) *web.Response {
@@ -163,13 +163,13 @@ import (
 	"database/sql"
 	"errors"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/auth/social"
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/auth/social"
+	"go.laravel.com/date"
+	"go.laravel.com/db"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -329,8 +329,8 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/auth/social"
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/auth/social"
+	"go.laravel.com/db"
 
 	"app/tests"
 )

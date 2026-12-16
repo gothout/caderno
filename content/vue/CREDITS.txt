@@ -1,0 +1,19 @@
+Referência de Vue 3 em português do Brasil
+
+Os capítulos vue-ref-* usam a organização e a terminologia da documentação
+do Vue 3. O texto didático, os exemplos e as perguntas foram escritos em
+português para o Caderno. A seleção, as explicações e os exercícios foram
+adaptados para o estudo de aplicações web. Os links de cada capítulo
+apontam às páginas correspondentes do projeto Vue.js.
+
+Guia oficial https://vuejs.org/guide/introduction.html
+Referência da API https://vuejs.org/api/
+Glossário https://vuejs.org/glossary/
+Códigos de erro https://vuejs.org/error-reference/
+Fonte editorial https://github.com/vuejs/docs
+Copyright (c) 2019-present, Yuxi (Evan) You and Vue documentation contributors
+Licença da documentação original CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/vuejs/docs/blob/main/LICENSE
+
+Este material é independente. A equipe do Vue não revisou estes capítulos.

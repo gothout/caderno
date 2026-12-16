@@ -1,3 +1,4 @@
+import { buildIndices } from './indices.mjs'
 import { terms } from '../src/glossary.js'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -19,16 +20,17 @@ const tracks = [
   ['javascript', 'JavaScript', 'Front-end', '#f7d244', logos, 'javascript'],
   ['vue', 'Vue.js', 'Front-end', '#46cf9d', logos, 'vue'],
 ]
-const questions = Object.fromEntries(
-  fs
-    .readFileSync('tools/audio/perguntas.txt', 'utf8')
-    .trim()
-    .split('\n')
-    .map((line) => {
-      const i = line.indexOf(' ')
-      return [line.slice(0, i), line.slice(i + 1)]
-    }),
-)
+const questions = Object.create(null)
+for (const file of fs.readdirSync('tools/audio').filter((n) => /^perguntas.*[.]txt$/.test(n))) {
+  for (const line of fs.readFileSync('tools/audio/' + file, 'utf8').split(/\r?\n/)) {
+    if (!line.trim()) continue
+    const i = line.indexOf(' '),
+      slug = line.slice(0, i)
+    if (i < 1 || questions[slug] || !line.endsWith('?'))
+      throw Error('Pergunta inválida ou repetida em ' + slug)
+    questions[slug] = line.slice(i + 1)
+  }
+}
 const hash = (s) => createHash('sha256').update(s).digest('hex')
 const read = (file) => fs.readFileSync(file, 'utf8')
 const put = (file, data) =>
@@ -232,3 +234,4 @@ console.log(
   broken.length,
   'âncoras a revisar.',
 )
+buildIndices(catalog, root)

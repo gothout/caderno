@@ -2,16 +2,15 @@ O catálogo precisa de um endereço estável para o Vue consultar. Vamos expor u
 
 ## Prepare o backend
 
-Esta prática usa a linha `main` do Laravel Go, em desenvolvimento. Consulte a [instalação oficial](https://laravel.com/go/docs/main/installation) e preserve a estrutura do projeto gerado. O exemplo parte de um ambiente com Go 1.27 ou posterior e o esqueleto da aplicação ao lado de `go-framework`, conforme o `replace` em `go.mod`. Use uma pasta nova para este laboratório, separada de `estante-vue`.
+Use a [instalação do Laravel Go](../laravel/installation.md) para preparar Go 1.27 ou posterior, Git, Node.js e a Laravel CLI. Se você já está no projeto de estudo, aproveite a aplicação existente. Caso contrário, crie o laboratório em uma pasta separada de `estante-vue`.
 
 ```shell
-mkdir laboratorio-go
+laravel new laboratorio-go --go
 cd laboratorio-go
-git clone --branch main --depth 1 https://github.com/laravel/go-framework.git
-git clone --branch main --depth 1 https://github.com/laravel/go.git
-cd go
-go run . key:generate
+go list -m go.laravel.com
 ```
+
+O exemplo foi conferido com `go.laravel.com v0.4.0`. O módulo `app` representa o seu projeto. Os imports de `go.laravel.com` são do framework.
 
 Mantenha o arquivo `.env` local. A configuração padrão inclui PostgreSQL. Para as partes da aplicação que usam o banco, configure uma base de estudo e siga as instruções de migração da trilha de Laravel Go. A rota a seguir lê dados fixos em memória.
 
@@ -23,7 +22,7 @@ Abra `routes/api.go`. Dentro da função `API`, acrescente a linha abaixo ao lad
 route.Get("/aulas", listarAulas)
 ```
 
-No mesmo arquivo, depois do fechamento da função, adicione a estrutura e o handler. O esqueleto já importa o pacote `github.com/laravel/go-framework/web`.
+No mesmo arquivo, depois do fechamento da função, adicione a estrutura e o handler. O esqueleto já importa o pacote `go.laravel.com/web`.
 
 ```go
 type Aula struct {

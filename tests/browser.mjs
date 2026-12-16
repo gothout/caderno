@@ -11,7 +11,7 @@ const temp = await mkdtemp(path.join(tmpdir(), 'caderno-test-'))
 const errors = []
 async function create(width = 1366, height = 930) {
   const p = await browser.newPage({ viewport: { width, height }, locale: 'pt-BR' })
-  p.setDefaultTimeout(9000)
+  p.setDefaultTimeout(process.env.SITE ? 30000 : 9000)
   p.on('pageerror', (e) => errors.push(e.message))
   p.on('console', (e) => {
     if (['error', 'warning'].includes(e.type())) console.log(e.type(), e.text().slice(0, 165))
@@ -25,13 +25,27 @@ const hasNoOverflow = async (p) =>
     await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1),
     p.url() + ' excedeu a largura',
   )
+async function lookup(p, id, term, expected, inside) {
+  await p.goto(base + '#/trilha/' + id + '/docs')
+  await p.locator('.reference>summary').click()
+  await p.getByLabel('Consultar índice técnico').fill(term)
+  const entry = p.locator('.reference .entry').first()
+  await entry.locator('summary code').getByText(expected, { exact: true }).waitFor()
+  await entry.locator('summary').click()
+  if (inside) assert.match(await entry.locator('.answer').textContent(), inside)
+  await hasNoOverflow(p)
+  await entry.locator('.answer a[href^="#/aula/"]').click()
+  await p.locator('.prose').waitFor()
+  assert.ok(p.url().includes('#/aula/' + id + '/'))
+}
 try {
   const p = await create()
   assert.equal(await p.locator('.track').count(), 6)
   await p.locator('.tabs button').nth(2).click()
   assert.equal(await p.locator('.track').count(), 4)
   await p.locator('.tabs button').first().click()
-  await p.locator('.hero .primary').click()
+  assert.match(await p.locator('.hero .primary').getAttribute('href'), /go\/instalacao$/)
+  await p.goto(base + '#/aula/laravel/arquitetura')
   await p.locator('.prose').waitFor()
   assert.equal(await p.locator('.route-stops button').count(), 7)
   for (let n = 1; n < 7; n++) await p.locator('.journey .btn').click()
@@ -100,14 +114,46 @@ try {
   await hasNoOverflow(m)
   await m.locator('.player .close').click()
   await m.locator('.mobile-nav a[href="#/plano"]').click()
-  await m.locator('.phase a').first().waitFor({ state: 'attached' })
-  const n = await m.locator('.phase a').count()
-  assert.equal(n, 204)
+  await m.locator('.road').waitFor()
+  assert.deepEqual(await m.locator('.road>li').evaluateAll((rows) => rows.map((r) => r.dataset.id)), [
+    'go',
+    'html',
+    'css',
+    'javascript',
+    'laravel',
+    'vue',
+  ])
+  assert.equal(await m.locator('.road .here').getAttribute('data-id'), 'laravel')
+  await m.locator('[data-id="javascript"] .step-head').click()
+  await m.locator('[data-id="javascript"] .steps a').first().click()
+  await m.locator('.prose').waitFor()
+  await m.goto(base + '#/plano')
+  await m.locator('.road .here[data-id="javascript"]').waitFor()
+  await m.locator('.road .here .step-actions a:last-child').click()
+  await m.locator('.library-tabs a[aria-current=page]').filter({ hasText: 'Documentação' }).waitFor()
+  await m.locator('.lesson-list .row-link').first().click()
+  await m.locator('.prose').waitFor()
+  assert.match(m.url(), /js-ref-/)
+  await m.goto(base + '#/plano')
+  await m.locator('.road .here[data-id="javascript"]').waitFor()
   console.log('Importação, áudio e plano no celular passaram.')
+  await m.setViewportSize({ width: 320, height: 820 })
+  for (const args of [
+    ['javascript', 'Array.prototype.map()', 'Array.map', /Transformam/i],
+    ['laravel', 'go.laravel.com/web', 'go.laravel.com/web', /func Text/],
+    ['go', 'net/http.ListenAndServe', 'net/http', /func ListenAndServe/],
+    ['vue', 'computed()', 'computed()', /cache/],
+    ['html', 'input', '<input>'],
+    ['css', 'display', 'display', /display-outside/],
+  ])
+    await lookup(m, ...args)
+  console.log('Consultas técnicas e links para as seis trilhas passaram no celular.')
   for (const width of [320, 390, 680, 768, 900, 1024, 1200, 1440]) {
     await m.setViewportSize({ width, height: 880 })
     for (const [url, sel] of [
       ['inicio', '.hero'],
+      ['plano', '.road'],
+      ['trilha/go/docs', '.library-tabs'],
       ['trilha/laravel', '.track-detail'],
       ['aula/laravel/installation', '.prose'],
       ['podcasts', '.podcast-summary'],
@@ -119,7 +165,7 @@ try {
     }
     console.log('Layout passou em', width, 'px.')
   }
-  await p.waitForFunction(() => !!navigator.serviceWorker.controller, {}, { timeout: 60000 })
+  await p.waitForFunction(() => !!navigator.serviceWorker.controller, {}, { timeout: 120000 })
   await p.context().setOffline(true)
   await p.reload({ waitUntil: 'domcontentloaded' })
   await p.goto(base + '#/aula/laravel/deployment')
@@ -135,6 +181,7 @@ try {
   await p.goto(base + '#/aula/vue/ambiente')
   await p.locator('.lab summary').click()
   await p.frameLocator('.lab iframe').locator('body').waitFor()
+  await lookup(p, 'laravel', 'routing', 'go.laravel.com/routing', /type Router/)
   console.log('Leitor, busca, glossário e laboratório offline passaram.')
   assert.deepEqual(errors, [])
 } catch (e) {

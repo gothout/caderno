@@ -1,0 +1,554 @@
+{
+  "a": {
+    "slug": "html-ref-links",
+    "text": "Cria um link quando tem href. Dê ao texto um nome que faça sentido fora do parágrafo."
+  },
+  "abbr": {
+    "slug": "html-ref-texto",
+    "text": "Identifica uma abreviação. Escreva o significado por extenso na primeira vez."
+  },
+  "acronym": {
+    "slug": "html-ref-consulta",
+    "text": "Marcação antiga para siglas. Use abbr para siglas e abreviações."
+  },
+  "address": {
+    "slug": "html-ref-regioes",
+    "text": "Reúne os dados de contato do autor ou responsável pelo artigo ou documento."
+  },
+  "area": {
+    "slug": "html-ref-imagens",
+    "text": "Define uma região de um mapa de imagem. Combine shape e coords com um destino e um texto alternativo."
+  },
+  "article": {
+    "slug": "html-ref-regioes",
+    "text": "Agrupa uma publicação que pode circular de forma independente, como uma notícia ou uma resenha."
+  },
+  "aside": {
+    "slug": "html-ref-regioes",
+    "text": "Indica conteúdo complementar, como leituras relacionadas a um capítulo."
+  },
+  "audio": {
+    "slug": "html-ref-midia",
+    "text": "Incorpora áudio. Ofereça controles e um link para a transcrição."
+  },
+  "b": {
+    "slug": "html-ref-texto",
+    "text": "Chama atenção para uma expressão sem dar a ela importância adicional."
+  },
+  "base": {
+    "slug": "html-ref-estrutura",
+    "text": "Define o endereço base dos caminhos relativos ou o destino padrão dos links. Use no head."
+  },
+  "bdi": {
+    "slug": "html-ref-idiomas",
+    "text": "Isola o sentido de escrita de um trecho desconhecido, como um nome vindo de um cadastro."
+  },
+  "bdo": {
+    "slug": "html-ref-idiomas",
+    "text": "Força a direção de escrita do conteúdo conforme o atributo dir."
+  },
+  "big": {
+    "slug": "html-ref-consulta",
+    "text": "Aumentava o tamanho do texto. Escolha um elemento pelo significado e ajuste font-size no CSS."
+  },
+  "blockquote": {
+    "slug": "html-ref-texto",
+    "text": "Delimita uma citação em bloco. A fonte pode ser identificada pelo atributo cite."
+  },
+  "body": {
+    "slug": "html-ref-estrutura",
+    "text": "Contém o conteúdo da página apresentado no navegador."
+  },
+  "br": {
+    "slug": "html-ref-texto",
+    "text": "Quebra uma linha onde a quebra tem significado, como em versos."
+  },
+  "button": {
+    "slug": "html-ref-formularios",
+    "text": "Cria um botão que aceita conteúdo. Em formulários, explicite o type para evitar um envio sem intenção."
+  },
+  "camera": {
+    "slug": "html-ref-permissoes",
+    "text": "Proposta de controle de permissão para a câmera. Verifique o suporte e mantenha outro caminho para enviar uma foto."
+  },
+  "canvas": {
+    "slug": "html-ref-incorporacao",
+    "text": "Fornece uma área de desenho controlada por código. Descreva os dados importantes também em texto."
+  },
+  "caption": {
+    "slug": "html-ref-listas",
+    "text": "Apresenta o título ou a finalidade de uma tabela. Coloque no início de table."
+  },
+  "center": {
+    "slug": "html-ref-consulta",
+    "text": "Centralizava conteúdo. Alinhe texto com text-align e caixas com margens ou o layout adequado."
+  },
+  "cite": {
+    "slug": "html-ref-texto",
+    "text": "Identifica o título de uma obra citada, como o nome de um livro."
+  },
+  "code": {
+    "slug": "html-ref-texto",
+    "text": "Identifica código. Combine com pre para preservar recuos e quebras em blocos."
+  },
+  "col": {
+    "slug": "html-ref-listas",
+    "text": "Representa uma coluna ou conjunto de colunas dentro de colgroup."
+  },
+  "colgroup": {
+    "slug": "html-ref-listas",
+    "text": "Agrupa colunas da tabela para descrever propriedades em comum."
+  },
+  "data": {
+    "slug": "html-ref-datas",
+    "text": "Associa texto visível a um valor que o programa pode processar, como o código de um livro."
+  },
+  "datalist": {
+    "slug": "html-ref-input",
+    "text": "Oferece sugestões ao campo que aponta para a lista, sem restringir a entrada a essas opções."
+  },
+  "dd": {
+    "slug": "html-ref-listas",
+    "text": "Contém a descrição ou o valor associado aos termos anteriores em uma lista dl."
+  },
+  "del": {
+    "slug": "html-ref-texto",
+    "text": "Marca conteúdo removido durante uma revisão. Pode registrar a data da mudança."
+  },
+  "details": {
+    "slug": "html-ref-camadas",
+    "text": "Permite abrir e fechar um trecho. Use summary para descrever o que será exibido."
+  },
+  "dfn": {
+    "slug": "html-ref-texto",
+    "text": "Indica a ocorrência na qual o termo é definido. Coloque a explicação perto dele."
+  },
+  "dialog": {
+    "slug": "html-ref-camadas",
+    "text": "Representa uma janela de diálogo. Abra com showModal() quando o restante da página precisar ficar inerte."
+  },
+  "dir": {
+    "slug": "html-ref-consulta",
+    "text": "Elemento antigo para diretórios. Use ul para uma lista sem ordem."
+  },
+  "div": {
+    "slug": "html-ref-categorias",
+    "text": "Agrupa conteúdo sem acrescentar significado. Útil para layout e organização de componentes."
+  },
+  "dl": {
+    "slug": "html-ref-listas",
+    "text": "Relaciona grupos de termos e descrições, como uma ficha de autor."
+  },
+  "dt": {
+    "slug": "html-ref-listas",
+    "text": "Marca o termo ou rótulo que será explicado por um ou mais elementos dd."
+  },
+  "em": {
+    "slug": "html-ref-texto",
+    "text": "Muda a ênfase de uma palavra ou expressão na frase."
+  },
+  "embed": {
+    "slug": "html-ref-incorporacao",
+    "text": "Incorpora um recurso externo. Ofereça um link visível para quem não conseguir abri-lo."
+  },
+  "fencedframe": {
+    "slug": "html-ref-incorporacao",
+    "text": "Recurso experimental de incorporação com comunicação restrita entre o documento e o conteúdo incorporado."
+  },
+  "fieldset": {
+    "slug": "html-ref-formularios",
+    "text": "Agrupa campos relacionados. Dê um título ao grupo usando legend."
+  },
+  "figcaption": {
+    "slug": "html-ref-listas",
+    "text": "Fornece uma legenda ao conteúdo de figure. Pode ser seu primeiro ou último filho."
+  },
+  "figure": {
+    "slug": "html-ref-listas",
+    "text": "Agrupa uma ilustração, um exemplo ou outro bloco que faça sentido como unidade."
+  },
+  "font": {
+    "slug": "html-ref-consulta",
+    "text": "Definia cor, fonte e tamanho. Use as propriedades de tipografia do CSS."
+  },
+  "footer": {
+    "slug": "html-ref-regioes",
+    "text": "Fecha uma região com informações como autoria, data, links e condições de uso."
+  },
+  "form": {
+    "slug": "html-ref-formularios",
+    "text": "Reúne campos para envio. Escolha destino, método e codificação conforme a operação."
+  },
+  "frame": {
+    "slug": "html-ref-consulta",
+    "text": "Carregava um documento em uma região de frameset. Prefira navegação comum ou iframe para incorporações."
+  },
+  "frameset": {
+    "slug": "html-ref-consulta",
+    "text": "Dividia a janela em quadros independentes. Use CSS para distribuir as regiões da página."
+  },
+  "geolocation": {
+    "slug": "html-ref-permissoes",
+    "text": "Controle declarativo experimental para solicitar localização. Preserve a opção de digitar a cidade."
+  },
+  "head": {
+    "slug": "html-ref-estrutura",
+    "text": "Reúne metadados, título, estilos e instruções de carregamento."
+  },
+  "header": {
+    "slug": "html-ref-regioes",
+    "text": "Apresenta uma página ou região. Pode conter título, identificação e navegação."
+  },
+  "hgroup": {
+    "slug": "html-ref-regioes",
+    "text": "Reúne um título com parágrafos que funcionam como chamada ou subtítulo."
+  },
+  "hr": {
+    "slug": "html-ref-texto",
+    "text": "Indica uma mudança temática entre trechos de conteúdo."
+  },
+  "html": {
+    "slug": "html-ref-estrutura",
+    "text": "É a raiz do documento. Declare lang aqui para indicar o idioma principal."
+  },
+  "i": {
+    "slug": "html-ref-texto",
+    "text": "Marca uma expressão em outro registro, como um termo técnico ou uma voz diferente."
+  },
+  "iframe": {
+    "slug": "html-ref-incorporacao",
+    "text": "Abre outro documento dentro da página. Escolha um título claro e limite os recursos permitidos."
+  },
+  "img": {
+    "slug": "html-ref-imagens",
+    "text": "Apresenta uma imagem. Defina alt conforme a função dela e reserve espaço com width e height."
+  },
+  "input": {
+    "slug": "html-ref-input",
+    "text": "Cria um controle cujo comportamento depende de type. Use name quando precisar enviar o valor."
+  },
+  "ins": {
+    "slug": "html-ref-texto",
+    "text": "Marca conteúdo introduzido numa revisão. Pode acompanhar um trecho removido com del."
+  },
+  "install": {
+    "slug": "html-ref-permissoes",
+    "text": "Controle experimental relacionado à instalação de aplicações web. Mantenha as instruções de instalação pelo navegador."
+  },
+  "kbd": {
+    "slug": "html-ref-texto",
+    "text": "Representa algo que a pessoa digita ou aciona, como uma combinação de teclas."
+  },
+  "label": {
+    "slug": "html-ref-formularios",
+    "text": "Dá um nome a um controle. Associe pelo atributo for ou envolva o controle com a tag."
+  },
+  "legend": {
+    "slug": "html-ref-formularios",
+    "text": "Apresenta a pergunta ou o nome de um grupo de campos em fieldset."
+  },
+  "li": {
+    "slug": "html-ref-listas",
+    "text": "Representa um item de uma lista ordenada, não ordenada ou de comandos."
+  },
+  "link": {
+    "slug": "html-ref-links",
+    "text": "Descreve uma relação com outro recurso, como uma folha de estilos."
+  },
+  "main": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica o conteúdo central do documento. Mantenha apenas um visível."
+  },
+  "map": {
+    "slug": "html-ref-imagens",
+    "text": "Agrupa regiões clicáveis da imagem que usa esse mapa pelo atributo usemap."
+  },
+  "mark": {
+    "slug": "html-ref-texto",
+    "text": "Destaca um trecho relevante na situação atual, como a palavra encontrada na busca."
+  },
+  "marquee": {
+    "slug": "html-ref-consulta",
+    "text": "Movia texto automaticamente. Prefira apresentar a informação parada e permita pausar qualquer movimento."
+  },
+  "menu": {
+    "slug": "html-ref-listas",
+    "text": "Reúne uma lista de comandos. Organize os itens em li."
+  },
+  "meta": {
+    "slug": "html-ref-estrutura",
+    "text": "Declara metadados como codificação, descrição e configuração do viewport."
+  },
+  "meter": {
+    "slug": "html-ref-datas",
+    "text": "Indica uma medição em escala conhecida, como espaço ocupado em disco."
+  },
+  "microphone": {
+    "slug": "html-ref-permissoes",
+    "text": "Controle experimental para permissão de microfone. Informe a finalidade antes de pedir acesso."
+  },
+  "model": {
+    "slug": "html-ref-incorporacao",
+    "text": "Proposta de incorporação de modelos tridimensionais. Inclua alternativa em imagem ou texto."
+  },
+  "nav": {
+    "slug": "html-ref-regioes",
+    "text": "Delimita links de navegação importantes. Identifique cada região se houver mais de uma."
+  },
+  "nobr": {
+    "slug": "html-ref-consulta",
+    "text": "Impedia uma quebra de linha. Se for necessário, aplique white-space no CSS e teste em telas estreitas."
+  },
+  "noembed": {
+    "slug": "html-ref-consulta",
+    "text": "Alternativa antiga para embed. Mantenha a alternativa acessível fora do elemento incorporado."
+  },
+  "noframes": {
+    "slug": "html-ref-consulta",
+    "text": "Oferecia uma alternativa a documentos divididos por frameset. Use uma página convencional."
+  },
+  "noscript": {
+    "slug": "html-ref-estrutura",
+    "text": "Fornece conteúdo alternativo quando a execução de scripts está desativada."
+  },
+  "object": {
+    "slug": "html-ref-incorporacao",
+    "text": "Incorpora um recurso pelo atributo data e permite fornecer conteúdo alternativo dentro da tag."
+  },
+  "ol": {
+    "slug": "html-ref-listas",
+    "text": "Cria uma lista em que a sequência altera o significado."
+  },
+  "optgroup": {
+    "slug": "html-ref-formularios",
+    "text": "Agrupa opções de um select sob um rótulo."
+  },
+  "option": {
+    "slug": "html-ref-formularios",
+    "text": "Representa uma escolha em um select ou sugestão de datalist. O atributo value define o dado associado."
+  },
+  "output": {
+    "slug": "html-ref-datas",
+    "text": "Apresenta o resultado de um cálculo ou de outra ação da pessoa."
+  },
+  "p": {
+    "slug": "html-ref-texto",
+    "text": "Delimita um parágrafo de texto e conteúdo de frase."
+  },
+  "param": {
+    "slug": "html-ref-consulta",
+    "text": "Passava parâmetros a recursos antigos em object. Confira as alternativas atuais para o formato utilizado."
+  },
+  "picture": {
+    "slug": "html-ref-imagens",
+    "text": "Oferece diferentes arquivos por condição de tela ou tipo de mídia. Termine com img."
+  },
+  "plaintext": {
+    "slug": "html-ref-consulta",
+    "text": "Fazia o restante do documento ser interpretado como texto. Use pre e escape caracteres especiais."
+  },
+  "pre": {
+    "slug": "html-ref-texto",
+    "text": "Preserva espaços e quebras da fonte. A marcação interna ainda é interpretada."
+  },
+  "progress": {
+    "slug": "html-ref-datas",
+    "text": "Mostra o progresso de uma tarefa. Omita value enquanto o avanço for indeterminado."
+  },
+  "q": {
+    "slug": "html-ref-texto",
+    "text": "Indica uma citação curta no meio de uma frase."
+  },
+  "rb": {
+    "slug": "html-ref-consulta",
+    "text": "Marcava a base de uma anotação ruby. Use o texto base diretamente em ruby."
+  },
+  "rp": {
+    "slug": "html-ref-idiomas",
+    "text": "Oferece delimitadores para quando as anotações ruby não forem apresentadas no formato esperado."
+  },
+  "rt": {
+    "slug": "html-ref-idiomas",
+    "text": "Contém a leitura ou explicação ligada ao texto base de ruby."
+  },
+  "rtc": {
+    "slug": "html-ref-consulta",
+    "text": "Agrupava anotações de pronúncia. Prefira a estrutura atual de ruby e rt."
+  },
+  "ruby": {
+    "slug": "html-ref-idiomas",
+    "text": "Associa pequenas anotações a caracteres ou expressões, como uma indicação de pronúncia."
+  },
+  "s": {
+    "slug": "html-ref-texto",
+    "text": "Identifica informação que deixou de valer, como o preço anterior de um livro."
+  },
+  "samp": {
+    "slug": "html-ref-texto",
+    "text": "Representa uma saída do programa ou mensagem do sistema."
+  },
+  "script": {
+    "slug": "html-ref-estrutura",
+    "text": "Inclui código, um módulo ou um bloco de dados. Confira o atributo type."
+  },
+  "search": {
+    "slug": "html-ref-regioes",
+    "text": "Delimita controles de busca e filtragem de conteúdo."
+  },
+  "section": {
+    "slug": "html-ref-regioes",
+    "text": "Agrupa um assunto. Dê um título que indique o que há dentro da seção."
+  },
+  "select": {
+    "slug": "html-ref-formularios",
+    "text": "Permite escolher uma ou mais opções. Use multiple para seleção de vários valores."
+  },
+  "selectedcontent": {
+    "slug": "html-ref-formularios",
+    "text": "Em um seletor personalizável, reflete o conteúdo da opção selecionada no botão."
+  },
+  "slot": {
+    "slug": "html-ref-componentes",
+    "text": "Marca um ponto de encaixe para o conteúdo recebido por um componente."
+  },
+  "small": {
+    "slug": "html-ref-texto",
+    "text": "Indica observações secundárias, como direitos de reprodução."
+  },
+  "source": {
+    "slug": "html-ref-midia",
+    "text": "Oferece um arquivo alternativo de áudio, vídeo ou imagem conforme tipo e condições."
+  },
+  "span": {
+    "slug": "html-ref-texto",
+    "text": "Agrupa parte de uma frase sem adicionar significado próprio."
+  },
+  "strike": {
+    "slug": "html-ref-consulta",
+    "text": "Marcava texto riscado. Escolha del para uma remoção ou s para uma afirmação superada."
+  },
+  "strong": {
+    "slug": "html-ref-texto",
+    "text": "Indica importância, seriedade ou urgência."
+  },
+  "style": {
+    "slug": "html-ref-estrutura",
+    "text": "Contém regras CSS que se aplicam ao documento."
+  },
+  "sub": {
+    "slug": "html-ref-texto",
+    "text": "Marca texto subscrito, como o índice em uma fórmula química."
+  },
+  "summary": {
+    "slug": "html-ref-camadas",
+    "text": "É a parte visível que permite abrir ou fechar details."
+  },
+  "sup": {
+    "slug": "html-ref-texto",
+    "text": "Marca texto sobrescrito, como o expoente de uma potência."
+  },
+  "table": {
+    "slug": "html-ref-listas",
+    "text": "Apresenta dados com relações entre linhas e colunas. Use cabeçalhos e legenda."
+  },
+  "tbody": {
+    "slug": "html-ref-listas",
+    "text": "Agrupa as linhas de dados de uma tabela."
+  },
+  "td": {
+    "slug": "html-ref-listas",
+    "text": "Representa uma célula de dados."
+  },
+  "template": {
+    "slug": "html-ref-componentes",
+    "text": "Armazena um fragmento que pode ser clonado e inserido depois."
+  },
+  "textarea": {
+    "slug": "html-ref-formularios",
+    "text": "Permite editar várias linhas. O conteúdo inicial vai entre as tags."
+  },
+  "tfoot": {
+    "slug": "html-ref-listas",
+    "text": "Agrupa linhas de resumo ou totais de uma tabela."
+  },
+  "th": {
+    "slug": "html-ref-listas",
+    "text": "Identifica o cabeçalho de uma linha ou coluna. Use scope quando precisar explicitar essa relação."
+  },
+  "thead": {
+    "slug": "html-ref-listas",
+    "text": "Reúne as linhas de cabeçalho da tabela."
+  },
+  "time": {
+    "slug": "html-ref-datas",
+    "text": "Associa uma data, hora ou duração ao texto que a pessoa lê."
+  },
+  "title": {
+    "slug": "html-ref-estrutura",
+    "text": "Dá nome ao documento na aba, no histórico e nos favoritos."
+  },
+  "tr": {
+    "slug": "html-ref-listas",
+    "text": "Agrupa as células que formam uma linha da tabela."
+  },
+  "track": {
+    "slug": "html-ref-midia",
+    "text": "Associa uma faixa de texto temporizada, como legendas WebVTT, a um reprodutor."
+  },
+  "tt": {
+    "slug": "html-ref-consulta",
+    "text": "Usava tipografia monoespaçada. Escolha code, kbd ou samp conforme a intenção."
+  },
+  "u": {
+    "slug": "html-ref-texto",
+    "text": "Sinaliza uma anotação não verbal, como uma palavra com grafia incorreta."
+  },
+  "ul": {
+    "slug": "html-ref-listas",
+    "text": "Lista itens cuja ordem não altera o sentido."
+  },
+  "usermedia": {
+    "slug": "html-ref-permissoes",
+    "text": "Proposta experimental para pedir acesso a dispositivos de mídia. Verifique o suporte e ofereça alternativa."
+  },
+  "var": {
+    "slug": "html-ref-texto",
+    "text": "Indica uma variável em uma expressão matemática ou trecho técnico."
+  },
+  "video": {
+    "slug": "html-ref-midia",
+    "text": "Apresenta vídeo. Considere controles, imagem de abertura, legendas e transcrição."
+  },
+  "wbr": {
+    "slug": "html-ref-texto",
+    "text": "Indica um ponto de quebra opcional em uma sequência longa."
+  },
+  "xmp": {
+    "slug": "html-ref-consulta",
+    "text": "Exibia marcação como texto. Use pre e code com os sinais especiais escapados."
+  },
+  "h1": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica um título de nível 1. Use a hierarquia do documento para escolher o nível e o CSS para ajustar a aparência."
+  },
+  "h2": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica um título de nível 2. Use a hierarquia do documento para escolher o nível e o CSS para ajustar a aparência."
+  },
+  "h3": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica um título de nível 3. Use a hierarquia do documento para escolher o nível e o CSS para ajustar a aparência."
+  },
+  "h4": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica um título de nível 4. Use a hierarquia do documento para escolher o nível e o CSS para ajustar a aparência."
+  },
+  "h5": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica um título de nível 5. Use a hierarquia do documento para escolher o nível e o CSS para ajustar a aparência."
+  },
+  "h6": {
+    "slug": "html-ref-regioes",
+    "text": "Identifica um título de nível 6. Use a hierarquia do documento para escolher o nível e o CSS para ajustar a aparência."
+  }
+}

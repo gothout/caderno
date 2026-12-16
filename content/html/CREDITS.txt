@@ -1,0 +1,15 @@
+HTML em português brasileiro
+
+As 12 aulas do projeto da estante são acompanhadas por 21 capítulos de consulta. Os textos, exemplos, resumos e perguntas foram escritos em português para esta edição independente. A divulgação inclui uma versão narrada. A consulta cobre elementos, atributos globais, atributos específicos e tipos de input. Há recursos antigos e experimentais, com avisos nos casos identificados pela MDN.
+
+A organização dos capítulos e a seleção de tópicos adaptam os guias e a referência de HTML de Mozilla Contributors no MDN Web Docs, consultados em 16 de dezembro de 2026. Os links de cada capítulo e os arquivos index.json indicam as fontes correspondentes.
+https://developer.mozilla.org/en-US/docs/Web/HTML/Guides
+https://developer.mozilla.org/en-US/docs/Web/HTML/Reference
+
+A documentação original da MDN e sua adaptação temática estão disponíveis sob Creative Commons Attribution-ShareAlike 2.5 ou posterior, salvo indicação específica.
+https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+https://creativecommons.org/licenses/by-sa/2.5/
+
+Dados técnicos e de compatibilidade, CC0 1.0
+https://github.com/mdn/browser-compat-data
+https://github.com/mdn/data

@@ -30,11 +30,11 @@ Passe o contexto e o texto recebido a `hash.Make`. Trate o erro antes de preench
 package registrations
 
 import (
-	"github.com/laravel/go-framework/hash"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/hash"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -95,7 +95,7 @@ Password string `json:"-"`
 `hash.Check` recebe a senha apresentada e a representação armazenada. A comparação devolve um booleano. Para o fluxo de login, `auth.Attempt` coordena a busca, a conferência e a abertura da sessão.
 
 ```go
-import "github.com/laravel/go-framework/hash"
+import "go.laravel.com/hash"
 
 if hash.Check(form.Password, user.Password) {
 	// The passwords match...
@@ -111,10 +111,10 @@ Alterar a configuração afeta os hashes criados dali em diante. Após confirmar
 
 ```go
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/hash"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/hash"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 )
 
 if hash.Check(form.Password, user.Password) {

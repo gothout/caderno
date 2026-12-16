@@ -30,3 +30,15 @@ Escopo
 ------
 
 A trilha explica os principais assuntos cobertos pelas fontes acima. Alguns trechos foram condensados, reorganizados ou atualizados para facilitar a prática local. Por exemplo, o servidor de QR Code usa a biblioteca rsc.io/qr para gerar a imagem no computador. Consulte a fonte de cada aula para o texto integral, condições formais e exceções. A trilha não reproduz integralmente os manuais de todos os packages de pkg.go.dev, as notas históricas das versões ou os materiais externos indicados pelos guias.
+
+Índice de APIs da biblioteca padrão
+----------------------------------
+
+Fonte do catálogo de packages e versão fixada
+https://pkg.go.dev/std@go1.27.4
+
+Declarações e assinaturas de The Go Authors, sob a licença BSD em LICENSE.txt. Foram consultados os arquivos Go em src/ e as listas de compatibilidade em api/ do arquivo oficial go1.27.4.src.tar.gz, disponível em https://go.dev/dl/go1.27.4.src.tar.gz. O SHA-256 conferido foi 73cfb8571aec0c01177687db87163d46aa20e9779672772891aa17654d9a6099.
+
+O arquivo simbolos.json reúne declarações públicas por package, extraídas das árvores sintáticas do código-fonte, com tipos inferidos e métodos promovidos complementados pelas listas oficiais de API. O formato de consulta separa campos de structs e métodos de interfaces, condensa espaços e omite implementações, comentários, inicializadores e parte dos valores de constantes. Pode haver variantes conforme sistema operacional, arquitetura, cgo, instrumentação e suporte experimental. As assinaturas servem para consulta e algumas usam nomes auxiliares definidos na documentação original.
+
+O índice cobre as 185 entradas sem segmento internal da biblioteca padrão consultada. Inclui builtin, que documenta nomes da linguagem, e os packages experimentais. Os arrays de runtime/race e time/tzdata estão vazios porque esses packages não declaram símbolos públicos. O arquivo pacotes.json relaciona os nomes aos capítulos em português. Para opções de build e disponibilidade na sua instalação, consulte go doc e a referência vinculada em cada aula.

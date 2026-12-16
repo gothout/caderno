@@ -4,4 +4,8 @@ O projeto usa Vue, Lucide, highlight.js e markdown-it. As fontes DM Sans, Manrop
 
 Os ícones das tecnologias são fornecidos pelo Iconify com as coleções Devicon (MIT) e SVG Logos, de Gil Bárbara (CC0 1.0, https://github.com/gilbarbara/logos). Os nomes e as marcas pertencem a seus respectivos titulares. O Caderno é um projeto independente.
 
-As ilustrações foram geradas para o Caderno com ImageGen. A narração usa a voz sintética Santa do Kokoro. Os créditos da documentação e das adaptações, inclusive em áudio, ficam em biblioteca/laravel/CREDITS.txt e biblioteca/go/CREDITS.txt.
+As ilustrações foram geradas para o Caderno com ImageGen. A narração usa a voz sintética Santa do Kokoro. Os créditos da documentação e das adaptações, inclusive em áudio, ficam no arquivo CREDITS.txt de cada trilha em biblioteca/. Os arquivos também estão em Ajustes.
+
+Os dados de compatibilidade de HTML, CSS e JavaScript e a sintaxe CSS foram extraídos e reorganizados a partir dos projetos de dados da MDN, sob CC0 1.0. Veja mdn-cc0.txt.
+https://github.com/mdn/browser-compat-data
+https://github.com/mdn/data

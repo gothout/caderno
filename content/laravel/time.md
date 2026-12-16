@@ -4,7 +4,7 @@
 Um lembrete pode ter uma data de entrega e um prazo de trinta minutos. Em Go, `time.Time` representa o instante e `time.Duration` expressa uma duração. O pacote `date` acrescenta operações de calendário e um relógio que os testes conseguem controlar.
 
 ```go
-import "github.com/laravel/go-framework/date"
+import "go.laravel.com/date"
 
 expiresAt := date.Now(r).AddDate(0, 0, 7)
 
@@ -193,8 +193,8 @@ Uma configuração de cache pode pedir uma duração e o ambiente pode expressá
 import (
 	"time"
 
-	"github.com/laravel/go-framework/cache"
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/cache"
+	"go.laravel.com/db"
 )
 
 count, err := db.Table("users").Count(r)

@@ -45,7 +45,7 @@ package models
 import (
 	"time"
 
-	"github.com/laravel/go-framework/crypt"
+	"go.laravel.com/crypt"
 )
 
 type User struct {
@@ -64,11 +64,11 @@ O formulário fornece o valor ao model e o banco guarda o conteúdo cifrado.
 package settings
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -99,7 +99,7 @@ func StoreGitHubToken(r *web.Request) *web.Response {
 Ao chamar o serviço correspondente, o código acessa `Value`. Evite registrar esse conteúdo em logs.
 
 ```go
-import "github.com/laravel/go-framework/httpclient"
+import "go.laravel.com/httpclient"
 
 func Repositories(r *web.Request) *web.Response {
 	user := r.User[models.User]()
@@ -176,9 +176,9 @@ package invitations
 import (
 	"net/url"
 
-	"github.com/laravel/go-framework/crypt"
-	"github.com/laravel/go-framework/urls"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/crypt"
+	"go.laravel.com/urls"
+	"go.laravel.com/web"
 
 	"app/store"
 )
@@ -262,8 +262,8 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/laravel/go-framework/crypt"
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/crypt"
+	"go.laravel.com/db"
 
 	"app/database/factories"
 	"app/tests"

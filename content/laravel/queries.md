@@ -10,8 +10,8 @@ package posts
 import (
 	"time"
 
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/web"
 )
 
 type Post struct {
@@ -126,7 +126,7 @@ err := db.Table("posts").Where("user_id", "=", 42).Max(ctx, "votes", &highest)
 ```
 
 ```go
-import "github.com/laravel/go-framework/numeric"
+import "go.laravel.com/numeric"
 
 var revenue numeric.Decimal
 err := db.Table("orders").Where("status", "=", "paid").Sum(ctx, "total", &revenue)
@@ -544,8 +544,8 @@ byTitle := newest.Reorder().OrderBy("title")
 import (
 	"cmp"
 
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/web"
 )
 
 func Index(r *web.Request) *web.Response {
@@ -919,7 +919,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 )
 
 var ErrInsufficientFunds = errors.New("the account's balance is too low")

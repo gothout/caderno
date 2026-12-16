@@ -12,7 +12,7 @@ O registrador permite ler ambiente e configuração, disponibilizar serviços, c
 
 ```shell
 go mod init github.com/example/inspire
-go get github.com/laravel/go-framework
+go get go.laravel.com@v0.4.0
 ```
 
 ```go
@@ -22,7 +22,7 @@ package inspire
 import (
 	"math/rand/v2"
 
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 )
 
 // Quotes are inspiring quotes. Install them with laravel.Options.Packages.
@@ -62,7 +62,7 @@ package bootstrap
 
 import (
 	"github.com/example/inspire"
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 
 	"app/routes"
 )
@@ -471,8 +471,8 @@ package inspire_test
 import (
 	"testing"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/laraveltest"
+	laravel "go.laravel.com"
+	"go.laravel.com/laraveltest"
 
 	"github.com/example/inspire"
 )

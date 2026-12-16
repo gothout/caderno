@@ -46,8 +46,8 @@ Veja no JSON a diferença entre o registro principal e os dados que vieram de ou
 package posts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -186,7 +186,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createPostTagTable(ctx context.Context) error {
@@ -895,7 +895,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createCommentsTable(ctx context.Context) error {

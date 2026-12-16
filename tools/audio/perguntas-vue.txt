@@ -1,0 +1,81 @@
+vue-ref-introducao Quando vale a pena usar Vue em uma página que o servidor já entrega pronta?
+vue-ref-inicio-rapido Como experimentar Vue sem instalar ferramentas e depois criar um projeto local?
+vue-ref-aplicacao O que precisa acontecer entre criar uma aplicação e exibi-la no navegador?
+vue-ref-sintaxe Como ligar uma expressão JavaScript ao conteúdo e aos atributos de um elemento?
+vue-ref-estado Por que um valor muda no JavaScript e a página às vezes continua mostrando o dado antigo?
+vue-ref-computed Como evitar que um cálculo caro rode a cada pequena mudança da tela?
+vue-ref-estilos Como mostrar o progresso com CSS sem espalhar condições pela marcação?
+vue-ref-condicionais Por que um formulário perde o que foi digitado ao fechar e abrir um painel?
+vue-ref-listas Como garantir que o rascunho de uma linha acompanhe o livro depois de reordenar a lista?
+vue-ref-eventos-dom Como tratar Enter, clique e envio do formulário sem executar a mesma ação duas vezes?
+vue-ref-formularios Como manter números, seleções e caixas de marcação com os tipos esperados pelo servidor?
+vue-ref-watchers Como impedir que uma busca antiga substitua a resposta mais recente?
+vue-ref-template-refs Como mover o foco para um campo que só existe depois de abrir o editor?
+vue-ref-bases-componentes Como dividir uma tela em componentes sem esconder o caminho dos dados?
+vue-ref-ciclo Em que momento é seguro medir a tela e quando retirar os listeners criados pelo componente?
+vue-ref-registro Por que um componente reconhecido em uma tela aparece como desconhecido em outra?
+vue-ref-props Por que passar uma quantidade entre aspas pode mudar o resultado de um cálculo?
+vue-ref-eventos-componentes Como o componente de uma linha informa à lista qual item foi concluído?
+vue-ref-modelos Como um editor pode atualizar título e autoria separadamente no componente pai?
+vue-ref-atributos Como fazer um atributo passado ao componente chegar ao input em vez do contêiner?
+vue-ref-conteudo Como deixar a lista controlar os dados e permitir que cada tela escolha o desenho da linha?
+vue-ref-injecao Como levar a preferência de leitura até um botão distante sem atravessar cada nível com props?
+vue-ref-assincronos Como baixar um painel pesado apenas quando a pessoa pedir para abri-lo?
+vue-ref-composables Como reaproveitar uma contagem regressiva mantendo cada temporizador independente?
+vue-ref-diretivas Quando uma operação repetida merece uma diretiva própria?
+vue-ref-plugins Como instalar um formatador comum em várias telas sem criar um estado global do navegador?
+vue-ref-transition Como fazer um aviso desaparecer suavemente antes de sair do DOM?
+vue-ref-transition-group Como mostrar para onde um item foi quando a lista muda de ordem?
+vue-ref-keep-alive Como preservar um rascunho entre abas sem guardar uma quantidade ilimitada de telas na memória?
+vue-ref-teleport Como exibir um aviso fora de um painel que corta o conteúdo sem perder acesso aos dados do componente?
+vue-ref-suspense Como exibir uma espera única enquanto vários componentes preparam os próprios dados?
+vue-ref-sfc Por que um arquivo Vue precisa passar pelo compilador antes de chegar ao navegador?
+vue-ref-ferramentas Como distinguir um erro de compilação de um problema nos dados recebidos pelo componente?
+vue-ref-rotas Por que um link funciona dentro da aplicação e devolve erro ao recarregar a página?
+vue-ref-estado-global Quando uma informação deve sair do componente e passar para uma store?
+vue-ref-testes Como testar o comportamento da tela sem depender do nome das variáveis internas?
+vue-ref-ssr Por que a mesma página precisa produzir o mesmo conteúdo no servidor e no navegador?
+vue-ref-producao Que verificações detectam um problema que só aparece após publicar a aplicação?
+vue-ref-desempenho A demora acontece antes de abrir a tela ou depois de cada interação?
+vue-ref-acessibilidade Como alguém que usa apenas o teclado encontra o conteúdo depois de mudar de página?
+vue-ref-seguranca Qual é a diferença entre mostrar um comentário e deixar que esse comentário defina o template?
+vue-ref-typescript Como detectar que uma resposta da API e o componente discordam sobre o tipo de um campo?
+vue-ref-ts-composition Como fazer o editor avisar que um evento está enviando um objeto onde se esperava um número?
+vue-ref-ts-options Como obter inferência de tipos em um componente que usa data, methods e computed?
+vue-ref-arquiteturas Qual parte de uma aplicação com backend Go realmente precisa de Vue?
+vue-ref-composition-faq Como agrupar a lógica de uma funcionalidade sem reescrever os componentes antigos?
+vue-ref-reatividade-interna Por que uma mudança às vezes deixa de disparar um efeito depois que a tela muda de modo?
+vue-ref-renderizacao O que o Vue precisa comparar quando só uma frase muda em uma página grande?
+vue-ref-render-jsx Como criar elementos de tipo variável sem repetir a mesma estrutura no template?
+vue-ref-web-components Como entregar um controle Vue para uma página que não usa o framework no restante da tela?
+vue-ref-animacao Como fazer um indicador acompanhar o progresso respeitando quem prefere menos movimento?
+vue-ref-api-aplicacao Quais recursos pertencem à aplicação inteira e quais são específicos de uma instância de componente?
+vue-ref-api-funcoes Quando é necessário aguardar nextTick e quando a variável já pode ser lida imediatamente?
+vue-ref-api-setup O que a função setup recebe e como ela disponibiliza dados ao template e ao componente pai?
+vue-ref-api-reatividade Qual função cria um dado, qual calcula uma resposta e qual deve iniciar uma ação externa?
+vue-ref-api-utilitarios Como aceitar um valor fixo, uma ref ou um getter sem perder as atualizações?
+vue-ref-api-avancada Como encerrar vários efeitos criados por uma funcionalidade fora de um componente?
+vue-ref-api-hooks Em qual hook a árvore já está pronta e em qual ainda é possível ler o DOM antigo?
+vue-ref-api-injecao Como distinguir a falta de um provedor da ausência de um contexto de injeção?
+vue-ref-api-helpers Como criar vários campos do mesmo componente sem ligar todos os rótulos ao primeiro input?
+vue-ref-api-options-estado Como organizar entradas, dados locais, cálculos e mensagens de um componente em um objeto de opções?
+vue-ref-api-options-render Como escolher entre fornecer um template e criar a saída diretamente em JavaScript?
+vue-ref-api-options-ciclo Em qual etapa os dados já existem e em qual os elementos do template ficam acessíveis?
+vue-ref-api-options-composicao Como compartilhar a configuração de um painel sem copiar métodos entre componentes?
+vue-ref-api-options-registro Como saber se um nome identifica o componente atual ou um recurso que ele usa no template?
+vue-ref-api-instancia Como consultar o componente em execução sem acoplar o restante da aplicação aos seus detalhes internos?
+vue-ref-api-diretivas Como reconhecer o que cada diretiva altera no elemento, nos dados ou na árvore de componentes?
+vue-ref-api-componentes Qual componente integrado resolve posição no DOM, preservação de estado ou espera assíncrona?
+vue-ref-api-elementos Por que component, slot e template não aparecem como tags reais no inspetor?
+vue-ref-api-atributos Como identificar um nó, acessar o elemento criado e decidir qual componente será montado?
+vue-ref-api-sfc O que o compilador permite combinar no mesmo arquivo Vue?
+vue-ref-api-script-setup Como distinguir uma instrução do compilador de uma função que precisa existir no navegador?
+vue-ref-api-css Como escolher entre scoped, CSS Modules e valores de estilo vindos do script?
+vue-ref-api-custom-elements Como configurar o elemento hospedeiro e acessar a raiz de sombra de um controle Vue?
+vue-ref-api-vnodes Como criar um componente que combina classes e listeners sem apagar o comportamento entregue pelo pai?
+vue-ref-api-servidor Quando vale a pena montar o HTML inteiro antes de responder e quando o servidor pode enviar partes?
+vue-ref-api-tipos Por que uma prop opcional para o pai pode ser obrigatória dentro do componente?
+vue-ref-api-renderer Quais operações uma plataforma precisa oferecer para o Vue atualizar uma árvore em memória?
+vue-ref-api-flags Como avaliar se uma flag do Vue pode reduzir o pacote sem prejudicar dependências?
+vue-ref-glossario Como diferenciar o nome de um componente, uma instância montada e o nó virtual que a descreve?
+vue-ref-erros Como interpretar um código curto e descobrir se a falha aconteceu no compilador ou no componente em execução?

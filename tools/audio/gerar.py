@@ -241,6 +241,16 @@ def main():
             print(key)
             for line, _ in segments:
                 print(line)
+        elif (not args.force and not args.check and key in index
+              and index[key].get("sha256") != meta["sha256"]
+              and current(key, {**meta, "sha256": index[key].get("sha256")}, index[key], True)):
+            # Mudança em código ou links que manteve o roteiro e as pausas idênticos.
+            # Confira o hash dos bytes do MP3 antes de aproveitar a gravação.
+            index[key].update(sha256=meta["sha256"])
+            temporary = MANIFEST.with_suffix(".tmp")
+            temporary.write_text(json.dumps(index, ensure_ascii=False, indent=2, sort_keys=True)
+                                 + "\n", encoding="utf8")
+            temporary.replace(MANIFEST)
         elif args.force or not current(key, meta, index.get(key, {}), args.check):
             todo.append((key, segments, meta))
     if not count:

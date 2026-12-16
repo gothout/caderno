@@ -1,25 +1,31 @@
 # Caderno
 
-[Estudar agora](https://gothout.github.io/caderno/) · [Excursão pelo Laravel Go](https://gothout.github.io/caderno/#/aula/laravel/arquitetura) · [Plano de estudos](https://gothout.github.io/caderno/#/plano) · [Baixar os audiobooks](https://github.com/gothout/caderno/releases/tag/audios-v1)
+[Estudar agora](https://gothout.github.io/caderno/) · [Linha do tempo](https://gothout.github.io/caderno/#/plano) · [Excursão pelo Laravel Go](https://gothout.github.io/caderno/#/aula/laravel/arquitetura) · [Baixar os audiobooks](https://github.com/gothout/caderno/releases/tag/audios-v2)
 
-Uma biblioteca para aprender a construir uma aplicação web. As 204 aulas em português brasileiro combinam leitura, exemplos, perguntas de revisão e episódios para ouvir no caminho.
+Uma biblioteca em português brasileiro para aprender a construir uma aplicação web. As 467 aulas combinam leitura, exemplos, perguntas de revisão e episódios para ouvir no caminho.
 
-![Tela de estudos com as seis trilhas](docs/inicio.png)
+![Início do Caderno com a aula de Go e as seis trilhas](docs/inicio.png)
 
 ## Por onde começar
 
-Imagine que você toca no livro 42 na tela do celular. O que acontece até o título aparecer? A primeira aula acompanha esse pedido do navegador até o banco de dados e de volta à tela. O mapa permite avançar e voltar para entender o papel da rota, do middleware e do handler antes de instalar qualquer ferramenta.
+Abra o [plano de estudos](https://gothout.github.io/caderno/#/plano) para ver um caminho de 98 aulas. A primeira etapa apresenta Go. Depois você monta uma estante com HTML, CSS e JavaScript, prepara o servidor com Laravel Go e conecta a interface com Vue. A seção **Para hoje** sugere leituras de acordo com o tempo disponível. Qualquer etapa pode ser aberta a qualquer momento.
 
-O plano começa com cinco aulas de arquitetura e os fundamentos de Go. Em seguida, você constrói uma estante com HTML, CSS e JavaScript, prepara o servidor e integra a página com Vue. Também dá para seguir uma trilha por vez.
+![Plano de estudos com progresso, localização e sugestões de leitura](docs/linha-do-tempo.png)
 
-| Trilha | Aulas | O que estudar |
+Quer entender o que acontece quando você toca no livro 42 no celular? A [excursão de arquitetura](https://gothout.github.io/caderno/#/aula/laravel/arquitetura) acompanha o pedido até o banco de dados e a volta da resposta. Depois veja [como declarar uma rota](https://gothout.github.io/caderno/#/aula/laravel/routing) com `go.laravel.com/config`, `go.laravel.com/routing` e `go.laravel.com/web`.
+
+## Biblioteca
+
+Cada trilha tem abas de aulas e de documentação. Na segunda aba, abra o índice de consulta e procure por `net/http.ListenAndServe`, `Array.prototype.map()` ou `go.laravel.com/web`. A entrada traz uma explicação em português e um atalho para estudar o tema.
+
+| Documentação | Total de aulas na trilha | O que estudar |
 | --- | ---: | --- |
-| [Laravel Go](https://gothout.github.io/caderno/#/trilha/laravel) | 68 | Excursão pela arquitetura e 63 capítulos da documentação `main`, da instalação aos testes. |
-| [Go](https://gothout.github.io/caderno/#/trilha/go) | 82 | Instalação, Tour, módulos, testes, concorrência, tutoriais de aplicações, Effective Go, modelo de memória e especificação. |
-| [HTML](https://gothout.github.io/caderno/#/trilha/html) | 12 | Estrutura semântica, navegação, mídia, tabelas, acessibilidade e formulários. |
-| [CSS](https://gothout.github.io/caderno/#/trilha/css) | 12 | Cascata, tipografia, Flexbox, Grid e adaptação da página para telas pequenas. |
-| [JavaScript](https://gothout.github.io/caderno/#/trilha/javascript) | 15 | Funções, coleções, DOM, eventos, armazenamento, módulos, requisições e testes. |
-| [Vue.js](https://gothout.github.io/caderno/#/trilha/vue) | 15 | Reatividade, componentes, formulários, integração por API e Inertia, testes e publicação. |
+| [Go](https://gothout.github.io/caderno/#/trilha/go/docs) | 136 | O Tour, os tutoriais, Effective Go, módulos, concorrência, a especificação e o modelo de memória. Consulte os 185 pacotes públicos da biblioteca padrão do Go 1.27.4. |
+| [HTML](https://gothout.github.io/caderno/#/trilha/html/docs) | 33 | Estrutura, conteúdo, mídia, acessibilidade e formulários. O índice descreve 138 elementos e 511 entradas de atributos e recursos. |
+| [CSS](https://gothout.github.io/caderno/#/trilha/css/docs) | 37 | Cascata, fontes, layout, responsividade e animações. A consulta inclui 792 propriedades, regras @, seletores, tipos e funções. |
+| [JavaScript](https://gothout.github.io/caderno/#/trilha/javascript/docs) | 91 | 15 aulas de projeto, 36 capítulos sobre o JavaScript Guide e 40 de referência. Busque objetos, métodos, operadores e sintaxe. |
+| [Laravel Go](https://gothout.github.io/caderno/#/trilha/laravel/docs) | 74 | 5 aulas de arquitetura, 63 capítulos da documentação main e 6 guias adicionais da v0.4.0. Consulte a função de cada um dos 73 pacotes públicos. |
+| [Vue.js](https://gothout.github.io/caderno/#/trilha/vue/docs) | 96 | 15 aulas de projeto, 51 capítulos do guia, 28 da API, glossário e códigos de erro. A consulta inclui 207 itens da API. |
 
 Na primeira aula de cada trilha de front-end, abra **Pratique** ao fim do texto. Edite o exemplo, execute e compare o resultado. O laboratório é limitado às construções indicadas em cada exercício. A execução de JavaScript é isolada da página e tem limite de um segundo.
 
@@ -33,13 +39,13 @@ Na primeira aula de cada trilha de front-end, abra **Pratique** ao fim do texto.
 - Em [Podcasts](https://gothout.github.io/caderno/#/podcasts), escolha um episódio ou baixe o livro completo de cada trilha. Para ouvir offline, baixe o MP3 antes de sair e abra-o em um reprodutor do aparelho. A reprodução no site requer conexão com o servidor.
 - Os episódios têm voz sintética Santa, perguntas de abertura, pausas e uma proposta de revisão. Eles acompanham as explicações das aulas. Para copiar código, estudar uma tabela ou conferir a grafia de um comando, use a versão escrita. Os seis livros reúnem os mesmos episódios com capítulos ID3.
 
-## De onde vem o conteúdo
+## Fontes e escopo
 
-Esta edição é independente. Os textos são adaptações didáticas em português brasileiro, com exemplos, explicações e trechos condensados. Cada aula tem um link para a fonte. A trilha de Laravel Go acompanha as 1.134 seções, os 1.663 blocos de exemplo e as 115 tabelas da [documentação main](https://laravel.com/go/docs/main/installation) na revisão indicada nos [créditos do Laravel Go](content/laravel/CREDITS.txt). A versão publicada do framework pode usar imports diferentes.
+Esta edição independente organiza as fontes de estudo em capítulos com explicações próprias, exemplos e exercícios em português brasileiro. Alguns assuntos são reunidos e outros são condensados. As consultas locais oferecem uma descrição rápida. Para os detalhes de cada parâmetro, as variantes de compatibilidade, os textos normativos e o histórico de versões, use os links das fontes. Os podcasts acompanham as aulas. As fichas de consulta, tabelas e assinaturas ficam disponíveis para leitura.
 
-A trilha de Go cobre os temas selecionados dos [guias e referências do Go](https://go.dev/doc/). O catálogo completo de pacotes e as notas de cada lançamento ficam nos sites do projeto. Consulte os [créditos de Go](content/go/CREDITS.txt). As trilhas de front-end têm exercícios próprios e indicam, entre outras fontes, [MDN](https://developer.mozilla.org/pt-BR/docs/Learn_web_development) e [Vue](https://vuejs.org/guide/introduction.html).
+A base de Laravel Go segue a estrutura das 1.134 seções, 1.663 blocos de exemplo e 115 tabelas da [revisão da documentação main](https://github.com/laravel/go-framework/tree/4eaacc945af8d240f2fb3a599e0d3486b3c65fe1/docs). Os exemplos usam o módulo público `go.laravel.com`. O servidor e o índice de assinaturas usam [v0.4.0](https://github.com/laravel/go-framework/tree/v0.4.0). Alguns trechos de código mostram só a parte em discussão e dependem do restante do projeto.
 
-Os créditos também acompanham os áudios. As licenças das fontes e dos componentes estão em [licencas](public/licencas/). Veja as [decisões de design](docs/design.md) e a [origem das ilustrações](docs/ilustracao.md).
+Os créditos dos textos e áudios indicam a origem e as licenças de [Go](content/go/CREDITS.txt), [HTML](content/html/CREDITS.txt), [CSS](content/css/CREDITS.txt), [JavaScript](content/javascript/CREDITS.txt), [Laravel Go](content/laravel/CREDITS.txt), [Vue.js](content/vue/CREDITS.txt). Veja também as [licenças das fontes e componentes](public/licencas/), as [decisões de design](docs/design.md) e a [origem das ilustrações](docs/ilustracao.md).
 
 ## Executar no computador
 
@@ -66,7 +72,7 @@ Acesse [o site local](http://127.0.0.1:8000/) e [a API do livro 42](http://127.0
 
 ## Manter e testar
 
-As aulas ficam em `content/<trilha>` e seguem a ordem do `index.json` de cada pasta. As tabelas complementares de Laravel Go ficam em `content/laravel/consulta`. Depois de editar, rode `npm run content` para recriar a busca, o catálogo e a versão de leitura. Atualize as perguntas em `tools/audio/perguntas.txt` e refaça os episódios afetados quando a narração mudar.
+As aulas ficam em `content/<trilha>` e seguem a ordem do `index.json` de cada pasta. As tabelas complementares de Laravel Go ficam em `content/laravel/consulta`. Depois de editar, rode `npm run content` para recriar a busca, o catálogo e a versão de leitura. Atualize as perguntas em `tools/audio/perguntas*.txt` e refaça os episódios afetados quando a narração mudar.
 
 ```sh
 npm run build

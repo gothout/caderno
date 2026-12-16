@@ -25,7 +25,7 @@ O primeiro áudio baixa o modelo e as vozes para `~/.cache/caderno/voz`. A opç�
 | `python tools/audio/gerar.py --force html/texto` | Recria a aula, mesmo que esteja atualizada. |
 | `python tools/audio/gerar.py --voice pf_dora html/texto` | Troca a voz dessa aula. Também há `pm_alex` e `pm_santa`. |
 
-Em `public/audio/<trilha>/<slug>.mp3` fica o episódio pronto. O arquivo `public/audio/index.json` registra a voz, a duração em segundos, o tamanho em bytes e os hashes do Markdown, do roteiro com pausas e do MP3. Um novo processamento reutiliza as aulas compatíveis. O comando `--check` também lê todo o MP3 para conferir seu hash e retorna um código diferente de zero se houver pendências. Após uma interrupção, execute outra vez. O progresso é salvo ao concluir cada aula.
+Em `public/audio/<trilha>/<slug>.mp3` fica o episódio pronto. O arquivo `public/audio/index.json` registra a voz, a duração em segundos, o tamanho em bytes e os hashes do Markdown, do roteiro com pausas e do MP3. Quando a edição do Markdown preserva o roteiro e as pausas, o gerador confere a voz e a integridade do MP3 antes de atualizar o hash da aula sem sintetizar a mesma fala novamente. O comando `--check` também lê todo o MP3 para conferir seu hash e retorna um código diferente de zero se houver pendências. Após uma interrupção, execute outra vez. O progresso é salvo ao concluir cada aula.
 
 ## Acelerar em uma GPU NVIDIA
 
@@ -41,7 +41,7 @@ A opção `--cuda` baixa o modelo otimizado pela NVIDIA. As duas distribuições
 
 ## Editar o roteiro
 
-- Ajuste a pergunta de abertura e revisão em `perguntas.txt`, uma linha por identificador de aula.
+- Ajuste a pergunta de abertura e revisão em `perguntas.txt` ou `perguntas-<trilha>.txt`, uma linha por identificador de aula.
 - Edite a interpretação de Markdown, exemplos e pausas em `podcast.py`.
 - Corrija pronúncias em `narracao.py`. As alterações valem apenas para a voz.
 - Revise o resultado com `--script`, gere o episódio e ouça o MP3. Nomes próprios e termos técnicos ainda podem soar imprecisos.

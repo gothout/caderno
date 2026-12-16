@@ -38,7 +38,7 @@ import (
 	"context"
 	"log"
 
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 
 	"app/bootstrap"
 )
@@ -83,9 +83,9 @@ import (
 	"context"
 	"flag"
 
-	"github.com/laravel/go-framework/console"
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/console"
+	"go.laravel.com/date"
+	"go.laravel.com/db"
 )
 
 // PrunePosts deletes stale drafts.
@@ -132,10 +132,10 @@ package commands
 import (
 	"context"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/console"
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/db"
+	laravel "go.laravel.com"
+	"go.laravel.com/console"
+	"go.laravel.com/date"
+	"go.laravel.com/db"
 )
 
 // PublishPosts publishes drafts.
@@ -586,8 +586,8 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/date"
+	"go.laravel.com/db"
 
 	"app/tests"
 )

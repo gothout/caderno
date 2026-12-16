@@ -21,8 +21,8 @@ return web.Text("Hello World")
 package posts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -63,9 +63,9 @@ Com `inertia.Render`, o handler escolhe um componente e envia as props. A págin
 package posts
 
 import (
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -114,7 +114,7 @@ return web.Abort(http.StatusServiceUnavailable).WithHeader("Retry-After", "60")
 `WithCookie` inclui a preferência que o navegador deve guardar. `WithoutCookie` orienta o navegador a remover o cookie. Pense no momento em que a pessoa muda ou limpa sua escolha de tema.
 
 ```go
-import "github.com/laravel/go-framework/cookie"
+import "go.laravel.com/cookie"
 
 return web.Back().WithCookie(cookie.Forever("theme", "dark"))
 
@@ -155,9 +155,7 @@ return web.RedirectRoute("profile.edit").With("status", "Profile saved.")
 ```
 
 ```go
-import "github.com/laravel/go-framework/session"
-
-status, _ := session.Value[string](r.Session(), "status")
+status, _ := r.Session().Value[string]("status")
 ```
 
 ```go
@@ -170,7 +168,7 @@ return web.Back().WithInput(r.All()).With("error", "That email is taken.")
 Uma pessoa abre um relatório privado e é enviada ao login. Depois da autenticação, `auth.RedirectIntended` tenta levá-la ao endereço que ela queria visitar. Informe um destino padrão para quem abriu o login por conta própria.
 
 ```go
-import "github.com/laravel/go-framework/auth"
+import "go.laravel.com/auth"
 
 // Log the user in...
 
@@ -238,7 +236,7 @@ package invoices
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 func Download(r *web.Request) *web.Response {
@@ -269,8 +267,8 @@ import (
 	"io"
 	"strconv"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -335,8 +333,8 @@ Para exportar uma lista grande, `web.StreamJSON` pode percorrer um iterador, com
 package users
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -388,8 +386,8 @@ package posts
 import (
 	"time"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -440,7 +438,7 @@ package responses
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 // Accepted answers a request whose work was queued.

@@ -12,10 +12,10 @@ O model `User` guarda o endereço em `Email` e a data da confirmação em `Email
 
 ```go
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/rate"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/auth"
+	"go.laravel.com/middleware"
+	"go.laravel.com/rate"
+	"go.laravel.com/routing"
 
 	"app/handlers/verification"
 )
@@ -42,9 +42,9 @@ Após o cadastro, `auth.SendVerificationLink` agenda a mensagem no mailer. O end
 package verification
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -136,10 +136,10 @@ Em um link vencido, ofereça o caminho de reenvio. Diferencie prazo expirado, as
 import (
 	"errors"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/urls"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/urls"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -181,12 +181,12 @@ A confirmação do e-mail antigo não deve valer para um novo endereço. Atualiz
 package profile
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -231,8 +231,8 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/mailtest"
+	"go.laravel.com/auth"
+	"go.laravel.com/mailtest"
 
 	"app/database/factories"
 	"app/tests"

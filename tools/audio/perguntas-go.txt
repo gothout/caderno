@@ -1,0 +1,54 @@
+go-ref-manual Como escolher o guia certo quando surge uma dúvida de Go?
+go-ref-editor Como o editor sabe qual função eu quero chamar e onde ela está?
+go-ref-comandos Qual comando do Go eu devo usar para cada tarefa do projeto?
+go-ref-doc Como manter os exemplos da documentação em dia com a implementação?
+go-ref-toolchain Por que o mesmo projeto pode escolher versões diferentes do Go?
+go-ref-cobertura Como descobrir quais caminhos do programa realmente passaram pelos testes?
+go-ref-diagnostico Como distinguir um cálculo caro de uma goroutine que está esperando?
+go-ref-pgo Como usar uma medição real para orientar a compilação do Go?
+go-ref-gc Por que aumentar o espaço disponível às vezes diminui o uso de CPU?
+go-ref-race Como descobrir se duas goroutines estão alterando o mesmo dado sem coordenação?
+go-ref-faq Como um erro pode parecer nulo e ainda assim entrar no if?
+go-ref-modulos Como publicar uma nova versão sem quebrar os projetos que ainda usam a antiga?
+go-ref-json-migracao Como manter a compatibilidade do frontend ao mudar a biblioteca de JSON?
+go-ref-evolucao O que preciso verificar antes de atualizar a versão do Go de um projeto?
+go-ref-wiki Como guardar uma anotação escrita no navegador e mostrar a página depois de reiniciar o servidor?
+go-ref-funcoes Como comparar estratégias de um jogo sem precisar reescrever as regras?
+go-ref-markov Como um programa escolhe a próxima palavra olhando apenas as duas anteriores?
+go-ref-monitor Como organizar resultados de vários workers sem deixar todos escreverem no mesmo map?
+go-ref-std O que já vem com o Go e como escolher o package certo para resolver uma tarefa?
+go-ref-texto Como contar letras acentuadas sem confundir a posição de um byte com a de um caractere?
+go-ref-busca Quando vale usar uma expressão regular em vez de separar a string por um caractere?
+go-ref-colecoes Como exibir as chaves de um map sempre na mesma ordem?
+go-ref-estruturas Como retirar a tarefa mais urgente sem reordenar toda a lista a cada inserção?
+go-ref-numeros Como representar um terço sem perder precisão durante uma sequência de cálculos?
+go-ref-tempo Como agendar a revisão de amanhã no mesmo horário de hoje?
+go-ref-sorteio Como repetir um sorteio durante um teste e escolher outra fonte para valores secretos?
+go-ref-entrada Como ler uma lista grande sem carregar o arquivo inteiro na memória?
+go-ref-arquivos Como usar a mesma função para ler arquivos do computador e materiais incluídos no executável?
+go-ref-processos Como chamar outro programa pelo Go e limitar o tempo de espera?
+go-ref-sincronizacao Quando eu preciso de um mutex e quando um contador atômico já resolve?
+go-ref-formatos Como converter uma planilha em JSON sem quebrar os nomes que já têm vírgulas?
+go-ref-binario Como transportar quatro bytes por um campo que aceita somente texto?
+go-ref-compactacao Qual é a diferença entre juntar arquivos em um pacote e comprimir os dados?
+go-ref-checksums Como conferir se uma cópia de um arquivo continua igual ao original?
+go-ref-autenticidade Como verificar se uma mensagem foi alterada quando os dois serviços conhecem a mesma chave?
+go-ref-cifra Como proteger uma anotação e saber se o conteúdo armazenado ficou corrompido?
+go-ref-assinaturas Como verificar a autoria de um arquivo sem entregar a chave privada a quem o recebe?
+go-ref-certificados Como o cliente sabe se o certificado recebido pertence ao servidor que ele pediu?
+go-ref-rede Como montar um endereço com acentos, espaços e parâmetros sem produzir uma URL incorreta?
+go-ref-http Como testar um cliente HTTP e uma sessão sem chamar um servidor externo?
+go-ref-rpc O que precisa acontecer para um programa chamar um método que roda em outro serviço?
+go-ref-mime Como um programa distingue o texto do formulário e o conteúdo de um arquivo enviado junto?
+go-ref-sql Como consultar vários registros com a mesma instrução e distinguir um campo nulo de um dado ausente?
+go-ref-templates Como usar o mesmo título em um relatório de texto e em uma página HTML?
+go-ref-imagens Como desenhar uma pequena barra de progresso e guardar o resultado em PNG?
+go-ref-logs Como registrar a duração de cada aula e depois filtrar os resultados por trilha?
+go-ref-testes Como testar uma operação de uma hora sem ficar esperando uma hora de verdade?
+go-ref-sintaxe Como listar os nomes das funções de um arquivo Go sem procurar palavras com uma expressão regular?
+go-ref-tipos-codigo Como o compilador descobre que uma expressão está bem escrita mas tem tipos incompatíveis?
+go-ref-runtime Como descobrir quantas goroutines estão vivas e quanto o programa já alocou?
+go-ref-reflexao Como uma biblioteca descobre os nomes dos campos de uma struct que nunca viu antes?
+go-ref-nativo Quando um programa Go precisa conversar com o sistema operacional ou com outra linguagem?
+go-ref-binarios Como saber qual versão do Go e quais dependências entraram no executável que acabei de gerar?
+go-ref-vetores Como descobrir o que o compilador fez com uma função aritmética simples?

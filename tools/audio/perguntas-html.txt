@@ -1,0 +1,21 @@
+html-ref-sintaxe Por que um campo com disabled igual a false continua bloqueado?
+html-ref-estrutura Por que duas páginas com o mesmo CSS podem calcular larguras diferentes?
+html-ref-categorias Se uma div cabe visualmente dentro de um parágrafo, por que o navegador a coloca do lado de fora?
+html-ref-regioes Como alguém que não enxerga a tela encontra o começo do capítulo sem passar por todos os menus?
+html-ref-texto Qual é a diferença entre chamar a atenção para uma palavra e mudar a ênfase da frase?
+html-ref-listas Como você explicaria a relação entre uma célula, a linha e a coluna sem apontar para a tela?
+html-ref-idiomas O que muda ao dizer que um trecho está em inglês dentro de uma página em português?
+html-ref-links Por que o mesmo link abre páginas diferentes quando o endereço atual termina em barra?
+html-ref-imagens Quando faz sentido oferecer uma capa menor e quando você precisa mudar o próprio enquadramento?
+html-ref-midia Como disponibilizar uma aula em vídeo para quem está no ônibus sem fone de ouvido?
+html-ref-incorporacao Como oferecer uma prévia de outra página sem dar a ela o mesmo acesso que o restante do site?
+html-ref-formularios O campo aparece na tela, mas sumiu da requisição. Onde você olha primeiro?
+html-ref-input O código postal tem apenas dígitos. Por que usar um campo de texto em vez de um campo numérico?
+html-ref-validacao Como você indica que a confirmação está diferente do e-mail, mesmo quando os dois campos têm formato válido?
+html-ref-datas Uma aula começa às oito da noite. O que falta nessa informação para quem mora em outro fuso?
+html-ref-camadas Quando a pessoa abre uma ajuda, ela ainda deve conseguir usar o restante da página?
+html-ref-componentes Como reutilizar a estrutura de um cartão sem prender o título e a descrição dentro do componente?
+html-ref-microdados Como indicar que uma data é a publicação de um livro e outra é a revisão do cadastro?
+html-ref-microformatos Como publicar um contato que continue legível mesmo sem nenhuma ferramenta para extrair os dados?
+html-ref-permissoes Como uma página de bibliotecas próximas continua útil para quem prefere não compartilhar a localização?
+html-ref-consulta Ao encontrar uma tag antiga, como escolher uma substituição que preserve o sentido da página?

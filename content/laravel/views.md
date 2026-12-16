@@ -25,7 +25,7 @@ Para conteúdo estático, como uma página institucional, `route.View` associa d
 ```go
 package greetings
 
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 func Show(r *web.Request) *web.Response {
 	return web.View("greeting", "James")
@@ -121,8 +121,8 @@ O ponto representa o valor recebido pelo template. Para entregar título e lista
 package users
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -167,9 +167,8 @@ package shared
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/session"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -186,7 +185,7 @@ func Team(ctx context.Context) *models.Team {
 // ShareTeam makes the team whose ID the session holds available to every
 // view.
 func ShareTeam(r *web.Request, next web.Next) *web.Response {
-	id, ok := session.Value[int64](r.Session(), "team_id")
+	id, ok := r.Session().Value[int64]("team_id")
 	if !ok {
 		return next(r)
 	}
@@ -271,9 +270,9 @@ import (
 	"errors"
 	"net/http"
 
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type StorePost struct {

@@ -15,7 +15,7 @@ O cliente de teste pode criar um ou vários registros e devolver os models grava
 package factories
 
 import (
-	"github.com/laravel/go-framework/factory"
+	"go.laravel.com/factory"
 
 	"app/models"
 )
@@ -70,7 +70,7 @@ Um post precisa apontar para um autor. `For("user", User)` cria a associação u
 package factories
 
 import (
-	"github.com/laravel/go-framework/factory"
+	"go.laravel.com/factory"
 
 	"app/models"
 )

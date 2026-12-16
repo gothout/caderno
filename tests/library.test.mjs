@@ -24,7 +24,11 @@ test('catálogo, roteiros e fontes', () => {
     ['laravel', 'go', 'html', 'css', 'javascript', 'vue'],
   )
   assert.equal(keys.size, all.length)
-  assert.equal(catalog[0].lessons.slice(5).length, 63)
+  assert.equal(catalog[0].lessons.length, 74)
+  assert.deepEqual(
+    catalog[0].lessons.slice(68).map((l) => l.slug),
+    ['development', 'upgrading', 'services', 'websockets', 'upgrade', 'search'],
+  )
   for (const l of all) {
     assert.match(l.source, /^https:\/\//)
     assert.ok(l.question?.endsWith('?'), l.key + ' sem pergunta de revisão')
@@ -34,7 +38,7 @@ test('catálogo, roteiros e fontes', () => {
 })
 test('a edição de Laravel Go cobre as seções, os exemplos e as tabelas da edição main', () => {
   const html = catalog[0].lessons
-    .slice(5)
+    .slice(5, 68)
     .map((l) => book(l).html)
     .join('')
   assert.equal((html.match(/<table>/g) || []).length, 115)

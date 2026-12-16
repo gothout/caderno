@@ -31,8 +31,18 @@ Confira a resposta de sucesso com `curl http://127.0.0.1:8000/api/livros/42`.
 {"id":42,"titulo":"O jardim das ideias"}
 ```
 
-## Por que o import muda entre os exemplos?
+## Como importar os pacotes do framework
 
-A trilha acompanha a [documentação main](https://laravel.com/go/docs/main/installation), que descreve um esqueleto de desenvolvimento com o módulo `github.com/laravel/go-framework` e uma cópia do framework ligada por `replace`. Este servidor usa a versão publicada [0.x](https://laravel.com/go/docs/installation), fixada no arquivo `go.mod` sob o caminho `go.laravel.com`. Por exemplo, o pacote de respostas HTTP é `go.laravel.com/web`. A API ainda está em beta. Para adaptar um exemplo, confira a assinatura dos métodos e as opções na documentação da versão instalada.
+Os exemplos usam o caminho do módulo publicado, `go.laravel.com`. Ao criar uma rota, confira os imports em [routes/web.go do projeto inicial](https://github.com/laravel/go/blob/0.x/routes/web.go).
+
+```go
+import (
+    "go.laravel.com/config"
+    "go.laravel.com/routing"
+    "go.laravel.com/web"
+)
+```
+
+A função `Web` recebe o roteador e a configuração. O handler lê um `*web.Request` e devolve um `*web.Response`. Dentro do diretório `server`, execute `go doc go.laravel.com/web.Text` para ver a assinatura instalada. O framework está em desenvolvimento e outras versões podem ter diferenças de API.
 
 O servidor foi preparado para estudo local e não implementa autenticação ou sincronização entre dispositivos. Para levar a aplicação a um servidor público, consulte o [guia de implantação](https://laravel.com/go/docs/deployment).

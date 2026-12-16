@@ -490,5 +490,383 @@
     "title": "Versões e regras de unificação",
     "group": "Especificação de Go 1.27",
     "source": "https://go.dev/ref/spec#Appendix"
+  },
+  {
+    "slug": "go-ref-manual",
+    "title": "Onde encontrar cada assunto do Go User Manual",
+    "group": "Go User Manual",
+    "source": "https://go.dev/doc/",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-editor",
+    "title": "Editor, gopls e organização do código",
+    "group": "Go User Manual",
+    "source": "https://go.dev/doc/editors",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-comandos",
+    "title": "Como usar go, gofmt e go tool",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/cmd",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-doc",
+    "title": "Comentários, exemplos executáveis e go doc",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/comment",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-toolchain",
+    "title": "Versão do Go, toolchain e builds por plataforma",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/toolchain",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-cobertura",
+    "title": "Cobertura de testes e aplicações completas",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/build-cover",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-diagnostico",
+    "title": "Diagnóstico com profiles, trace e debugger",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/diagnostics",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-pgo",
+    "title": "Otimização orientada por profiles",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/pgo",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-gc",
+    "title": "Garbage collector, heap e limites de memória",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/gc-guide",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-race",
+    "title": "Race detector e testes concorrentes",
+    "group": "Ferramentas do Go",
+    "source": "https://go.dev/doc/articles/race_detector",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-faq",
+    "title": "Perguntas frequentes sobre tipos, valores e interfaces",
+    "group": "Go User Manual",
+    "source": "https://go.dev/doc/faq",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-modulos",
+    "title": "Do primeiro commit à versão principal seguinte",
+    "group": "Go User Manual",
+    "source": "https://go.dev/doc/modules/developing",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-json-migracao",
+    "title": "Migração de encoding/json para json/v2",
+    "group": "Go User Manual",
+    "source": "https://go.dev/doc/jsonv2-migration",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-evolucao",
+    "title": "Compatibilidade, releases e contribuição",
+    "group": "Go User Manual",
+    "source": "https://go.dev/doc/go1compat",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-wiki",
+    "title": "Uma wiki local com formulários, arquivos e templates",
+    "group": "Projetos do manual",
+    "source": "https://go.dev/doc/articles/wiki/",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-funcoes",
+    "title": "Funções como valores e o jogo de dados Pig",
+    "group": "Projetos do manual",
+    "source": "https://go.dev/doc/codewalk/functions",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-markov",
+    "title": "Gerador de texto com uma cadeia de Markov",
+    "group": "Projetos do manual",
+    "source": "https://go.dev/doc/codewalk/markov",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-monitor",
+    "title": "Compartilhamento de estado por channels",
+    "group": "Projetos do manual",
+    "source": "https://go.dev/doc/codewalk/sharemem",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-std",
+    "title": "Como consultar a biblioteca padrão do Go",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/std@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-texto",
+    "title": "Strings, bytes e Unicode",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/strings@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-busca",
+    "title": "Expressões regulares, tokens e busca em textos",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/regexp@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-colecoes",
+    "title": "Slices, maps, iteradores e ordenação",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/slices@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-estruturas",
+    "title": "Fila de prioridade, lista ligada e buffer circular",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/container/heap@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-numeros",
+    "title": "Precisão numérica, bits e números complexos",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/math@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-tempo",
+    "title": "Datas locais, duração e fusos horários",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/time@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-sorteio",
+    "title": "Sorteios reproduzíveis e aleatoriedade segura",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/math/rand/v2@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-entrada",
+    "title": "Leitura em partes com io e bufio",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/io@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-arquivos",
+    "title": "Arquivos locais, caminhos, embed e fs.FS",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/io/fs@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-processos",
+    "title": "Ambiente, processos e sinais do sistema",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/os/exec@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-sincronizacao",
+    "title": "Coordenação de tarefas e estado compartilhado",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/sync@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-formatos",
+    "title": "Importação com CSV, JSON, XML e gob",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/encoding/csv@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-binario",
+    "title": "Binários, bases de texto, ASN.1 e PEM",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/encoding/binary@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-compactacao",
+    "title": "Arquivos ZIP, TAR e compressão de streams",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/archive/zip@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-checksums",
+    "title": "Checksums e hashes para dados e coleções",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/hash@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-autenticidade",
+    "title": "Hashes, autenticação e derivação de chaves",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/crypto/hmac@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-cifra",
+    "title": "Cifragem autenticada de uma anotação",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/crypto/cipher@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-assinaturas",
+    "title": "Assinaturas digitais e troca de chaves",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/crypto/ed25519@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-certificados",
+    "title": "TLS, certificados e identidade do servidor",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/crypto/tls@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-rede",
+    "title": "Endereços IP, portas, URLs e query strings",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/net/url@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-http",
+    "title": "Clientes HTTP, cookies e testes de integração",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/net/http@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-rpc",
+    "title": "Chamadas remotas com net/rpc e JSON-RPC",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/net/rpc@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-mime",
+    "title": "Tipos de conteúdo, formulários e mensagens de e-mail",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/mime@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-sql",
+    "title": "Banco de dados, statements e conexões",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/database/sql@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-templates",
+    "title": "Templates para texto e páginas HTML",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/html/template@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-imagens",
+    "title": "Pixels, desenho, PNG, JPEG e GIF",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/image@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-logs",
+    "title": "Logs estruturados, métricas simples e handlers",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/log/slog@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-testes",
+    "title": "Subtests, propriedades e relógio de teste",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/testing@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-sintaxe",
+    "title": "Análise de código com parser e AST",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/go/ast@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-tipos-codigo",
+    "title": "Verificação de tipos e geração de documentação",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/go/types@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-runtime",
+    "title": "Métricas, traces e perfis do runtime",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/runtime@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-reflexao",
+    "title": "Reflection, endereços e referências fracas",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/reflect@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-nativo",
+    "title": "Go, C, plugins e WebAssembly",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/runtime/cgo@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-binarios",
+    "title": "Metadados de build e formatos de executável",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://pkg.go.dev/debug/buildinfo@go1.27.4",
+    "kind": "doc"
+  },
+  {
+    "slug": "go-ref-vetores",
+    "title": "Como o compilador trabalha com instruções e SIMD",
+    "group": "Biblioteca padrão · Go 1.27",
+    "source": "https://go.dev/doc/asm",
+    "kind": "doc"
   }
 ]

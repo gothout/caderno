@@ -12,7 +12,7 @@ O arquivo `go.mod` dá nome ao módulo e registra dependências. O `go.sum` guar
 package main
 
 import (
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 
 	"app/bootstrap"
 )
@@ -31,13 +31,13 @@ Em `bootstrap/app.go`, a função `Options` conecta rotas, views, banco, migrati
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/db/postgres"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/web"
+	laravel "go.laravel.com"
+	"go.laravel.com/auth"
+	"go.laravel.com/config"
+	"go.laravel.com/db"
+	"go.laravel.com/db/postgres"
+	"go.laravel.com/inertia"
+	"go.laravel.com/web"
 
 	"app/commands"
 	"app/database/migrations"
@@ -164,8 +164,8 @@ package services
 import (
 	"context"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
 
 	"app/billing"
 )
@@ -219,9 +219,9 @@ package store
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/queue"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/queue"
 
 	"app/models"
 )
@@ -263,7 +263,7 @@ func (j FulfillOrder) Handle(ctx context.Context) error {
 package orders
 
 import (
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 
 	"app/models"
 	"app/store"

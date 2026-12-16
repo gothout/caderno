@@ -70,5 +70,152 @@
     "title": "Projeto de uma estante de aulas",
     "group": "Uma página para estudar",
     "source": "https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements/article"
+  },
+  {
+    "slug": "html-ref-sintaxe",
+    "title": "Sintaxe, atributos e comentários",
+    "group": "Fundamentos do documento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Comments"
+  },
+  {
+    "slug": "html-ref-estrutura",
+    "title": "Doctype, modos de renderização e metadados",
+    "group": "Fundamentos do documento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Quirks_mode_and_standards_mode"
+  },
+  {
+    "slug": "html-ref-categorias",
+    "title": "Categorias de conteúdo e semântica",
+    "group": "Fundamentos do documento",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Content_categories"
+  },
+  {
+    "slug": "html-ref-regioes",
+    "title": "Regiões, seções e navegação",
+    "group": "Elementos e significado",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements"
+  },
+  {
+    "slug": "html-ref-texto",
+    "title": "Texto, citações e trechos de código",
+    "group": "Elementos e significado",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements#inline_text_semantics"
+  },
+  {
+    "slug": "html-ref-listas",
+    "title": "Listas, figuras e tabelas de dados",
+    "group": "Elementos e significado",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/table"
+  },
+  {
+    "slug": "html-ref-idiomas",
+    "title": "Idiomas, direção e atributos globais",
+    "group": "Elementos e significado",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes"
+  },
+  {
+    "slug": "html-ref-links",
+    "title": "Endereços, links, downloads e recursos externos",
+    "group": "Navegação e mídia",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/a"
+  },
+  {
+    "slug": "html-ref-imagens",
+    "title": "Imagens responsivas e mapas clicáveis",
+    "group": "Navegação e mídia",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Responsive_images"
+  },
+  {
+    "slug": "html-ref-midia",
+    "title": "Áudio, vídeo e legendas em WebVTT",
+    "group": "Navegação e mídia",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/track"
+  },
+  {
+    "slug": "html-ref-incorporacao",
+    "title": "Documentos incorporados, SVG e canvas",
+    "group": "Navegação e mídia",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/iframe"
+  },
+  {
+    "slug": "html-ref-formularios",
+    "title": "Envio, agrupamento e seleção",
+    "group": "Formulários e controles",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/form"
+  },
+  {
+    "slug": "html-ref-input",
+    "title": "Tipos de input e preenchimento",
+    "group": "Formulários e controles",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input"
+  },
+  {
+    "slug": "html-ref-validacao",
+    "title": "Validação e mensagens de erro",
+    "group": "Formulários e controles",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Constraint_validation"
+  },
+  {
+    "slug": "html-ref-datas",
+    "title": "Datas, horas, números e progresso",
+    "group": "Formulários e controles",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Date_and_time_formats"
+  },
+  {
+    "slug": "html-ref-camadas",
+    "title": "Details, dialog, popover e foco",
+    "group": "Interação e dados estruturados",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/dialog"
+  },
+  {
+    "slug": "html-ref-componentes",
+    "title": "Template, slot e elementos personalizados",
+    "group": "Interação e dados estruturados",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/slot"
+  },
+  {
+    "slug": "html-ref-microdados",
+    "title": "Microdata e vocabulários",
+    "group": "Interação e dados estruturados",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Microdata"
+  },
+  {
+    "slug": "html-ref-microformatos",
+    "title": "Microformats e cartões de contato",
+    "group": "Interação e dados estruturados",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Microformats"
+  },
+  {
+    "slug": "html-ref-permissoes",
+    "title": "Permissões e recursos experimentais",
+    "group": "Interação e dados estruturados",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Permission_elements"
+  },
+  {
+    "slug": "html-ref-consulta",
+    "title": "Guia rápido e manutenção de HTML antigo",
+    "group": "Interação e dados estruturados",
+    "kind": "doc",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/HTML/Guides/Cheatsheet"
   }
 ]

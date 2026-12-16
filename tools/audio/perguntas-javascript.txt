@@ -1,0 +1,76 @@
+js-ref-introducao Quem fornece os recursos que usamos junto com a linguagem JavaScript?
+js-ref-gramatica Qual é a diferença entre criar um nome e inicializar seu valor?
+js-ref-controle Como distinguir um dado inválido de uma falha inesperada?
+js-ref-lacos Quando devemos percorrer os índices, os valores ou as chaves de uma coleção?
+js-ref-funcoes Por que duas funções criadas pelo mesmo código podem lembrar valores diferentes?
+js-ref-expressoes Como manter uma preferência válida quando o valor escolhido é zero?
+js-ref-numeros-textos Por que o tamanho de uma string pode diferir do número de símbolos visíveis?
+js-ref-datas Uma aula marcada para o meio-dia começa no mesmo instante para todas as pessoas?
+js-ref-datas-pratica Por que avançar um dia no calendário pode diferir de somar vinte e quatro horas?
+js-ref-regex Como buscar um texto digitado pelo leitor sem tratá-lo como uma expressão regular?
+js-ref-regex-posicao Como exigir um contexto ao redor de um número sem incluir esse contexto no resultado?
+js-ref-regex-classes Por que uma expressão que funciona com Ana pode falhar com João?
+js-ref-regex-grupos Como exigir que duas partes de um código usem o mesmo separador?
+js-ref-regex-quantidade O que faz uma expressão capturar dois títulos como se fossem um só?
+js-ref-arrays O tamanho de um array sempre indica quantos elementos estão preenchidos?
+js-ref-mapas-conjuntos Qual estrutura permite identificar aulas repetidas e qual conta as visitas a cada uma?
+js-ref-objetos Como oferecer um cálculo comum a várias fichas sem copiar o método em cada objeto?
+js-ref-classes Como impedir que uma sessão de leitura receba uma duração negativa?
+js-ref-promessas Como combinar várias tarefas sem perder os resultados das que deram certo?
+js-ref-binarios Como os mesmos bytes podem representar números diferentes?
+js-ref-iteradores Como produzir capítulos um de cada vez sem montar a coleção inteira?
+js-ref-recursos Em que ordem os recursos são liberados quando uma operação termina com erro?
+js-ref-internacionalizacao Por que duas pessoas podem ver formatos diferentes para a mesma data e o mesmo valor?
+js-ref-modulos Quando usar um import estático e quando carregar um módulo sob demanda?
+js-ref-modulos-web Como o navegador descobre qual arquivo corresponde a um nome de módulo?
+js-ref-grafo Por que um arquivo encontrado pelo navegador ainda pode falhar antes da primeira instrução?
+js-ref-plataformas Como compartilhar a mesma regra entre navegador e servidor sem depender de APIs exclusivas de cada ambiente?
+js-ref-panorama Como juntar os tipos, as funções e o trabalho assíncrono em uma única rotina de leitura?
+js-ref-tipos-conversoes Por que o sinal de mais pode somar números ou concatenar textos?
+js-ref-propriedades Por que uma propriedade que aparece ao acessar o objeto pode faltar em Object.keys?
+js-ref-prototypes Qual objeto fornece o método e qual objeto se torna o this da chamada?
+js-ref-igualdade Como um conjunto encontra NaN se NaN não é estritamente igual a si mesmo?
+js-ref-closures O que muda quando uma função criada num laço é chamada só depois que ele termina?
+js-ref-metaprogramacao Como observar uma escrita em um objeto preservando o comportamento normal da operação?
+js-ref-memoria Como uma página que já saiu da tela ainda pode ocupar memória?
+js-ref-agentes Quando uma mensagem deve copiar os dados, transferir um buffer ou compartilhar memória?
+js-ref-globais Como distinguir uma função global da linguagem de um recurso que o ambiente fornece?
+js-ref-object Por que congelar um objeto ainda pode permitir alterações em seus campos internos?
+js-ref-simbolos Como acrescentar uma chave que não colida com os nomes usados pela aplicação?
+js-ref-erros-padrao Como dar contexto a um erro sem apagar a falha que ocorreu primeiro?
+js-ref-number Como detectar que um identificador inteiro perdeu precisão durante a conversão?
+js-ref-math Por que arredondar para baixo e remover as casas decimais dão resultados diferentes com números negativos?
+js-ref-date Por que a data exibida pode ser diferente do dia registrado em uma string ISO?
+js-ref-tempo-ref Como comparar dois instantes e expressar a diferença em minutos?
+js-ref-string Como preparar textos para busca sem destruir a versão que será exibida?
+js-ref-templates O que uma função de tag recebe antes de o JavaScript montar o texto final?
+js-ref-regexp Por que chamar test duas vezes com a mesma entrada pode produzir respostas diferentes?
+js-ref-regex-sintaxe Como ler uma expressão regular separando alternativas, grupos e posições de busca?
+js-ref-array Como escolher uma operação de array sem mudar a ordem que outra parte da interface usa?
+js-ref-typedarray O que muda quando um número é armazenado em um inteiro de oito bits?
+js-ref-map Como diferenciar uma chave ausente de uma chave que guarda undefined?
+js-ref-set Como encontrar as aulas que ainda faltam sem comparar cada par manualmente?
+js-ref-buffers Como ler um campo numérico em uma posição que não está alinhada ao tamanho do campo?
+js-ref-atomics Como saber se outra tarefa já reservou uma vaga na memória compartilhada?
+js-ref-json Por que alguns campos desaparecem depois de gravar um objeto como JSON?
+js-ref-referencias-fracas Por que a limpeza de um recurso importante não deve depender da coleta de lixo?
+js-ref-promise Como manter a associação entre uma tarefa e seu resultado quando a conclusão ocorre fora de ordem?
+js-ref-protocolos Como criar uma coleção que funcione com for of, spread e encerramento antecipado?
+js-ref-iterator Como obter apenas os dois primeiros resultados sem transformar a coleção inteira?
+js-ref-generators O que acontece ao enviar um valor ou lançar um erro para dentro de um generator suspenso?
+js-ref-disposable Como registrar limpezas quando a quantidade de recursos só é conhecida durante a execução?
+js-ref-reflect Qual método de Reflect corresponde à operação que um Proxy intercepta?
+js-ref-intl-locale Como descobrir onde uma palavra termina quando os idiomas usam convenções diferentes?
+js-ref-intl-formatos Como mostrar uma faixa de valores e adaptar uma mensagem ao plural do idioma?
+js-ref-lexico Por que quebrar uma linha logo depois de return pode mudar o resultado de uma função?
+js-ref-instrucoes Como distinguir uma expressão que produz um valor de uma instrução que controla a execução?
+js-ref-operadores Quais partes de uma expressão são avaliadas primeiro e quais podem nem ser executadas?
+js-ref-virgulas Quando uma vírgula extra muda o comprimento de um array?
+js-ref-function Por que extrair um método para uma variável pode mudar o valor de this?
+js-ref-class Quando os campos da classe derivada ficam disponíveis para o construtor?
+js-ref-modulos-ref Como um módulo observa mudanças feitas em uma variável exportada por outro arquivo?
+js-ref-tecnologias Como descobrir se um recurso pertence ao JavaScript ou à plataforma em que ele está rodando?
+js-ref-execucao Por que um callback de Promise pode rodar antes de um timer criado primeiro?
+js-ref-estrito Por que um trecho pode funcionar num script antigo e falhar ao ser movido para um módulo?
+js-ref-diagnostico Qual é a primeira evidência útil ao investigar um erro do console?
+js-ref-legado Como atualizar código antigo sem trocar o comportamento que o projeto precisa preservar?

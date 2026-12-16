@@ -63,9 +63,9 @@ Um serviço de pagamentos envia notificações sem abrir a página da sua aplica
 
 ```go
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
 )
 
 Middleware: func(m *laravel.Middleware, cfg *config.Config) {
@@ -74,7 +74,7 @@ Middleware: func(m *laravel.Middleware, cfg *config.Config) {
 ```
 
 ```go
-import "github.com/laravel/go-framework/middleware"
+import "go.laravel.com/middleware"
 
 route.Post("/stripe/webhook", webhooks.Stripe).Without(middleware.ValidateCSRFToken{})
 ```

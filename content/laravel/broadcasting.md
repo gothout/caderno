@@ -46,7 +46,7 @@ package events
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/broadcast"
+	"go.laravel.com/broadcast"
 )
 
 type OrderShipped struct {
@@ -64,8 +64,8 @@ func (e OrderShipped) BroadcastOn() []broadcast.Channel {
 package orders
 
 import (
-	"github.com/laravel/go-framework/broadcast"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/broadcast"
+	"go.laravel.com/web"
 
 	"app/events"
 )
@@ -145,9 +145,9 @@ Routes: laravel.Routes{
 package routes
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/routing"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/routing"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -344,7 +344,7 @@ export function ConnectionIndicator() {
 A tela que acabou de confirmar o envio já sabe o novo estado. Use `broadcast.ToOthers` e envie `X-Socket-ID` na requisição para evitar que a mesma aba trate a mudança duas vezes. Obtenha o identificador pelo Echo ou por `useSocketId`. Se já conhecer o socket, use `broadcast.ExceptSocket`.
 
 ```go
-import "github.com/laravel/go-framework/broadcast"
+import "go.laravel.com/broadcast"
 
 err := broadcast.From(r).Event(broadcast.ToOthers(r), events.OrderShipped{OrderID: 42})
 ```
@@ -445,8 +445,8 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/broadcast"
-	"github.com/laravel/go-framework/broadcasttest"
+	"go.laravel.com/broadcast"
+	"go.laravel.com/broadcasttest"
 
 	"app/events"
 	"app/tests"

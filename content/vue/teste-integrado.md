@@ -11,7 +11,7 @@ import (
     "testing"
 
     "app/bootstrap"
-    "github.com/laravel/go-framework/laraveltest"
+    "go.laravel.com/laraveltest"
 )
 
 func TestCatalogoDeAulas(t *testing.T) {

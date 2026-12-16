@@ -1,13 +1,17 @@
 import { ref, reactive, computed, watch } from 'vue'
-import catalog from './catalog.json'
+import original from './catalog.json'
+import { order, makePlan, pending, isDoc } from './sequence'
+const catalog = order.map((id) => original.find((t) => t.id === id))
 export { catalog }
 export const byId = Object.fromEntries(catalog.map((t) => [t.id, t]))
+export const plan = makePlan(byId)
+export const pathLessons = plan.flatMap((p) => p.items)
 export const lessons = catalog.flatMap((t) => t.lessons)
 export const byKey = Object.fromEntries(lessons.map((l) => [l.key, l]))
 export const art = (t) => ({
   '--color': t.color,
-  '--x': (catalog.indexOf(t) % 3) * 50 + '%',
-  '--y': catalog.indexOf(t) < 3 ? '0%' : '100%',
+  '--x': (original.indexOf(t) % 3) * 50 + '%',
+  '--y': original.indexOf(t) < 3 ? '0%' : '100%',
 })
 export const format = (secs) => {
   const n = Math.floor(secs || 0)
@@ -38,6 +42,7 @@ function restore(d = {}) {
     font: [16, 18, 20, 22, 24].includes(d.font) ? d.font : 18,
     goal: [5, 10, 15, 20, 25, 30, 45, 60].includes(d.goal) ? d.goal : 20,
     last: Object.hasOwn(byKey, d.last) ? d.last : '',
+    pathPosition: pathLessons.find((l) => l.key === (d.pathPosition || d.last))?.key || '',
     lastAudio: Object.hasOwn(byKey, d.lastAudio) ? d.lastAudio : '',
     done: objectOf(d.done, yes),
     saved: objectOf(d.saved, yes),
@@ -121,11 +126,21 @@ export function nextLesson(l, delta = 1) {
 export const progress = (t) =>
   Math.round((100 * t.lessons.filter((l) => state.done[l.key]).length) / t.lessons.length)
 export const continuation = (t) => t.lessons.find((l) => !state.done[l.key]) || t.lessons[0]
+export const nextOnPath = computed(() => pending(pathLessons, state.done, state.pathPosition)[0])
 export const current = computed(() => {
   const l = byKey[state.last]
   if (l && !state.done[l.key]) return l
+  if (!l || pathLessons.includes(l))
+    return nextOnPath.value || lessons.find((l) => !state.done[l.key]) || lessons[0]
   if (l && progress(byId[l.id]) < 100) return continuation(byId[l.id])
   return lessons.find((l) => !state.done[l.key]) || lessons[0]
+})
+export const upcoming = computed(() => {
+  const l = current.value
+  const rows = pathLessons.includes(l) ? pathLessons : byId[l.id].lessons
+  return pending(rows, state.done, l.key)
+    .filter((x) => x.key !== l.key)
+    .slice(0, 3)
 })
 export const day = ref(dateKey())
 export const daily = computed(() => Math.floor((state.days[day.value] || 0) / 60))
@@ -141,8 +156,12 @@ export const streak = computed(() => {
 })
 export const route = ref([])
 export const section = computed(() => route.value[0] || 'inicio')
-export const lesson = computed(() => byKey[route.value.slice(1, 3).join('/')])
-export const track = computed(() => byId[route.value[1]])
+export const lesson = computed(() =>
+  section.value === 'aula' ? byKey[route.value.slice(1, 3).join('/')] : undefined,
+)
+export const track = computed(() =>
+  ['aula', 'trilha'].includes(section.value) ? byId[route.value[1]] : undefined,
+)
 export const modal = ref(''),
   drawer = ref(false),
   term = ref('')
@@ -164,6 +183,7 @@ export const play = (l) => {
   audioKey.value = l.key
   state.lastAudio = l.key
   state.last = l.key
+  if (pathLessons.includes(l)) state.pathPosition = l.key
 }
 export const audioLoaded = fetch('./audio/index.json')
   .then((r) => r.json())
@@ -173,6 +193,7 @@ export const audioLoaded = fetch('./audio/index.json')
     )
   })
   .catch(() => {})
+export const trackLink = (l) => '#/trilha/' + l.id + (isDoc(l) ? '/docs' : '')
 export const link = (l) => '#/aula/' + l.key
 export const pages = {
   inicio: 'Meus estudos',
@@ -193,7 +214,10 @@ function locationChanged() {
     parts.splice(0, parts.length, 'inicio')
   route.value = parts
   document.title = (lesson.value?.title || track.value?.title || pages[section.value]) + ' • Caderno'
-  if (section.value === 'aula') state.last = lesson.value.key
+  if (section.value === 'aula') {
+    state.last = lesson.value.key
+    if (pathLessons.includes(lesson.value)) state.pathPosition = lesson.value.key
+  }
   modal.value = ''
   drawer.value = false
   if (!parts[3]) window.scrollTo(0, 0)

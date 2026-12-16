@@ -5,8 +5,8 @@ Um artigo pode ter um título legível, uma versão curta para a URL e uma prév
 
 ```go
 import (
-	"github.com/laravel/go-framework/number"
-	"github.com/laravel/go-framework/str"
+	"go.laravel.com/number"
+	"go.laravel.com/str"
 )
 
 slug := str.Slug(post.Title)           // my-first-post

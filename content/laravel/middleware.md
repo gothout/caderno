@@ -12,7 +12,7 @@ Implemente o método `Handle`. O parâmetro `next` representa a próxima etapa. 
 package billing
 
 import (
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 
 	"app/models"
 	"app/store"
@@ -55,7 +55,7 @@ package billing
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 
 	"app/models"
 	"app/store"
@@ -82,7 +82,7 @@ func (m Plan) Handle(r *web.Request, next web.Next) *web.Response {
 ```
 
 ```go
-import "github.com/laravel/go-framework/auth"
+import "go.laravel.com/auth"
 
 route.Middleware(auth.Authenticate{}, billing.Plan{Name: "team"}).Get("/team/members", members.Index)
 ```
@@ -99,7 +99,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 // Timing reports how long the application took in the Server-Timing header.
@@ -129,8 +129,8 @@ Em `bootstrap/app.go`, configure a função `Middleware`. `Append` acrescenta ao
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
 
 	"app/security"
 )
@@ -153,9 +153,9 @@ Ao encadear `Middleware` no registro de uma rota, você deixa a exigência visí
 
 ```go
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/auth"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
 
 	"app/handlers/profile"
 )
@@ -229,9 +229,9 @@ Com `m.Replace`, troque uma configuração sem mudar a posição da regra. `m.Re
 
 ```go
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
 )
 
 Middleware: func(m *laravel.Middleware, cfg *config.Config) {
@@ -289,8 +289,8 @@ Com `Throttle`, você controla quantas chamadas uma rota aceita num intervalo. U
 
 ```go
 import (
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/rate"
+	"go.laravel.com/middleware"
+	"go.laravel.com/rate"
 )
 
 route.Post("/messages", messages.Store).Middleware(middleware.Throttle{Limit: rate.PerMinute(60)})
@@ -305,7 +305,7 @@ Os campos de `CacheHeaders` orientam o navegador e os proxies sobre reutilizaç�
 import (
 	"time"
 
-	"github.com/laravel/go-framework/middleware"
+	"go.laravel.com/middleware"
 )
 
 route.Get("/plans", plans.Index).Middleware(middleware.CacheHeaders{
@@ -324,9 +324,9 @@ Muitas bibliotecas recebem um `http.Handler` e devolvem outro. Use `web.WrapMidd
 import (
 	"github.com/unrolled/secure"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/web"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
+	"go.laravel.com/web"
 )
 
 Middleware: func(m *laravel.Middleware, cfg *config.Config) {

@@ -37,6 +37,8 @@ import {
   catalog,
   byId,
   lessons,
+  upcoming,
+  trackLink,
   art,
   track,
   lesson,
@@ -68,7 +70,9 @@ import { terms } from './glossary'
 import { term, glossary } from './store'
 import Reader from './Reader.vue'
 import Player from './Player.vue'
+import { isDoc } from './sequence'
 import StudyPlan from './StudyPlan.vue'
+import Reference from './Reference.vue'
 
 const nav = [
   ['inicio', 'Início', House],
@@ -81,7 +85,12 @@ const filter = ref('Todas')
 const tracks = computed(() =>
   filter.value === 'Todas' ? catalog : catalog.filter((t) => t.area === filter.value),
 )
-const first = computed(() => current.value.key === 'laravel/arquitetura' && !state.last)
+const first = computed(() => !state.last)
+const docs = computed(() => route.value[2] === 'docs')
+const filtered = computed(() => track.value?.lessons.filter((l) => isDoc(l) === docs.value) || [])
+const trackTarget = computed(
+  () => filtered.value.find((l) => !state.done[l.key]) || filtered.value[0],
+)
 function groups(track) {
   const sections = new Map()
   for (const l of track.lessons) {
@@ -90,7 +99,7 @@ function groups(track) {
   }
   return [...sections]
 }
-const libraryId = ref(byId[state.lastAudio.split('/')[0]]?.id || 'laravel')
+const libraryId = ref(byId[state.lastAudio.split('/')[0]]?.id || catalog[0].id)
 const showing = computed(() => byId[libraryId.value])
 const resumeEpisode = computed(
   () => showing.value.lessons.find((l) => l.key === state.lastAudio) || showing.value.lessons[0],
@@ -276,7 +285,7 @@ const week = computed(() =>
             </a>
           </nav>
           <nav v-else class="chapters" aria-label="Índice da trilha">
-            <a :href="'#/trilha/' + track.id" class="back"><ArrowLeft />Ver trilha</a>
+            <a :href="trackLink(lesson)" class="back"><ArrowLeft />Ver trilha</a>
             <h2>
               <img class="logo" :src="'./marcas/' + track.id + '.svg'" alt="" />{{ track.title }}
             </h2>
@@ -296,11 +305,7 @@ const week = computed(() =>
           </nav>
         </div>
         <div class="side-bottom">
-          <button
-            v-if="!lesson"
-            class="goal"
-            @click="openGoal"
-          >
+          <button v-if="!lesson" class="goal" @click="openGoal">
             <span class="ring" :style="{ '--done': Math.min(100, (100 * daily) / state.goal) + '%' }"
               ><Target
             /></span>
@@ -326,7 +331,7 @@ const week = computed(() =>
             ><a class="brand" href="#/inicio"><img src="/marca.svg" alt="" />Caderno</a>
           </div>
           <h1 v-if="!track" class="page-title">{{ pages[section] }}</h1>
-          <a v-else class="bar-back" :href="lesson ? '#/trilha/' + track.id : '#/inicio'"
+          <a v-else class="bar-back" :href="lesson ? trackLink(lesson) : '#/inicio'"
             ><ArrowLeft />{{ lesson ? track.title : 'Meus estudos' }}</a
           >
           <div class="bar-tools">
@@ -411,23 +416,15 @@ const week = computed(() =>
           </section>
           <div class="section-heading next-heading">
             <h2>Próximas aulas</h2>
-            <a class="text-link" href="#/plano">Ver plano <ArrowRight /></a>
+            <a class="text-link" href="#/plano">Linha do tempo <ArrowRight /></a>
           </div>
           <div class="rows">
-            <a
-              v-for="l in byId[current.id].lessons
-                .slice(current.number)
-                .filter((x) => !state.done[x.key])
-                .slice(0, 3)"
-              :key="l.key"
-              :href="link(l)"
-              class="row"
-            >
+            <a v-for="l in upcoming" :key="l.key" :href="link(l)" class="row">
               <img class="logo" :src="'./marcas/' + l.id + '.svg'" alt="" /><span class="grow"
                 >{{ l.title }}<small>{{ l.group }}</small></span
               ><span class="time">{{ l.minutes }} min</span><ChevronRight />
             </a>
-            <a v-if="current.number === byId[current.id].lessons.length" href="#/plano" class="row"
+            <a v-if="!upcoming.length" href="#/plano" class="row"
               >Escolher a próxima trilha <ArrowRight
             /></a>
           </div>
@@ -450,30 +447,40 @@ const week = computed(() =>
                 {{ track.lessons.length }} aulas concluídas
               </p>
               <div class="actions">
-                <a :href="link(continuation(track))" class="btn primary"
+                <a v-if="trackTarget" :href="link(trackTarget)" class="btn primary"
                   >{{
-                    progress(track) === 100
-                      ? 'Revisar'
-                      : progress(track)
-                        ? 'Continuar'
-                        : 'Começar trilha'
+                    docs
+                      ? 'Ler documentação'
+                      : progress(track) === 100
+                        ? 'Revisar'
+                        : progress(track)
+                          ? 'Continuar'
+                          : 'Começar trilha'
                   }}<ArrowRight
                 /></a>
-                <button
-                  class="btn glass"
-                  @click="openPodcasts"
-                >
-                  <Headphones />Podcasts
-                </button>
+                <button class="btn glass" @click="openPodcasts"><Headphones />Podcasts</button>
               </div>
             </div>
           </section>
+          <nav class="library-tabs" aria-label="Conteúdo da trilha">
+            <a :href="'#/trilha/' + track.id" :aria-current="!docs ? 'page' : undefined"
+              ><List />Aulas <small>{{ track.lessons.filter((l) => !isDoc(l)).length }}</small></a
+            >
+            <a :href="'#/trilha/' + track.id + '/docs'" :aria-current="docs ? 'page' : undefined"
+              ><BookOpen />Documentação <small>{{ track.lessons.filter(isDoc).length }}</small></a
+            >
+          </nav>
           <div v-if="track.id === 'laravel'" class="info-line">
-            A excursão é o ponto de partida para iniciantes. A documentação segue a versão
-            <strong>main</strong> do Laravel Go, em desenvolvimento.
+            A excursão mostra como uma requisição percorre a aplicação. Nos exemplos do framework, o
+            módulo é <strong>go.laravel.com</strong>.
             <a href="#/aula/laravel/installation">Ir à instalação</a>
           </div>
-          <section v-for="[name, items] in groups(track)" :key="name" class="lesson-list">
+          <Reference v-if="docs" :id="track.id" :key="track.id" />
+          <section
+            v-for="[name, items] in groups({ lessons: filtered })"
+            :key="name"
+            class="lesson-list"
+          >
             <div class="section-heading">
               <h2>{{ name }}</h2>
               <span>{{ items.filter((l) => state.done[l.key]).length }} / {{ items.length }}</span>
@@ -539,7 +546,7 @@ const week = computed(() =>
               </button>
               <a
                 :href="
-                  'https://github.com/gothout/caderno/releases/download/audios-v1/caderno-' +
+                  'https://github.com/gothout/caderno/releases/download/audios-v2/caderno-' +
                   showing.id +
                   '.mp3'
                 "
@@ -735,21 +742,19 @@ const week = computed(() =>
             <button class="btn secondary" @click="exportData"><Download />Exportar</button
             ><button class="btn secondary" @click="fileInput.click()"><Upload />Importar</button>
           </div>
-          <input
-            type="file"
-            hidden
-            ref="fileInput"
-            accept=".json"
-            @change="upload"
-          />
+          <input type="file" hidden ref="fileInput" accept=".json" @change="upload" />
           <p v-if="offline">
             Leitura offline disponível. Para ouvir sem internet, baixe os MP3 na seção Podcasts.
           </p>
           <p class="credits">
-            Edição independente em português brasileiro.
-            <a href="./biblioteca/laravel/CREDITS.txt" target="_blank">Créditos do Laravel</a> ·
-            <a href="./biblioteca/go/CREDITS.txt" target="_blank">Créditos do Go</a> ·
-            <a href="./licencas/creditos.txt" target="_blank">Interface</a> ·
+            Edição independente em português brasileiro. Créditos
+            <template v-for="t in catalog" :key="t.id">
+              ·
+              <a :href="'./biblioteca/' + t.id + '/CREDITS.txt'" target="_blank" rel="noopener">{{
+                t.title
+              }}</a>
+            </template>
+            · <a href="./licencas/creditos.txt" target="_blank">Interface</a> ·
             <a href="https://github.com/gothout/caderno" target="_blank">GitHub</a>
           </p>
         </template>

@@ -7,8 +7,8 @@ Um handler pede um livro ao banco e depois consulta outro serviço. Se a pessoa 
 package users
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -39,7 +39,7 @@ package invoices
 import (
 	"context"
 
-	"github.com/laravel/go-framework/config"
+	"go.laravel.com/config"
 )
 
 func Path(ctx context.Context, number string) string {
@@ -74,8 +74,8 @@ package tenants
 import (
 	"strings"
 
-	"github.com/laravel/go-framework/log"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/log"
+	"go.laravel.com/web"
 )
 
 // Identify adds the tenant that the request's subdomain names to its log lines.
@@ -115,8 +115,8 @@ package teams
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -176,7 +176,7 @@ import (
 	"errors"
 	"log/slog"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 if errors.Is(context.Cause(r), web.ErrShutdown) {
@@ -195,7 +195,7 @@ package reports
 import (
 	"os"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 func Download(r *web.Request) *web.Response {
@@ -223,7 +223,7 @@ package orders
 import (
 	"context"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 
 	"app/store"
 	"app/webhooks"

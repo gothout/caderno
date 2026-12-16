@@ -18,11 +18,11 @@ A assinatura `func(r *web.Request) *web.Response` informa que o handler recebe u
 package posts
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -84,8 +84,8 @@ Em `routes/web.go`, registre a função pelo nome, sem executá-la. Os parêntes
 package routes
 
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
 
 	"app/handlers/posts"
 )
@@ -98,7 +98,7 @@ func Web(route *routing.Router, cfg *config.Config) {
 ```
 
 ```go
-import "github.com/laravel/go-framework/auth"
+import "go.laravel.com/auth"
 
 route.Put("/posts/{post}", posts.Update).Middleware(auth.Authenticate{})
 ```
@@ -112,8 +112,8 @@ route.Put("/posts/{post}", posts.Update).Middleware(auth.Authenticate{})
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -142,7 +142,7 @@ Um cliente de pagamentos pode atender várias requisições. Monte-o em `service
 package invoices
 
 import (
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 
 	"app/services"
 )
@@ -166,8 +166,8 @@ Se uma biblioteca já fornece um `http.Handler`, registre-o com `route.Handle`. 
 import (
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
 )
 
 func Web(route *routing.Router, cfg *config.Config) {

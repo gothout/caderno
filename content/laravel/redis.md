@@ -58,8 +58,8 @@ package posts
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/redis"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/redis"
+	"go.laravel.com/web"
 )
 
 func View(r *web.Request) *web.Response {
@@ -108,8 +108,8 @@ package commands
 import (
 	"context"
 
-	"github.com/laravel/go-framework/console"
-	"github.com/laravel/go-framework/redis"
+	"go.laravel.com/console"
+	"go.laravel.com/redis"
 )
 
 // ResetTrending clears the trending posts.
@@ -275,9 +275,9 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/laraveltest"
-	"github.com/laravel/go-framework/redis"
+	"go.laravel.com/config"
+	"go.laravel.com/laraveltest"
+	"go.laravel.com/redis"
 
 	"app/bootstrap"
 )

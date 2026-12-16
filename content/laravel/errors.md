@@ -21,8 +21,8 @@ Confira `err` logo após chamar uma função que pode falhar. Se a operação in
 package users
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -86,7 +86,7 @@ package billing
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 // ErrSubscriptionRequired sends the visitor to the plans page.
@@ -116,8 +116,8 @@ package posts
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -221,7 +221,7 @@ import (
 	"context"
 	"fmt"
 
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 
 	"app/models"
 )
@@ -262,8 +262,8 @@ Em `bootstrap/app.go`, a opção `Errors` permite separar quatro decisões. Quai
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/web"
+	laravel "go.laravel.com"
+	"go.laravel.com/web"
 )
 
 func Options() laravel.Options {
@@ -365,7 +365,7 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
+	"go.laravel.com/laraveltest"
 
 	"app/bootstrap"
 	"app/store"

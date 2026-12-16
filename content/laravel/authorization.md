@@ -20,7 +20,7 @@ Uma `policy` reúne as regras de um tipo de recurso. Cada `ability` representa u
 package policies
 
 import (
-	"github.com/laravel/go-framework/auth"
+	"go.laravel.com/auth"
 
 	"app/models"
 )
@@ -128,8 +128,8 @@ Para decidir se um post pode ser excluído, talvez seja preciso descobrir se já
 import (
 	"context"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/auth"
+	"go.laravel.com/model"
 
 	"app/models"
 )
@@ -162,10 +162,10 @@ func DeletePost(ctx context.Context, post *models.Post) auth.Ability[models.User
 package posts
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 	"app/policies"
@@ -296,7 +296,7 @@ import (
 	"strconv"
 	"testing"
 
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/model"
 
 	"app/database/factories"
 	"app/models"

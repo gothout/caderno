@@ -88,5 +88,537 @@
     "title": "Projeto de uma estante interativa",
     "group": "Dados externos e projeto",
     "source": "https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model"
+  },
+  {
+    "slug": "js-ref-introducao",
+    "title": "JavaScript, ECMAScript e o ambiente de execução",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-gramatica",
+    "title": "Gramática, declarações e tipos de valores",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-controle",
+    "title": "Decisões, exceções e recuperação de erros",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-lacos",
+    "title": "Loops, iteração e interrupções",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-funcoes",
+    "title": "Funções, argumentos, recursão e closures",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-expressoes",
+    "title": "Expressões, operadores e avaliação em curto-circuito",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-numeros-textos",
+    "title": "Números, BigInt, strings e interpolação",
+    "group": "Guia de JavaScript · Fundamentos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_strings",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-datas",
+    "title": "Instantes, datas civis e fusos com Temporal e Date",
+    "group": "Guia de JavaScript · Datas e horários",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-datas-pratica",
+    "title": "Receitas de calendário, duração e conversão de fuso",
+    "group": "Guia de JavaScript · Datas e horários",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times/Cookbook",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regex",
+    "title": "RegExp, padrões e flags de busca",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regex-posicao",
+    "title": "Assertions, limites e contexto de uma ocorrência",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regex-classes",
+    "title": "Classes de caracteres e propriedades Unicode",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regex-grupos",
+    "title": "Grupos, capturas e backreferences",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regex-quantidade",
+    "title": "Quantificadores e correspondência mínima",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-arrays",
+    "title": "Arrays, índices, matrizes e transformações",
+    "group": "Guia de JavaScript · Estruturas de dados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-mapas-conjuntos",
+    "title": "Map, Set, WeakMap e WeakSet",
+    "group": "Guia de JavaScript · Estruturas de dados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-objetos",
+    "title": "Como criar e modificar objetos",
+    "group": "Guia de JavaScript · Estruturas de dados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-classes",
+    "title": "Classes, campos privados e herança",
+    "group": "Guia de JavaScript · Estruturas de dados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-promessas",
+    "title": "Promises, encadeamento e trabalho assíncrono",
+    "group": "Guia de JavaScript · Execução e recursos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-binarios",
+    "title": "Typed arrays, buffers e DataView",
+    "group": "Guia de JavaScript · Execução e recursos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Typed_arrays",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-iteradores",
+    "title": "Iterables, iterators e generators",
+    "group": "Guia de JavaScript · Execução e recursos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-recursos",
+    "title": "Gerenciamento de recursos com using e DisposableStack",
+    "group": "Guia de JavaScript · Execução e recursos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Resource_management",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-internacionalizacao",
+    "title": "Idiomas, formatos e ordenação com Intl",
+    "group": "Guia de JavaScript · Execução e recursos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Internationalization",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-modulos",
+    "title": "Módulos, exports e carregamento dinâmico",
+    "group": "Guia de JavaScript · Módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-modulos-web",
+    "title": "Como carregar módulos no navegador",
+    "group": "Guia de JavaScript · Módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_on_the_web",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-grafo",
+    "title": "Grafo de dependências, ciclos e top-level await",
+    "group": "Guia de JavaScript · Módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Module_graph",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-plataformas",
+    "title": "Módulos no Node.js, no navegador e em ferramentas de build",
+    "group": "Guia de JavaScript · Módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_across_platforms",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-panorama",
+    "title": "Um programa completo para revisar a linguagem",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Language_overview",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-tipos-conversoes",
+    "title": "Tipagem dinâmica e conversão de valores",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-propriedades",
+    "title": "Propriedades próprias, herdadas e enumeráveis",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-prototypes",
+    "title": "Herança e cadeia de prototypes",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-igualdade",
+    "title": "Igualdade estrita, Object.is e SameValueZero",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-closures",
+    "title": "Closures e o tempo de vida de uma variável",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-metaprogramacao",
+    "title": "Metaprogramação com Proxy e Reflect",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Meta_programming",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-memoria",
+    "title": "Memória, referências e garbage collection",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-agentes",
+    "title": "Comunicação entre agents, workers e Atomics",
+    "group": "Guia de JavaScript · Tópicos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Agent_communication_and_coordination",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-globais",
+    "title": "GlobalThis, valores e funções globais",
+    "group": "Referência · Objetos fundamentais",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-object",
+    "title": "Object, descritores e integridade",
+    "group": "Referência · Objetos fundamentais",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-simbolos",
+    "title": "Boolean, Symbol e protocolos da linguagem",
+    "group": "Referência · Objetos fundamentais",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-erros-padrao",
+    "title": "Error, causas e famílias de exceções",
+    "group": "Referência · Objetos fundamentais",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-number",
+    "title": "Number e BigInt, precisão e formatos",
+    "group": "Referência · Números e tempo",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-math",
+    "title": "Math, arredondamento, potências e geometria",
+    "group": "Referência · Números e tempo",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Math",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-date",
+    "title": "Date, relógio local e horário UTC",
+    "group": "Referência · Números e tempo",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-tempo-ref",
+    "title": "Temporal, conversões e cálculos de duração",
+    "group": "Referência · Números e tempo",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-string",
+    "title": "String, busca, transformação e Unicode",
+    "group": "Referência · Texto e padrões",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-templates",
+    "title": "Template literals e funções de tag",
+    "group": "Referência · Texto e padrões",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regexp",
+    "title": "RegExp, estado da busca e capturas",
+    "group": "Referência · Texto e padrões",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-regex-sintaxe",
+    "title": "Sintaxe de expressões regulares",
+    "group": "Referência · Texto e padrões",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-array",
+    "title": "Array, busca, cópia e transformação",
+    "group": "Referência · Coleções",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-typedarray",
+    "title": "TypedArray e formatos numéricos",
+    "group": "Referência · Coleções",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/TypedArray",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-map",
+    "title": "Map e WeakMap, dicionários por identidade",
+    "group": "Referência · Coleções",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-set",
+    "title": "Set e WeakSet, operações entre conjuntos",
+    "group": "Referência · Coleções",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-buffers",
+    "title": "ArrayBuffer, SharedArrayBuffer e DataView",
+    "group": "Referência · Dados e memória",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DataView",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-atomics",
+    "title": "Atomics, atualização e coordenação",
+    "group": "Referência · Dados e memória",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Atomics",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-json",
+    "title": "JSON, parse, stringify e preservação de números",
+    "group": "Referência · Dados e memória",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-referencias-fracas",
+    "title": "WeakRef e FinalizationRegistry",
+    "group": "Referência · Dados e memória",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakRef",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-promise",
+    "title": "Promise, composição e resolução",
+    "group": "Referência · Execução assíncrona",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-protocolos",
+    "title": "Protocolos de iteração síncrona e assíncrona",
+    "group": "Referência · Execução assíncrona",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-iterator",
+    "title": "Iterator e helpers de processamento sob demanda",
+    "group": "Referência · Execução assíncrona",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-generators",
+    "title": "Generator, AsyncGenerator e funções especiais",
+    "group": "Referência · Execução assíncrona",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Generator",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-disposable",
+    "title": "DisposableStack e AsyncDisposableStack",
+    "group": "Referência · Execução assíncrona",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DisposableStack",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-reflect",
+    "title": "Reflect e as operações de um Proxy",
+    "group": "Referência · Reflexão e idiomas",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Reflect",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-intl-locale",
+    "title": "Intl.Locale, idiomas e segmentação de texto",
+    "group": "Referência · Reflexão e idiomas",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-intl-formatos",
+    "title": "Intl, formatos, plurais e comparação",
+    "group": "Referência · Reflexão e idiomas",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-lexico",
+    "title": "Gramática léxica, identificadores e comentários",
+    "group": "Referência · Sintaxe e declarações",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Lexical_grammar",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-instrucoes",
+    "title": "Statements e declarations por finalidade",
+    "group": "Referência · Sintaxe e declarações",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-operadores",
+    "title": "Operadores, precedência e atribuições",
+    "group": "Referência · Sintaxe e declarações",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-virgulas",
+    "title": "Vírgulas finais, spread e destructuring",
+    "group": "Referência · Sintaxe e declarações",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Trailing_commas",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-function",
+    "title": "Function, argumentos, parâmetros e this",
+    "group": "Referência · Funções, classes e módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-class",
+    "title": "Classes, campos e ordem de inicialização",
+    "group": "Referência · Funções, classes e módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-modulos-ref",
+    "title": "Import, export e fases de carregamento",
+    "group": "Referência · Funções, classes e módulos",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-tecnologias",
+    "title": "ECMAScript, DOM e APIs do ambiente",
+    "group": "Referência · Runtime e diagnóstico",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/JavaScript_technologies_overview",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-execucao",
+    "title": "Modelo de execução, realms e event loop",
+    "group": "Referência · Runtime e diagnóstico",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Execution_model",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-estrito",
+    "title": "Strict mode e diferenças entre scripts e módulos",
+    "group": "Referência · Runtime e diagnóstico",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-diagnostico",
+    "title": "Como investigar mensagens de erro",
+    "group": "Referência · Runtime e diagnóstico",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors",
+    "kind": "doc"
+  },
+  {
+    "slug": "js-ref-legado",
+    "title": "Recursos antigos e alternativas atuais",
+    "group": "Referência · Runtime e diagnóstico",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Deprecated_and_obsolete_features",
+    "kind": "doc"
   }
 ]

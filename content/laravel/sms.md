@@ -64,9 +64,9 @@ package orders
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/sms"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/sms"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -150,8 +150,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/laravel/go-framework/sms"
-	"github.com/laravel/go-framework/smstest"
+	"go.laravel.com/sms"
+	"go.laravel.com/smstest"
 
 	"app/tests"
 )

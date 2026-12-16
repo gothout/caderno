@@ -34,7 +34,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
+	"go.laravel.com/laraveltest"
 
 	"app/bootstrap"
 )
@@ -150,7 +150,7 @@ func TestAUserCanBeCreated(t *testing.T) {
 Para validar uma API, escolha os métodos JSON. Para uploads, `webtest.File` e os auxiliares de arquivos falsos permitem simular nome, campo e tamanho sem usar documentos pessoais.
 
 ```go
-import "github.com/laravel/go-framework/webtest"
+import "go.laravel.com/webtest"
 
 png, err := os.ReadFile("testdata/avatar.png")
 if err != nil {
@@ -476,7 +476,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/webtest"
+	"go.laravel.com/webtest"
 
 	"app/tests"
 )
@@ -580,7 +580,7 @@ import (
 	"net/url"
 	"testing"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 
 	"app/tests"
 )
@@ -660,7 +660,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
+	"go.laravel.com/laraveltest"
 
 	"app/bootstrap"
 )
@@ -726,7 +726,7 @@ package digest
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/model"
 
 	"app/models"
 )
@@ -882,7 +882,7 @@ func TestInvitationsExpireAfterADay(t *testing.T) {
 Para acompanhar essas mudanças, use `date.Now(ctx)` no código e `fake.Now()` nas factories. O mesmo relógio influencia sessões, cache, URLs assinadas, limites de requisições e jobs agendados.
 
 ```go
-import "github.com/laravel/go-framework/date"
+import "go.laravel.com/date"
 
 if invitation.ExpiresAt.Before(date.Now(r)) {
 	return web.Abort(http.StatusForbidden)

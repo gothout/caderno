@@ -14,9 +14,9 @@ package dashboard
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/task"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/task"
+	"go.laravel.com/web"
 )
 
 func Show(r *web.Request) *web.Response {
@@ -50,9 +50,9 @@ package rates
 import (
 	"context"
 
-	"github.com/laravel/go-framework/httpclient"
-	"github.com/laravel/go-framework/task"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/httpclient"
+	"go.laravel.com/task"
+	"go.laravel.com/web"
 )
 
 func Latest(r *web.Request) *web.Response {

@@ -49,7 +49,7 @@ Registre as funções com `laravel.Listen` em `listeners.All`. A configuração 
 // listeners/listeners.go
 package listeners
 
-import laravel "github.com/laravel/go-framework"
+import laravel "go.laravel.com"
 
 var All = []laravel.Listener{
 	laravel.Listen(SendReceipt),
@@ -69,7 +69,7 @@ package listeners
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 )
 
 type Auditable interface {
@@ -104,9 +104,9 @@ Depois de gravar o pedido, chame `event.Dispatch` com a requisição e os dados 
 package orders
 
 import (
-	"github.com/laravel/go-framework/event"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/event"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/events"
 	"app/models"
@@ -194,9 +194,9 @@ package orders
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/event"
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/db"
+	"go.laravel.com/event"
+	"go.laravel.com/model"
 
 	"app/events"
 	"app/models"
@@ -240,7 +240,7 @@ package listeners
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/model"
 
 	"app/events"
 	"app/models"
@@ -366,7 +366,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/eventtest"
+	"go.laravel.com/eventtest"
 
 	"app/events"
 	"app/tests"

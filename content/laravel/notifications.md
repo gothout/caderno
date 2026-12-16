@@ -17,8 +17,8 @@ package notifications
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/mail"
-	"github.com/laravel/go-framework/notification"
+	"go.laravel.com/mail"
+	"go.laravel.com/notification"
 
 	"app/models"
 )
@@ -51,7 +51,7 @@ package mails
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/mail"
+	"go.laravel.com/mail"
 )
 
 type InvoicePaidEmail struct {
@@ -169,9 +169,9 @@ func (u User) MailAddress() mail.Address {
 package invoices
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/notification"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/notification"
+	"go.laravel.com/web"
 
 	"app/models"
 	"app/notifications"
@@ -308,8 +308,8 @@ import (
 	"context"
 	"errors"
 
-	"github.com/laravel/go-framework/httpclient"
-	"github.com/laravel/go-framework/notification"
+	"go.laravel.com/httpclient"
+	"go.laravel.com/notification"
 )
 
 // Notifiable receives Discord notifications at a webhook URL.
@@ -421,7 +421,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/notificationtest"
+	"go.laravel.com/notificationtest"
 
 	"app/models"
 	"app/notifications"

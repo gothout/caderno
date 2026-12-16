@@ -40,7 +40,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createUsersTable(ctx context.Context) error {
@@ -65,9 +65,9 @@ Um `middleware` é uma função que participa do caminho da requisição até o 
 
 ```go
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/config"
+	laravel "go.laravel.com"
+	"go.laravel.com/auth"
+	"go.laravel.com/config"
 
 	"app/models"
 )
@@ -112,10 +112,10 @@ A página de entrada exibe o formulário. Ao enviá-lo, o navegador faz uma nova
 package sessions
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type Login struct {
@@ -163,12 +163,12 @@ Após concluir um cadastro confiável ou validar um provedor externo, a aplicaç
 package registrations
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/hash"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/hash"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -222,8 +222,8 @@ func Store(r *web.Request) *web.Response {
 import (
 	"log/slog"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -266,8 +266,8 @@ Um handler pode obter a conta por `r.User`. Se a rota permitir visitantes, verif
 package dashboard
 
 import (
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -285,7 +285,7 @@ package dashboard
 import (
 	"context"
 
-	"github.com/laravel/go-framework/auth"
+	"go.laravel.com/auth"
 
 	"app/models"
 )
@@ -356,9 +356,9 @@ Coloque `auth.Authenticate` nas rotas que exigem sessão. Um grupo permite aplic
 package routes
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/auth"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
 
 	"app/handlers/dashboard"
 	"app/handlers/settings"
@@ -398,9 +398,9 @@ route.Middleware(auth.RedirectIfAuthenticated{}).Group(func(route *routing.Route
 
 ```go
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/web"
 )
 
 func Destroy(r *web.Request) *web.Response {
@@ -423,11 +423,11 @@ Se alguém deixou uma sessão aberta em outro computador, confirme a senha atual
 
 ```go
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type LogoutOtherDevices struct {
@@ -463,11 +463,11 @@ Exija a senha atual antes de aceitar a substituição. O formulário valida o no
 
 ```go
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type UpdatePassword struct {
@@ -515,8 +515,8 @@ package models
 import (
 	"context"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/auth"
+	"go.laravel.com/model"
 )
 
 type Users struct {
@@ -554,9 +554,9 @@ import (
 	"crypto/sha256"
 	"encoding/hex"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )

@@ -14,9 +14,9 @@ Você quer pedir uma avaliação no fim de algumas sessões de leitura sem inter
 package dashboard
 
 import (
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/lottery"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/lottery"
+	"go.laravel.com/web"
 )
 
 func Show(r *web.Request) *web.Response {
@@ -41,8 +41,8 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
-	"github.com/laravel/go-framework/lottery"
+	"go.laravel.com/laraveltest"
+	"go.laravel.com/lottery"
 
 	"app/tests"
 )
@@ -54,7 +54,7 @@ func TestTheDashboardAsksForFeedback(t *testing.T) {
 }
 ```
 
-`AlwaysWin` força o caminho positivo e `AlwaysLose` o negativo. `Fix` permite uma sequência curta de resultados. Ela é consumida em ordem por toda a aplicação, inclusive por um eventual sorteio de limpeza de sessão no middleware. Para controlar apenas uma feature, use `laraveltest.FakeFeature`.
+`AlwaysWin` força o caminho positivo e `AlwaysLose` o negativo. `Fix` permite uma sequência curta de resultados. Ela é consumida em ordem por toda a aplicação, inclusive por um eventual sorteio de limpeza de sessão no middleware. Para controlar apenas uma feature, use `feature.Fake`.
 
 ```go
 // Every draw wins, whatever its odds...

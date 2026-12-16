@@ -7,9 +7,9 @@ Ao compartilhar um artigo em uma conversa, o serviço que monta a prévia pode l
 package posts
 
 import (
-	"github.com/laravel/go-framework/head"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/head"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -76,8 +76,8 @@ Configure `head.Config` em `bootstrap/app.go` com os valores utilizados pela mai
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/head"
+	laravel "go.laravel.com"
+	"go.laravel.com/head"
 )
 
 func Options() laravel.Options {
@@ -147,9 +147,9 @@ package posts
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/head"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/head"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -258,10 +258,10 @@ Para tipos sem suporte específico, use `jsonld.Thing` com `@type` ou defina um 
 package products
 
 import (
-	"github.com/laravel/go-framework/head"
-	"github.com/laravel/go-framework/head/jsonld"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/head"
+	"go.laravel.com/head/jsonld"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )

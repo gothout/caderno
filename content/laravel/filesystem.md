@@ -107,8 +107,8 @@ As funções de `storage` trabalham com o disco padrão e recebem o contexto da 
 package reports
 
 import (
-	"github.com/laravel/go-framework/storage"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/storage"
+	"go.laravel.com/web"
 )
 
 func Store(r *web.Request) *web.Response {
@@ -174,8 +174,8 @@ import (
 	"io/fs"
 	"net/http"
 
-	"github.com/laravel/go-framework/storage"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/storage"
+	"go.laravel.com/web"
 )
 
 func Show(r *web.Request) *web.Response {
@@ -202,8 +202,8 @@ package invoices
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/storage"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/storage"
+	"go.laravel.com/web"
 )
 
 func Download(r *web.Request) *web.Response {
@@ -280,8 +280,8 @@ import (
 	"context"
 	"net/http"
 
-	"github.com/laravel/go-framework/httpclient"
-	"github.com/laravel/go-framework/storage"
+	"go.laravel.com/httpclient"
+	"go.laravel.com/storage"
 )
 
 func importOrders(ctx context.Context) error {
@@ -330,12 +330,12 @@ No exemplo de avatar, combine o identificador autorizado com uma extensão adequ
 package avatars
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/storage"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/storage"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -375,8 +375,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"github.com/laravel/go-framework/storage"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/storage"
+	"go.laravel.com/web"
 )
 
 func UpdateFor(r *web.Request) *web.Response {
@@ -443,8 +443,8 @@ import (
 	"os"
 	"testing"
 
-	"github.com/laravel/go-framework/laraveltest"
-	"github.com/laravel/go-framework/webtest"
+	"go.laravel.com/laraveltest"
+	"go.laravel.com/webtest"
 
 	"app/tests"
 )

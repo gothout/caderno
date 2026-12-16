@@ -11,7 +11,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/laravel/go-framework/workflow"
+	"go.laravel.com/workflow"
 )
 
 type OnboardUser struct {
@@ -91,7 +91,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createWorkflowTables(ctx context.Context) error {
@@ -222,8 +222,8 @@ Dentro de uma transação, a execução aguarda a confirmação. Se houver rever
 package registration
 
 import (
-	"github.com/laravel/go-framework/web"
-	"github.com/laravel/go-framework/workflow"
+	"go.laravel.com/web"
+	"go.laravel.com/workflow"
 
 	"app/models"
 	"app/workflows"
@@ -512,7 +512,7 @@ package workflows
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/workflow"
+	"go.laravel.com/workflow"
 )
 
 type Decision string
@@ -793,7 +793,7 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/laravel/go-framework/workflow"
+	"go.laravel.com/workflow"
 )
 
 func LogFailedWorkflow(ctx context.Context, e workflow.RunFailed) error {

@@ -5,7 +5,7 @@ import { readFile, mkdtemp, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 
-const url = 'https://github.com/gothout/caderno/releases/download/audios-v1/episodios.tar.gz'
+const url = 'https://github.com/gothout/caderno/releases/download/audios-v2/episodios.tar.gz'
 const sha = (await readFile('tools/audio/episodios.sha256', 'utf8')).trim().split(/\s+/)[0]
 const tmp = await mkdtemp(path.join(tmpdir(), 'caderno-'))
 const archive = path.join(tmp, 'episodios.tar.gz')

@@ -13,7 +13,7 @@ mkdir -p ../laboratorio-go/go/public/estante
 cp -R dist/. ../laboratorio-go/go/public/estante/
 ```
 
-A opção `base` faz o HTML apontar para os arquivos JavaScript e CSS sob o prefixo correto. A chamada de `fetch` continua começando com uma barra e procura a API na raiz da origem. O Laravel Go [serve arquivos da pasta pública](https://laravel.com/go/docs/main/structure#the-public-directory) quando a requisição não corresponde a outra rota. Coloque ali apenas o que pode ser baixado por qualquer visitante.
+A opção `base` faz o HTML apontar para os arquivos JavaScript e CSS sob o prefixo correto. A chamada de `fetch` continua começando com uma barra e procura a API na raiz da origem. O Laravel Go [serve arquivos da pasta pública](https://laravel.com/go/docs/structure#the-public-directory) quando a requisição não corresponde a outra rota. Coloque ali apenas o que pode ser baixado por qualquer visitante.
 
 ## Teste sem o servidor do Vue
 
@@ -28,7 +28,7 @@ Abra `http://127.0.0.1:8000/estante/` e confira se as três aulas aparecem. Exam
 
 ## Planeje a publicação
 
-Siga o [guia de implantação do Laravel Go](https://laravel.com/go/docs/main/deployment) para configurar o ambiente de produção, o binário, a pasta pública e o armazenamento. Use HTTPS e mantenha o arquivo de configuração privado. O endereço local desta aula fica acessível apenas na máquina que iniciou o processo.
+Siga o [guia de implantação do Laravel Go](https://laravel.com/go/docs/deployment) para configurar o ambiente de produção, o binário, a pasta pública e o armazenamento. Use HTTPS e mantenha o arquivo de configuração privado. O endereço local desta aula fica acessível apenas na máquina que iniciou o processo.
 
 ### Experimente e confira
 

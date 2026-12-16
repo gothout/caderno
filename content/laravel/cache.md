@@ -11,9 +11,9 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/laravel/go-framework/cache"
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/cache"
+	"go.laravel.com/db"
+	"go.laravel.com/web"
 )
 
 func Show(r *web.Request) *web.Response {
@@ -55,7 +55,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createCacheTable(ctx context.Context) error {
@@ -256,8 +256,8 @@ package reports
 import (
 	"time"
 
-	"github.com/laravel/go-framework/cache"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/cache"
+	"go.laravel.com/web"
 )
 
 func Generate(r *web.Request) *web.Response {
@@ -404,7 +404,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/cache"
+	"go.laravel.com/cache"
 
 	"app/tests"
 )

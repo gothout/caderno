@@ -6,9 +6,15 @@ import re
 from markdown_it import MarkdownIt
 
 PARSER = MarkdownIt("commonmark").enable("table")
-QUESTIONS = dict(line.split(" ", 1) for line in
-                 Path(__file__).with_name("perguntas.txt").read_text(encoding="utf8").splitlines()
-                 if line.strip())
+QUESTIONS = {}
+for source in sorted(Path(__file__).parent.glob("perguntas*.txt")):
+    for line in source.read_text(encoding="utf8").splitlines():
+        if not line.strip():
+            continue
+        slug, text = line.split(" ", 1)
+        if slug in QUESTIONS or not text.endswith("?"):
+            raise ValueError("Pergunta duplicada ou inválida: " + slug)
+        QUESTIONS[slug] = text
 TERMS = {'GET /api/livros/42':'uma consulta ao livro quarenta e dois',
          '/api/livros/{livro}':'livros, com o identificador na rota',
          'GET':'guéte', 'POST':'pôust', '404':'quatrocentos e quatro',

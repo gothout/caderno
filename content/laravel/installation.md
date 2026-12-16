@@ -8,25 +8,25 @@ A base é o pacote `net/http` do Go. Sua aplicação implementa `http.Handler` e
 <a name="creating-an-application"></a>
 ## Crie uma aplicação
 
-Antes de criar sua primeira aplicação Laravel, instale Go 1.27 ou posterior, Node.js 22.18 ou posterior e PostgreSQL. Baixe a linguagem no [site do Go](https://go.dev/dl/) e a versão LTS do Node.js no [site do Node.js](https://nodejs.org/en/download).
+Use Go 1.27 ou posterior, Node.js LTS e Git. Confirme as ferramentas no terminal com `go version`, `node --version` e `git --version`. Para instalar a Laravel CLI no seu sistema, siga a [instalação oficial](https://laravel.com/go/docs/installation#installing-the-laravel-cli). Abra outro terminal e confira se `laravel --version` mostra **Laravel CLI**. Se aparecer um instalador antigo do PHP, confira o caminho com `which -a laravel` no Linux ou macOS ou `Get-Command laravel -All` no PowerShell.
 
-O ponto de partida é o repositório [`laravel/go`](https://github.com/laravel/go/tree/main). A aplicação já vem com [Inertia](inertia.md), React, TypeScript, Tailwind e [Vite Plus](https://viteplus.dev/). Ela inclui uma página de boas-vindas, uma rota de API, alguns testes e migrações para criar as tabelas de usuários, recursos controlados por flags e tarefas em fila.
-
-> [!NOTE]
-> Esta edição acompanha a branch `main`. Para seguir os exemplos, crie uma pasta vazia e clone [`go-framework`](https://github.com/laravel/go-framework/tree/main) e [`go`](https://github.com/laravel/go/tree/main) lado a lado. Selecione a branch `main` nos dois repositórios. A diretiva `replace` em `go.mod` faz a aplicação procurar o framework na pasta vizinha. Você encontra os [comandos para preparar as pastas](../vue/api-go.md#prepare-o-backend) na prática de integração com Vue. Para começar um projeto com a versão publicada, consulte a [instalação da linha 0.x](https://laravel.com/go/docs/installation).
-
-No diretório da aplicação, gere uma chave de criptografia.
+Em uma pasta de projetos, crie uma aplicação nova. A opção `--go` escolhe a linguagem. A CLI prepara o arquivo de ambiente, gera a chave e instala as dependências do front-end.
 
 ```shell
-go run . key:generate
+laravel new biblioteca --go
+cd biblioteca
+go list -m go.laravel.com
 ```
 
-O comando `key:generate` cria o arquivo `.env` a partir de `.env.example` e define a variável `APP_KEY`. Essa chave criptografa cookies e sessões. Mantenha-a em segredo. Para trocá-la, consulte o [guia de rotação de chaves](encryption.md#rotating-your-encryption-key).
+## Como os imports funcionam
 
-O `.env` guarda as configurações que variam entre sua máquina e os servidores, como o endereço do banco e as chaves de API. Como contém segredos, mantenha-o fora do controle de versão. O [guia de configuração](configuration.md) explica o arquivo `.env` e os parâmetros que o Laravel lê.
+A primeira linha do `go.mod` identifica o módulo da sua aplicação. No projeto inicial, ele se chama `app`. O framework é outra dependência. Procure `require go.laravel.com` e confira a versão. Os exemplos de integração do Caderno foram testados com a versão `v0.4.0`. A CLI pode instalar uma versão mais recente.
 
-> [!NOTE]
-> O módulo Go da aplicação se chama `app`, independentemente do nome do projeto. Por isso as importações começam com `app/`. Para renomeá-lo, atualize a linha `module` no `go.mod` e todas as importações com o prefixo `app/`.
+Em `routes/web.go`, `config` fornece a configuração, `routing` recebe o registro das rotas e `web` descreve as requisições e as respostas. Você encontra os três imports no [primeiro exemplo de rotas](routing.md#basic-routing). Para conferir se o Go consegue localizar esses pacotes, execute `go list go.laravel.com/config go.laravel.com/routing go.laravel.com/web` dentro do projeto.
+
+A CLI já define `APP_KEY`. Mantenha a chave em segredo. Se estiver preparando uma cópia nova de um projeto que ainda não tem chave, use `go run . key:generate`. Trocar a chave de um ambiente em uso afeta os dados criptografados. Consulte o [guia de rotação de chaves](encryption.md#rotating-your-encryption-key).
+
+O arquivo `.env` concentra configurações como o endereço do banco. Mantenha-o fora do Git. O esqueleto inclui [Inertia](inertia.md), React, TypeScript, Tailwind e [Vite Plus](https://viteplus.dev/). Você também pode [usar uma API com Vue](../vue/api-go.md#prepare-o-backend).
 
 <a name="databases-and-migrations"></a>
 ### Banco de dados e migrações
@@ -37,7 +37,7 @@ Configure o banco antes de iniciar a aplicação. É nele que ficam os usuários
 DATABASE_URL=postgres://postgres@127.0.0.1/laravel
 ```
 
-Ajuste a URL de acordo com seu servidor PostgreSQL. Depois execute as [migrações](migrations.md) para criar as tabelas `users`, `features` e `jobs`.
+Ajuste a URL de acordo com seu servidor PostgreSQL. Depois execute as [migrações](migrations.md) para criar as tabelas `users`, `sessions` e as tabelas de fila.
 
 ```shell
 go run . migrate
@@ -48,14 +48,13 @@ Se o banco `laravel` ainda não existir, `migrate` oferece a opção de criá-lo
 <a name="running-the-application"></a>
 ### Execute a aplicação
 
-Instale as dependências do front-end com o npm. Depois, use `npm run dev` para iniciar os processos de desenvolvimento.
+Na raiz do projeto, rode o ambiente de desenvolvimento.
 
 ```shell
-npm install
-npm run dev
+laravel dev
 ```
 
-Abra `http://127.0.0.1:8000` no navegador para ver a página inicial. O comando `npm run dev` executa quatro processos em paralelo. Ele inicia o servidor da aplicação, um [worker da fila](queues.md#running-the-worker), o [agendador](scheduling.md#running-the-scheduler-locally) e o Vite. Ao alterar um arquivo `.go` ou o `.env`, os três primeiros reiniciam. Com o Vite em execução, as edições em `resources/js` aparecem imediatamente no navegador. Salvar uma [view](views.md#reloading-and-deploying-views) recarrega a página.
+Abra `http://127.0.0.1:8000`. O comando inicia o servidor, um [worker da fila](queues.md#running-the-worker) e o Vite Plus. Ao salvar mudanças no código Go, aguarde a recompilação. As alterações no front-end aparecem no navegador com o servidor de desenvolvimento ativo.
 
 Se precisar apenas do servidor, por exemplo, para trabalhar na API, execute `go run .`. Sem o Vite, as páginas usam os arquivos gerados pelo último `npm run build`. Quando você omite o nome do comando, `go run .` executa `serve`. Para mudar o endereço ou a porta, escreva o nome do comando e passe `--host` ou `--port`.
 
@@ -72,7 +71,7 @@ go test ./...
 <a name="running-in-production"></a>
 ## Execute em produção
 
-Para experimentar a configuração de produção, pare o processo `npm run dev`. Compile os arquivos do front-end e gere o binário da aplicação. Execute as migrações com esse binário antes de iniciar o servidor.
+Para experimentar a configuração de produção, pare o processo `laravel dev`. Compile os arquivos do front-end e gere o binário da aplicação. Execute as migrações com esse binário antes de iniciar o servidor.
 
 ```shell
 npm run build

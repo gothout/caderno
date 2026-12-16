@@ -12,9 +12,9 @@ Descreva os campos em uma struct com tags `json` e implemente `Rules`. A chamada
 package users
 
 import (
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type NewUser struct {
@@ -49,7 +49,7 @@ O handler recebe `r`, que incorpora `*http.Request`. Isso permite consultar `r.M
 ```go
 package users
 
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 func Index(r *web.Request) *web.Response {
 	search := r.String("search")
@@ -110,8 +110,8 @@ if r.Accepts("text/csv") {
 package users
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -247,7 +247,7 @@ perPage := cmp.Or(r.Int("per_page"), 15)
 ```go
 package users
 
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 type newUser struct {
 	Name   string      `json:"name"`
@@ -285,7 +285,7 @@ import (
 	"encoding/json/v2"
 	"net/http"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 type item struct {
@@ -389,8 +389,8 @@ package avatars
 import (
 	"net/http"
 
-	"github.com/laravel/go-framework/storage"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/storage"
+	"go.laravel.com/web"
 )
 
 func Store(r *web.Request) *web.Response {
@@ -431,7 +431,7 @@ package input
 import (
 	"strings"
 
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 func LowercaseEmails(r *web.Request, next web.Next) *web.Response {

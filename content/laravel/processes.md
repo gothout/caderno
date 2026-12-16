@@ -12,8 +12,8 @@ Um site de vídeos pode chamar o FFmpeg para gerar miniaturas. O pacote `process
 package deploys
 
 import (
-	"github.com/laravel/go-framework/process"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/process"
+	"go.laravel.com/web"
 )
 
 func Show(r *web.Request) *web.Response {
@@ -39,8 +39,8 @@ package commands
 import (
 	"context"
 
-	"github.com/laravel/go-framework/console"
-	"github.com/laravel/go-framework/process"
+	"go.laravel.com/console"
+	"go.laravel.com/process"
 )
 
 // Deploy pulls the latest code.
@@ -283,7 +283,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/processtest"
+	"go.laravel.com/processtest"
 
 	"app/tests"
 )

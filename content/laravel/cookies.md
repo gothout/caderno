@@ -11,7 +11,7 @@ Imagine escolher o tema escuro e encontrar a mesma aparência ao voltar amanhã.
 ```go
 package settings
 
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 func Show(r *web.Request) *web.Response {
 	theme := "light"
@@ -32,8 +32,8 @@ Crie o cookie com `cookie.New` e inclua-o na resposta com `WithCookie`. A mudan�
 package settings
 
 import (
-	"github.com/laravel/go-framework/cookie"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/cookie"
+	"go.laravel.com/web"
 )
 
 func Update(r *web.Request) *web.Response {
@@ -100,9 +100,9 @@ Uma preferência visual que o JavaScript lê diretamente pode precisar de uma ex
 
 ```go
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
 )
 
 Middleware: func(m *laravel.Middleware, cfg *config.Config) {

@@ -1185,3 +1185,45 @@ select {
     flex-wrap: wrap;
   }
 }
+.library-tabs,
+.library-tabs a,
+.path-next {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.library-tabs {
+  border-bottom: 1px solid var(--stroke);
+  margin: 18px 0 24px;
+  gap: clamp(10px, 3vw, 32px);
+}
+.library-tabs a {
+  font-weight: 620;
+  min-height: 50px;
+  border-bottom: 2px solid transparent;
+  color: var(--muted);
+}
+.library-tabs a[aria-current] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.library-tabs a small {
+  color: var(--muted);
+  font-weight: 500;
+}
+.library-tabs svg {
+  width: 18px;
+}
+.path-next {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+@media (max-width: 480px) {
+  .library-tabs a {
+    font-size: 14px;
+    gap: 6px;
+  }
+  .library-tabs svg {
+    display: none;
+  }
+}

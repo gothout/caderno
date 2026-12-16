@@ -59,8 +59,8 @@ O provedor pode manter um template de e-mail e receber apenas identificador e va
 
 ```go
 import (
-	"github.com/laravel/go-framework/mail"
-	"github.com/laravel/go-framework/mail/resend"
+	"go.laravel.com/mail"
+	"go.laravel.com/mail/resend"
 )
 
 welcome := mail.Message{
@@ -136,7 +136,7 @@ package mails
 import (
 	"fmt"
 
-	"github.com/laravel/go-framework/mail"
+	"go.laravel.com/mail"
 
 	"app/models"
 )
@@ -318,9 +318,9 @@ go run . vendor:publish mail button
 package mailpreview
 
 import (
-	"github.com/laravel/go-framework/mail"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/mail"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/mails"
 	"app/models"
@@ -350,9 +350,9 @@ Indique o destinatário com `mail.To` e chame `Send` com o contexto e o mailable
 package orders
 
 import (
-	"github.com/laravel/go-framework/mail"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/mail"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/mails"
 	"app/models"
@@ -557,8 +557,8 @@ import (
 	"context"
 	"strings"
 
-	"github.com/laravel/go-framework/httpclient"
-	"github.com/laravel/go-framework/mail"
+	"go.laravel.com/httpclient"
+	"go.laravel.com/mail"
 )
 
 type Postmark struct {
@@ -651,8 +651,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/laravel/go-framework/mail"
-	"github.com/laravel/go-framework/mailtest"
+	"go.laravel.com/mail"
+	"go.laravel.com/mailtest"
 
 	"app/mails"
 	"app/tests"

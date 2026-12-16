@@ -7,9 +7,9 @@ Quando a pessoa abre `/greeting`, o navegador envia um pedido de leitura com o m
 package routes
 
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
+	"go.laravel.com/web"
 )
 
 func Web(route *routing.Router, cfg *config.Config) {
@@ -21,8 +21,8 @@ func Web(route *routing.Router, cfg *config.Config) {
 
 ```go
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
 
 	"app/handlers/users"
 )
@@ -42,7 +42,7 @@ O pacote `routes` oferece as funções `Web` e `API`, registradas em `bootstrap/
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
+	laravel "go.laravel.com"
 
 	"app/routes"
 )
@@ -174,7 +174,7 @@ routes/web.go:21: GET /people: the name "users.index" already belongs to GET /us
 Em `/users/{id}`, trocar `{id}` por 42 cria um endereço concreto. `r.PathValue` lê o trecho como texto. `r.PathInt` converte para inteiro e permite devolver um erro com `web.Fail` se o formato não servir. Experimente o mesmo caminho com um nome em vez do número.
 
 ```go
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 route.Get("/users/{user}", func(r *web.Request) *web.Response {
 	return web.Text("User " + r.PathValue("user"))
@@ -231,7 +231,7 @@ route.Get("/files/{path...}", files.Show)
 Com `Where`, a rota pode aceitar só números em um ID, apenas letras num nome ou formatos como UUID e ULID. Os auxiliares `Number`, `Alpha` e `AlphaNumeric` cobrem casos comuns. Quando o formato não corresponde, o roteador pode procurar outra rota.
 
 ```go
-import "github.com/laravel/go-framework/routing"
+import "go.laravel.com/routing"
 
 route.Get("/users/{user}", users.Show).Where("user", routing.Number)
 ```
@@ -259,8 +259,8 @@ admin.Get("/teams/{id}", adminteams.Show)
 package posts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -296,8 +296,8 @@ route.Get("/users/{user}", users.Show).Name("users.show")
 
 ```go
 import (
-	"github.com/laravel/go-framework/urls"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/urls"
+	"go.laravel.com/web"
 )
 
 link, err := urls.Route(r, "users.show", "user", 7) // http://localhost/users/7
@@ -311,7 +311,7 @@ return web.RedirectRoute("users.show", "user", 7)
 Se todas as páginas administrativas começam com `/admin` e exigem login, declare as regras uma vez. Encadeie os métodos do roteador e use o grupo resultante para cadastrar cada página. A variável original continua disponível para as rotas públicas.
 
 ```go
-import "github.com/laravel/go-framework/auth"
+import "go.laravel.com/auth"
 
 admin := route.Prefix("/admin").Middleware(auth.Authenticate{})
 
@@ -349,7 +349,7 @@ account.Get("/invoices", invoices.Index)
 ```
 
 ```go
-import "github.com/laravel/go-framework/middleware"
+import "go.laravel.com/middleware"
 
 route.Without(middleware.ValidateCSRFToken{}).Post("/webhooks/stripe", webhooks.Stripe)
 ```
@@ -371,7 +371,7 @@ admin.Get("/users", adminusers.Index).Name("users.index") // Named admin.users.i
 Com `WithHead`, a rota ou o grupo pode fornecer metadados de página, como título e descrição. Os detalhes da integração estão em [metadados](head.md).
 
 ```go
-import "github.com/laravel/go-framework/head"
+import "go.laravel.com/head"
 
 admin := route.Prefix("/admin").WithHead(head.Head{Robots: "noindex, nofollow"})
 
@@ -385,8 +385,8 @@ admin.Get("/dashboard", dashboard.Show).WithHead(head.Head{Title: "Dashboard"})
 
 ```go
 import (
-	"github.com/laravel/go-framework/routing"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/routing"
+	"go.laravel.com/web"
 )
 
 route.Domain("{account}.example.com").Group(func(route *routing.Router) {
@@ -405,7 +405,7 @@ O método `Resource` organiza as ações mais comuns. Para fotos, `Index` lista 
 
 ```go
 import (
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/routing"
 
 	"app/handlers/photos"
 )
@@ -542,7 +542,7 @@ if r.RouteIs("admin.*") {
 A configuração inicial aceita 2 MiB no corpo de JSON ou formulário, 16 MiB em multipart, até mil campos e 20 arquivos. O excesso resulta em 413. Aumente `Limits` apenas na rota que precisar de espaço, como um importador. Para ajustes globais de campos e arquivos, confira `SERVER_MAX_INPUT_VARS` e `SERVER_MAX_FILE_UPLOADS`.
 
 ```go
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 route.Post("/videos", videos.Store).Limits(web.Limits{Uploads: 512 << 20})
 ```
@@ -569,9 +569,9 @@ Um site em `app.example.com` que chama uma API em outro domínio precisa que o n
 import (
 	"time"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
+	laravel "go.laravel.com"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
 )
 
 Middleware: func(m *laravel.Middleware, cfg *config.Config) {

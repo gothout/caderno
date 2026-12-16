@@ -19,10 +19,10 @@ O fluxo tem duas telas e duas ações. Primeiro vêm o formulário de recuperaç
 
 ```go
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/rate"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/auth"
+	"go.laravel.com/middleware"
+	"go.laravel.com/rate"
+	"go.laravel.com/routing"
 
 	"app/handlers/passwords"
 )
@@ -45,11 +45,11 @@ Valide o endereço e chame `auth.SendResetLink`. Mantenha a mensagem pública ne
 package passwords
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/inertia"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -220,10 +220,10 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/hash"
-	"github.com/laravel/go-framework/mailtest"
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/auth"
+	"go.laravel.com/hash"
+	"go.laravel.com/mailtest"
+	"go.laravel.com/model"
 
 	"app/models"
 	"app/tests"

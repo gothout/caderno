@@ -17,7 +17,7 @@ O Laravel usa o cache da aplicação. Cada processo com `memory` mantém uma con
 import (
 	"time"
 
-	"github.com/laravel/go-framework/rate"
+	"go.laravel.com/rate"
 )
 
 rate.PerSecond(10)
@@ -38,10 +38,10 @@ Se vários grupos definirem limites, todos podem contar aquela visita. Use `With
 package routes
 
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/rate"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/config"
+	"go.laravel.com/middleware"
+	"go.laravel.com/rate"
+	"go.laravel.com/routing"
 
 	"app/handlers/messages"
 )
@@ -109,9 +109,9 @@ Se o plano do cliente determinar a cota, carregue o plano em um middleware, cons
 package apikeys
 
 import (
-	"github.com/laravel/go-framework/middleware"
-	"github.com/laravel/go-framework/rate"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/middleware"
+	"go.laravel.com/rate"
+	"go.laravel.com/web"
 
 	"app/store"
 )
@@ -152,7 +152,7 @@ X-RateLimit-Remaining: 42
 ```go
 Errors: web.Errors{
 	Render: func(r *web.Request, err error) *web.Response {
-		tooMany, ok := errors.AsType[*rate.TooManyAttempts](err)
+		tooMany, ok := errors.AsType[*rate.TooManyAttemptsError](err)
 		if !ok || r.ExpectsJSON() {
 			return nil
 		}
@@ -167,7 +167,7 @@ Errors: web.Errors{
 <a name="limiting-your-own-code"></a>
 ## Limitar uma operação dentro do handler
 
-Uma página de comentários pode continuar disponível mesmo quando a cota de publicações acabou. Crie uma chave que combine a operação e o identificador do usuário. `rate.Attempt` registra a tentativa e devolve o saldo ou `rate.TooManyAttempts`.
+Uma página de comentários pode continuar disponível mesmo quando a cota de publicações acabou. Crie uma chave que combine a operação e o identificador do usuário. `rate.Attempt` registra a tentativa e devolve o saldo ou `rate.TooManyAttemptsError`.
 
 `web.Fail` produz a resposta 429. Em um formulário, o método `On` do erro permite colocar a mensagem no campo e preservar o texto escrito. O marcador `:seconds` é substituído pela espera necessária em segundos.
 
@@ -178,8 +178,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/laravel/go-framework/rate"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/rate"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -188,7 +188,7 @@ func Store(r *web.Request) *web.Response {
 	user := r.User[models.User]()
 
 	_, err := rate.Attempt(r, fmt.Sprintf("comments:%d", user.ID), rate.PerMinute(5))
-	if tooMany, ok := errors.AsType[*rate.TooManyAttempts](err); ok {
+	if tooMany, ok := errors.AsType[*rate.TooManyAttemptsError](err); ok {
 		return web.Fail(tooMany.On("body", "You're commenting too often. Try again in :seconds seconds."))
 	}
 	if err != nil {
@@ -217,11 +217,11 @@ import (
 	"errors"
 	"strings"
 
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/rate"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/rate"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 var failedLogins = rate.PerMinute(5)
@@ -281,8 +281,8 @@ import (
 	"errors"
 	"time"
 
-	"github.com/laravel/go-framework/queue"
-	"github.com/laravel/go-framework/rate"
+	"go.laravel.com/queue"
+	"go.laravel.com/rate"
 )
 
 type SendNewsletter struct {
@@ -295,7 +295,7 @@ func (SendNewsletter) JobOptions() queue.Options {
 
 func (j SendNewsletter) Handle(ctx context.Context) error {
 	_, err := rate.Attempt(ctx, "newsletter", rate.PerSecond(14))
-	if tooMany, ok := errors.AsType[*rate.TooManyAttempts](err); ok {
+	if tooMany, ok := errors.AsType[*rate.TooManyAttemptsError](err); ok {
 		return queue.Release(tooMany.RetryAfter)
 	}
 	if err != nil {

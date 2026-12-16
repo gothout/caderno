@@ -7,7 +7,7 @@ Um `seeder` é uma rotina que preenche a base com registros úteis. Depois de cr
 // database/seeders/seeders.go
 package seeders
 
-import laravel "github.com/laravel/go-framework"
+import laravel "go.laravel.com"
 
 var All = []laravel.Seeder{
 	{Name: "roles", Run: roles},
@@ -41,7 +41,7 @@ package seeders
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 )
 
 func roles(ctx context.Context) error {
@@ -64,9 +64,9 @@ package seeders
 import (
 	"context"
 
-	"github.com/laravel/go-framework/event"
-	"github.com/laravel/go-framework/hash"
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/event"
+	"go.laravel.com/hash"
+	"go.laravel.com/model"
 
 	"app/models"
 )
@@ -99,7 +99,7 @@ import (
 	"fmt"
 	"math/rand/v2"
 
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/model"
 
 	"app/models"
 )
@@ -134,8 +134,8 @@ package seeders
 import (
 	"context"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/db"
+	laravel "go.laravel.com"
+	"go.laravel.com/db"
 )
 
 func comments(ctx context.Context) error {

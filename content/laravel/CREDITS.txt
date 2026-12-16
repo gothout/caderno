@@ -1,7 +1,13 @@
 Laravel Go em português brasileiro
 
-O curso começa com cinco aulas próprias sobre arquitetura. A partir de Instalação, os 63 capítulos acompanham a documentação de Laravel Holdings Inc. na linha main, em desenvolvimento, consultada em 16 de dezembro de 2026.
+A trilha começa com cinco aulas próprias sobre arquitetura. Os 63 capítulos seguintes, a partir de Instalação, seguem a estrutura da documentação de Laravel Holdings Inc. na linha main consultada em 16 de dezembro de 2026. Os exemplos desta parte foram ajustados para usar os imports de go.laravel.com e incorporar mudanças da API instalada na versão v0.4.0.
 https://github.com/laravel/go-framework/tree/4eaacc945af8d240f2fb3a599e0d3486b3c65fe1/docs
-https://github.com/laravel/go-framework/blob/0.x/LICENSE.md
 
-Esta edição independente reconta as seções em português brasileiro com linguagem de estudo. O texto foi escrito a partir dos assuntos e exemplos da documentação, com explicações próprias, perguntas e condensação de trechos. As seções e os exemplos de código acompanham a versão indicada. Um rascunho inicial de tradução automática foi substituído na preparação das aulas. A revisão desta edição não é oficial. Confira as diferenças entre a fonte de cada capítulo e a versão que você usa. Os créditos e a licença deste diretório também acompanham a adaptação em áudio.
+Os seis capítulos adicionais sobre desenvolvimento, atualização, serviços, WebSockets, mudanças por versão e busca usam os guias incluídos no módulo go.laravel.com v0.4.0. O procedimento de atualização acompanha upgrading.md. As mudanças de API e as migrações de cada versão acompanham upgrade.md.
+https://github.com/laravel/go-framework/tree/v0.4.0/docs
+https://github.com/laravel/go-framework/blob/v0.4.0/docs/upgrade.md
+
+Esta edição independente apresenta explicações e perguntas próprias em português brasileiro, com exemplos e tabelas da documentação e condensação de trechos. Um rascunho inicial de tradução automática foi substituído durante a preparação das aulas. A equipe do Laravel não revisou esta edição. Consulte a documentação da versão instalada ao reproduzir os exemplos.
+
+A licença MIT e os créditos deste diretório também acompanham a adaptação em áudio.
+https://github.com/laravel/go-framework/blob/v0.4.0/LICENSE.md

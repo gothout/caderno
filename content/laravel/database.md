@@ -38,9 +38,9 @@ Um `driver` é o pacote que fala o protocolo do banco. Registre em `bootstrap/ap
 package bootstrap
 
 import (
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/db/postgres"
+	laravel "go.laravel.com"
+	"go.laravel.com/db"
+	"go.laravel.com/db/postgres"
 
 	"app/database/migrations"
 	"app/database/seeders"
@@ -122,8 +122,8 @@ Um `handler` é a função que responde à requisição. Neste caso ele lê o id
 package users
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -152,7 +152,7 @@ package orders
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 )
 
 func Ship(ctx context.Context, id int64) error {
@@ -179,7 +179,7 @@ Passe o endereço de um slice, uma lista de tamanho variável, para `Select` pre
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 
 	"app/models"
 )
@@ -345,7 +345,7 @@ id, err := result.LastInsertId()
 Imagine preferências de leitura com tema e avisos. Mapeie o conjunto com `db.JSON[Preferences]`. O campo `V` contém os dados em Go. Ao enviar a resposta JSON, o cliente vê as preferências diretamente.
 
 ```go
-import "github.com/laravel/go-framework/db"
+import "go.laravel.com/db"
 
 type Preferences struct {
 	Theme         string `json:"theme"`
@@ -417,8 +417,8 @@ Trate horários em UTC e preserve a precisão de valores decimais com `numeric.D
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/numeric"
+	"go.laravel.com/db"
+	"go.laravel.com/numeric"
 )
 
 type Order struct {
@@ -444,9 +444,9 @@ func AddShipping(ctx context.Context, id int64) error {
 
 ```go
 import (
-	"github.com/laravel/go-framework/numeric"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
+	"go.laravel.com/numeric"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
 )
 
 type StoreProduct struct {
@@ -470,10 +470,10 @@ func (StoreProduct) Rules() validation.Rules {
 package subscribers
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type Subscribe struct {
@@ -526,7 +526,7 @@ package accounts
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 )
 
 func Transfer(ctx context.Context, from, to, amount int64) error {
@@ -593,7 +593,7 @@ Um recibo só faz sentido se o pedido realmente foi salvo. `AfterCommit` segura 
 import (
 	"context"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 
 	"app/store"
 )
@@ -624,8 +624,8 @@ Uma tentativa de pagamento pode precisar de um registro mesmo que o pedido seja 
 import (
 	"context"
 
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/date"
+	"go.laravel.com/db"
 
 	"app/store"
 )
@@ -655,7 +655,7 @@ Uma aplicação pode usar uma base para empréstimos e outra para relatórios. R
 // bootstrap/app.go
 package bootstrap
 
-import "github.com/laravel/go-framework/config"
+import "go.laravel.com/config"
 
 func configure(cfg *config.Config, env *config.Env) {
 	cfg.Database.Connections = map[string]config.Connection{
@@ -739,8 +739,8 @@ import (
 	"fmt"
 	"log"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/db"
+	laravel "go.laravel.com"
+	"go.laravel.com/db"
 
 	"app/bootstrap"
 )
@@ -797,8 +797,8 @@ import (
 	"log/slog"
 	"time"
 
-	laravel "github.com/laravel/go-framework"
-	"github.com/laravel/go-framework/db"
+	laravel "go.laravel.com"
+	"go.laravel.com/db"
 )
 
 func Options() laravel.Options {
@@ -841,7 +841,7 @@ package feature_test
 import (
 	"testing"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 
 	"app/tests"
 )

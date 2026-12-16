@@ -27,8 +27,8 @@ O handler usa a requisição como contexto e recebe um slice de posts. Uma lista
 package posts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -470,10 +470,10 @@ Um navegador pode enviar campos que nunca apareceram no formulário. Defina uma 
 package posts
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -546,9 +546,9 @@ type Tag struct {
 package tags
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -655,9 +655,9 @@ Com `model.Update`, informe só as colunas que podem mudar. A função ajusta o 
 package posts
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/model"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -850,7 +850,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/laravel/go-framework/db"
+	"go.laravel.com/db"
 )
 
 var ErrLocked = errors.New("the article is locked")
@@ -908,7 +908,7 @@ package listeners
 import (
 	"context"
 
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/model"
 
 	"app/models"
 )
@@ -957,8 +957,8 @@ package seeders
 import (
 	"context"
 
-	"github.com/laravel/go-framework/event"
-	"github.com/laravel/go-framework/model"
+	"go.laravel.com/event"
+	"go.laravel.com/model"
 
 	"app/models"
 )

@@ -1,0 +1,23 @@
+JavaScript em português brasileiro
+
+As 15 aulas iniciais acompanham a construção da estante. Depois delas, 36 capítulos percorrem o índice do JavaScript Guide e suas subpáginas. Outros 40 capítulos reúnem consultas práticas sobre as famílias de recursos da linguagem. Os textos, exercícios, exemplos e explicações das tabelas foram escritos em português para este projeto. A edição é independente e não é uma publicação da Mozilla.
+
+O índice temático e os nomes dos recursos foram conferidos em 16 de dezembro de 2026 a partir do JavaScript Guide e da JavaScript reference, por Mozilla Contributors, no MDN Web Docs. A organização foi adaptada para estudo em sequência e consulta por finalidade. O campo source de cada capítulo em index.json indica a página consultada. Os links nas tabelas levam a páginas específicas de métodos e propriedades.
+
+JavaScript Guide
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
+
+JavaScript reference
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
+
+O conteúdo documental do MDN é disponibilizado por Mozilla Contributors sob Creative Commons Attribution-ShareAlike 2.5 ou posterior, salvo indicação específica. A mesma licença se aplica à organização temática adaptada dessas fontes. Não foram reproduzidos os blocos de código do MDN. Os créditos acompanham o material de estudo e as respectivas narrações.
+https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
+https://creativecommons.org/licenses/by-sa/2.5/
+
+Também foram consultados os índices das especificações ECMAScript e ECMAScript Internationalization, das Web APIs e do Node.js.
+https://tc39.es/ecma262/
+https://tc39.es/ecma402/
+https://developer.mozilla.org/en-US/docs/Web/API
+https://nodejs.org/api/
+
+A referência agrupa recursos e exemplos por assunto. Para condições de compatibilidade, detalhes normativos, variantes históricas e o catálogo individual de mensagens de erro, consulte os links indicados. Recursos recentes podem exigir um navegador ou runtime mais novo.

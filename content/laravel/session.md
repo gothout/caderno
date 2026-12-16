@@ -28,7 +28,7 @@ package migrations
 import (
 	"context"
 
-	"github.com/laravel/go-framework/schema"
+	"go.laravel.com/schema"
 )
 
 func createSessionsTable(ctx context.Context) error {
@@ -65,8 +65,7 @@ O handler recupera a sessão com `r.Session()`. Se o mesmo código atende uma p�
 package locale
 
 import (
-	"github.com/laravel/go-framework/session"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/web"
 )
 
 func Update(r *web.Request) *web.Response {
@@ -76,7 +75,7 @@ func Update(r *web.Request) *web.Response {
 }
 
 func Show(r *web.Request) *web.Response {
-	locale, ok := session.Value[string](r.Session(), "locale")
+	locale, ok := r.Session().Value[string]("locale")
 	if !ok {
 		locale = "en"
 	}
@@ -88,12 +87,12 @@ func Show(r *web.Request) *web.Response {
 <a name="retrieving-data"></a>
 ### Como ler e retirar valores
 
-Os dados são armazenados em JSON. Para recuperar um tipo conhecido, prefira `session.Value`. `Get` entrega um valor genérico e números podem voltar como `float64`. `Pull` lê e remove no mesmo passo. Isso é útil quando um valor deve ser consumido uma única vez.
+Os dados são armazenados em JSON. Para recuperar um tipo conhecido, prefira `r.Session().Value[T]`. `Get` entrega um valor genérico e números podem voltar como `float64`. `Pull` lê e remove no mesmo passo. Isso é útil quando um valor deve ser consumido uma única vez.
 
 ```go
-visits, ok := session.Value[int](r.Session(), "visits")
+visits, ok := r.Session().Value[int]("visits")
 
-cart, ok := session.Value[store.Cart](r.Session(), "cart")
+cart, ok := r.Session().Value[store.Cart]("cart")
 ```
 
 ```go
@@ -127,7 +126,7 @@ r.Session().Put("cart.items", []string{"keyboard", "mouse"})
 ```go
 package posts
 
-import "github.com/laravel/go-framework/web"
+import "go.laravel.com/web"
 
 func Store(r *web.Request) *web.Response {
 	// Create the post...
@@ -192,7 +191,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/laravel/go-framework/session"
+	"go.laravel.com/session"
 
 	"app/store"
 )

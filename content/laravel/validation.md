@@ -12,8 +12,8 @@ Comece pelo fluxo mais simples. Uma rota GET abre o formulário e uma rota POST 
 package routes
 
 import (
-	"github.com/laravel/go-framework/config"
-	"github.com/laravel/go-framework/routing"
+	"go.laravel.com/config"
+	"go.laravel.com/routing"
 
 	"app/handlers/posts"
 )
@@ -33,9 +33,9 @@ Use uma struct para descrever apenas os campos permitidos. A tag `json` faz a po
 package posts
 
 import (
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/store"
 )
@@ -97,9 +97,9 @@ Em um PATCH, a pessoa pode querer mudar só o nome e manter a biografia. Com `va
 package profile
 
 import (
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type EditProfile struct {
@@ -209,10 +209,10 @@ Algumas condições dependem da conta autenticada, da rota ou do recurso editado
 package monitors
 
 import (
-	"github.com/laravel/go-framework/feature"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/feature"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/features"
 	"app/models"
@@ -262,10 +262,10 @@ func Store(r *web.Request) *web.Response {
 package teams
 
 import (
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -312,11 +312,11 @@ Uma entrada pode ter o formato correto e ainda vir de alguém sem permissão. Im
 package teams
 
 import (
-	"github.com/laravel/go-framework/auth"
-	"github.com/laravel/go-framework/model"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/auth"
+	"go.laravel.com/model"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -361,10 +361,10 @@ package bookings
 import (
 	"time"
 
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/date"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type StoreBooking struct {
@@ -432,10 +432,10 @@ Em uma listagem, o filtro `assignee=abc` pode ser ignorado se o responsável pre
 package issues
 
 import (
-	"github.com/laravel/go-framework/inertia"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/inertia"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type IssueFilters struct {
@@ -592,9 +592,9 @@ Ao editar o perfil sem trocar o e-mail, a regra de unicidade pode encontrar a pr
 package profile
 
 import (
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 
 	"app/models"
 )
@@ -641,10 +641,10 @@ func Update(r *web.Request) *web.Response {
 package invitations
 
 import (
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
-	"github.com/laravel/go-framework/web"
+	"go.laravel.com/db"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
+	"go.laravel.com/web"
 )
 
 type StoreInvitation struct {
@@ -768,9 +768,9 @@ package rules
 import (
 	"context"
 
-	"github.com/laravel/go-framework/date"
-	"github.com/laravel/go-framework/db"
-	"github.com/laravel/go-framework/validation"
+	"go.laravel.com/date"
+	"go.laravel.com/db"
+	"go.laravel.com/validation"
 )
 
 type ValidCoupon struct{}
@@ -825,8 +825,8 @@ import (
 	"context"
 	"reflect"
 
-	"github.com/laravel/go-framework/validation"
-	"github.com/laravel/go-framework/validation/rule"
+	"go.laravel.com/validation"
+	"go.laravel.com/validation/rule"
 )
 
 type ImportedUser struct {
