@@ -28,6 +28,22 @@ class Roteiro(unittest.TestCase):
         self.assertIn("terminal", all_text)
         self.assertNotIn("```", all_text)
 
+    def test_texto_integral_preserva_lista_e_fala_dos_exemplos(self):
+        key = "go/integra-exemplo"
+        note = "<!-- fala: A função imprime a soma dos dois valores. -->"
+        md = ("<a name=\"step\"></a>\n## Pratique\n\n1. Crie o arquivo.\n\n"
+              "   ```go\n   fmt.Println(1+2)\n   ```\n\n" + note +
+              "\n\n   Compare com a previsão.\n\n2. Execute o teste.")
+        spoken = " ".join(s for s, _ in script("Teste", md, key, "O que vai aparecer?"))
+        self.assertNotIn("fmt", spoken)
+        self.assertNotIn("fala:", spoken)
+        self.assertIn("Pratique. Crie o arquivo. A função imprime a soma dos dois valores. "
+                      "Compare com a previsão. Execute o teste.", spoken)
+        with self.assertRaisesRegex(ValueError, "Exemplo sem narração"):
+            list(script("Teste", md.replace(note, ""), key))
+        with self.assertRaisesRegex(ValueError, "Fala extra"):
+            list(script("Teste", md + "\n" + note, key))
+
     def test_pronuncia_preserva_significado(self):
         line = pronunciation("Go 1.27, Vue e HTML")
         self.assertEqual(line, "gôu 1 ponto 27, víu e HTML")

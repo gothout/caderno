@@ -17,6 +17,7 @@ from pathlib import Path
 
 from narracao import pronunciation
 from podcast import script
+from edicao import volumes
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "public/audio"
@@ -100,7 +101,7 @@ def speak(segment):
 
 
 def prepare(key, meta, data):
-    for segment in script(meta["title"], data.decode(), key):
+    for segment in script(meta["title"], data.decode(), key, meta.get("question")):
         line, pause = segment[:2]
         line = pronunciation(line)
         if re.search(r"\w", line):
@@ -143,7 +144,7 @@ def lessons(filters):
         track = index.parent.name
         if filters and not any(item.split("/")[0] == track for item in filters):
             continue
-        for record in json.loads(index.read_text(encoding="utf8")):
+        for record in volumes(index):
             key = f"{track}/{record['slug']}"
             if not re.fullmatch(r"[\w-]+/[\w-]+", key):
                 raise ValueError("Nome inválido " + key)
@@ -152,7 +153,10 @@ def lessons(filters):
                 continue
             found.update(matches)
             data = (CONTENT / f"{key}.md").read_bytes()
-            yield key, data, dict(title=record["title"], sha256=digest(data), revision=REVISION)
+            meta = dict(title=record["title"], sha256=digest(data), revision=REVISION)
+            if "question" in record:
+                meta["question"] = record["question"]
+            yield key, data, meta
     if filters - found:
         raise ValueError("Não encontrado no índice " + ", ".join(sorted(filters - found)))
 

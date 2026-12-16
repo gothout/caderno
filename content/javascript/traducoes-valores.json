@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "integra-js-ref-globalthis",
+    "title": "globalThis",
+    "group": "Referência · Propriedades de valor",
+    "question": "Como acessar o objeto global no navegador, em um worker ou no Node.js sem precisar descobrir onde o código está rodando?",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis",
+    "file": "files/en-us/web/javascript/reference/global_objects/globalthis/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-infinity",
+    "title": "Infinity",
+    "group": "Referência · Propriedades de valor",
+    "question": "O que acontece quando um cálculo ultrapassa o maior número finito que o JavaScript consegue representar?",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Infinity",
+    "file": "files/en-us/web/javascript/reference/global_objects/infinity/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-nan",
+    "title": "NaN",
+    "group": "Referência · Propriedades de valor",
+    "question": "Por que NaN é diferente de si mesmo e como verificar se um cálculo produziu esse valor?",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/NaN",
+    "file": "files/en-us/web/javascript/reference/global_objects/nan/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-undefined",
+    "title": "undefined",
+    "group": "Referência · Propriedades de valor",
+    "question": "Como distinguir uma variável que vale undefined de uma variável que nem chegou a ser declarada?",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/undefined",
+    "file": "files/en-us/web/javascript/reference/global_objects/undefined/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  }
+]

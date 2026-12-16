@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "integra-js-introducao",
+    "title": "Introdução ao JavaScript",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Introduction",
+    "question": "Por que o mesmo JavaScript consegue mudar uma página no navegador e atender a uma requisição no servidor?",
+    "file": "files/en-us/web/javascript/guide/introduction/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-gramatica-e-tipos",
+    "title": "Gramática e tipos",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types",
+    "question": "O que define onde você pode usar uma variável e quais valores ela pode guardar?",
+    "file": "files/en-us/web/javascript/guide/grammar_and_types/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-fluxo-e-erros",
+    "title": "Fluxo de controle e tratamento de erros",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Control_flow_and_error_handling",
+    "question": "Se uma função lançar uma exceção, como saber o que ainda vai ser executado?",
+    "file": "files/en-us/web/javascript/guide/control_flow_and_error_handling/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-lacos",
+    "title": "Laços e iterações",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration",
+    "question": "Quando vale a pena percorrer os valores de uma coleção e quando você precisa das chaves?",
+    "file": "files/en-us/web/javascript/guide/loops_and_iteration/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-funcoes",
+    "title": "Funções",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions",
+    "question": "Como uma função se lembra das variáveis do lugar onde foi criada?",
+    "file": "files/en-us/web/javascript/guide/functions/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-expressoes-e-operadores",
+    "title": "Expressões e operadores",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_operators",
+    "question": "Quando uma linha tem vários operadores, como saber a ordem em que o JavaScript avalia cada parte?",
+    "file": "files/en-us/web/javascript/guide/expressions_and_operators/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-numeros-e-strings",
+    "title": "Números e strings",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Numbers_and_strings",
+    "question": "Como escolher uma representação para números e texto sem perder precisão ou separar um caractere no meio?",
+    "file": "files/en-us/web/javascript/guide/numbers_and_strings/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-colecoes-indexadas",
+    "title": "Coleções indexadas",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections",
+    "question": "Como você escolhe um método de array quando quer buscar um item, transformar uma lista ou reduzir tudo a um valor?",
+    "file": "files/en-us/web/javascript/guide/indexed_collections/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-objetos",
+    "title": "Como trabalhar com objetos",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_objects",
+    "question": "De onde vem o valor de uma propriedade que você consegue ler, mesmo sem tê-la definido no próprio objeto?",
+    "file": "files/en-us/web/javascript/guide/working_with_objects/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-classes",
+    "title": "Como usar classes",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_classes",
+    "question": "Como reunir os dados e o comportamento de um objeto e escolher o que pode ser acessado de fora?",
+    "file": "files/en-us/web/javascript/guide/using_classes/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-promises",
+    "title": "Como usar promises",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Using_promises",
+    "question": "Como encadear operações assíncronas para que cada uma receba o resultado da anterior e os erros cheguem ao lugar certo?",
+    "file": "files/en-us/web/javascript/guide/using_promises/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-arrays-tipados",
+    "title": "Arrays tipados em JavaScript",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Typed_arrays",
+    "question": "Como dois arrays podem enxergar valores diferentes nos mesmos bytes de memória?",
+    "file": "files/en-us/web/javascript/guide/typed_arrays/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-grafo-de-modulos",
+    "title": "Como funciona o grafo de módulos",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Module_graph",
+    "question": "Como o JavaScript decide a ordem de execução quando vários módulos dependem uns dos outros?",
+    "file": "files/en-us/web/javascript/guide/modules/module_graph/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-modulos-entre-plataformas",
+    "title": "Módulos em diferentes plataformas",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_across_platforms",
+    "question": "Por que o mesmo import funciona com um bundler, mas pode falhar no navegador ou no Node.js?",
+    "file": "files/en-us/web/javascript/guide/modules/modules_across_platforms/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  }
+]

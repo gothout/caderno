@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "integra-tut-index",
+    "title": "Tutoriais de Go",
+    "question": "Por qual tutorial você começaria para escrever seu primeiro programa, criar um módulo ou aprender a testar seu código?",
+    "source": "https://go.dev/doc/tutorial/",
+    "group": "Tutoriais de Go",
+    "file": "doc/tutorial/index.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-getting-started",
+    "title": "Primeiros passos com Go",
+    "question": "Como você executa seu primeiro programa em Go e usa uma função escrita por outra pessoa?",
+    "source": "https://go.dev/doc/tutorial/getting-started",
+    "group": "Tutoriais de Go",
+    "file": "doc/tutorial/getting-started.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-create-module",
+    "title": "Crie um módulo em Go",
+    "question": "O que permite que outro módulo chame uma função do seu pacote?",
+    "source": "https://go.dev/doc/tutorial/create-module",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/create-module.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-call-module-code",
+    "title": "Chame seu código a partir de outro módulo",
+    "question": "Como fazer o Go encontrar um módulo que ainda está apenas na sua máquina?",
+    "source": "https://go.dev/doc/tutorial/call-module-code",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/call-module-code.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-handle-errors",
+    "title": "Retorne e trate um erro",
+    "question": "Como a função pode informar que o nome está vazio e deixar a decisão sobre o erro para quem fez a chamada?",
+    "source": "https://go.dev/doc/tutorial/handle-errors",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/handle-errors.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-random-greeting",
+    "title": "Retorne uma saudação aleatória",
+    "question": "Como escolher uma das saudações ao acaso sem expor a função de sorteio a outros pacotes?",
+    "source": "https://go.dev/doc/tutorial/random-greeting",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/random-greeting.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-greetings-multiple-people",
+    "title": "Retorne saudações para várias pessoas",
+    "question": "Como cumprimentar várias pessoas de uma só vez sem quebrar o código de quem já usa Hello?",
+    "source": "https://go.dev/doc/tutorial/greetings-multiple-people",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/greetings-multiple-people.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-add-a-test",
+    "title": "Adicione um teste",
+    "question": "Como testar uma saudação aleatória sem saber de antemão qual frase vai sair?",
+    "source": "https://go.dev/doc/tutorial/add-a-test",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/add-a-test.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-compile-install",
+    "title": "Compile e instale a aplicação",
+    "question": "Qual é a diferença entre executar o programa com go run, gerar o executável com go build e instalá-lo com go install?",
+    "source": "https://go.dev/doc/tutorial/compile-install",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/compile-install.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-module-conclusion",
+    "title": "Conclusão e próximos passos com módulos",
+    "question": "Qual dos dois módulos fornece a lógica das saudações e qual deles a utiliza?",
+    "source": "https://go.dev/doc/tutorial/module-conclusion",
+    "group": "Crie um módulo em Go",
+    "file": "doc/tutorial/module-conclusion.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-workspaces",
+    "title": "Primeiros passos com workspaces de vários módulos",
+    "question": "Como testar uma alteração em uma dependência local sem ter que publicá-la primeiro?",
+    "source": "https://go.dev/doc/tutorial/workspaces",
+    "group": "Tutoriais de Go · Aplicações",
+    "file": "doc/tutorial/workspaces.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-json",
+    "title": "Trabalhe com JSON",
+    "question": "Como o Go descobre onde guardar cada campo de um JSON e o que fazer quando você ainda não conhece a estrutura dos dados?",
+    "source": "https://go.dev/doc/tutorial/json",
+    "group": "Tutoriais de Go · Aplicações",
+    "file": "doc/tutorial/json.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-database-access",
+    "title": "Acesse um banco de dados relacional",
+    "question": "Quando você deve usar Query, QueryRow ou Exec para conversar com um banco de dados em Go?",
+    "source": "https://go.dev/doc/tutorial/database-access",
+    "group": "Tutoriais de Go · Aplicações",
+    "file": "doc/tutorial/database-access.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-web-service-gin",
+    "title": "Desenvolva uma API RESTful com Go e Gin",
+    "question": "Como o Gin decide se deve listar álbuns, cadastrar um novo disco ou procurar um único álbum?",
+    "source": "https://go.dev/doc/tutorial/web-service-gin",
+    "group": "Tutoriais de Go · Aplicações",
+    "file": "doc/tutorial/web-service-gin.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-generics",
+    "title": "Primeiros passos com generics",
+    "question": "Como usar uma única função para somar os valores de um map de inteiros e de outro map de números de ponto flutuante?",
+    "source": "https://go.dev/doc/tutorial/generics",
+    "group": "Tutoriais de Go · Aplicações",
+    "file": "doc/tutorial/generics.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-fuzz",
+    "title": "Primeiros passos com fuzzing",
+    "question": "Que tipos de erro aparecem ao inverter uma string quando o teste gera entradas que você não imaginou?",
+    "source": "https://go.dev/doc/tutorial/fuzz",
+    "group": "Tutoriais de Go · Testes e dependências",
+    "file": "doc/tutorial/fuzz.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-govulncheck",
+    "title": "Primeiros passos com govulncheck",
+    "question": "Como saber se o seu código realmente chama a parte de uma dependência que precisa de correção?",
+    "source": "https://go.dev/doc/tutorial/govulncheck",
+    "group": "Tutoriais de Go · Testes e dependências",
+    "file": "doc/tutorial/govulncheck.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tut-govulncheck-ide",
+    "title": "Encontre e corrija dependências vulneráveis com o VS Code Go",
+    "question": "Como conferir no editor se o seu programa chama uma função afetada por um aviso de segurança?",
+    "source": "https://go.dev/doc/tutorial/govulncheck-ide",
+    "group": "Tutoriais de Go · Testes e dependências",
+    "file": "doc/tutorial/govulncheck-ide.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  }
+]

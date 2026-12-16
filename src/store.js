@@ -1,6 +1,6 @@
 import { ref, reactive, computed, watch } from 'vue'
 import original from './catalog.json'
-import { order, makePlan, pending, isDoc } from './sequence'
+import { order, makePlan, pending, shelf } from './sequence'
 const catalog = order.map((id) => original.find((t) => t.id === id))
 export { catalog }
 export const byId = Object.fromEntries(catalog.map((t) => [t.id, t]))
@@ -121,7 +121,8 @@ export function toggle(field, k) {
 }
 export function nextLesson(l, delta = 1) {
   const group = byId[l.id].lessons
-  return group[l.number - 1 + delta]
+  const other = group[l.number - 1 + delta]
+  return (other?.kind === 'integral') === (l.kind === 'integral') ? other : undefined
 }
 export const progress = (t) =>
   Math.round((100 * t.lessons.filter((l) => state.done[l.key]).length) / t.lessons.length)
@@ -130,6 +131,14 @@ export const nextOnPath = computed(() => pending(pathLessons, state.done, state.
 export const current = computed(() => {
   const l = byKey[state.last]
   if (l && !state.done[l.key]) return l
+  if (l?.kind === 'integral') {
+    const other = pending(
+      byId[l.id].lessons.filter((x) => x.kind === 'integral'),
+      state.done,
+      l.key,
+    )
+    if (other.length) return other[0]
+  }
   if (!l || pathLessons.includes(l))
     return nextOnPath.value || lessons.find((l) => !state.done[l.key]) || lessons[0]
   if (l && progress(byId[l.id]) < 100) return continuation(byId[l.id])
@@ -137,7 +146,9 @@ export const current = computed(() => {
 })
 export const upcoming = computed(() => {
   const l = current.value
-  const rows = pathLessons.includes(l) ? pathLessons : byId[l.id].lessons
+  const rows = pathLessons.includes(l)
+    ? pathLessons
+    : byId[l.id].lessons.filter((x) => (x.kind === 'integral') === (l.kind === 'integral'))
   return pending(rows, state.done, l.key)
     .filter((x) => x.key !== l.key)
     .slice(0, 3)
@@ -193,7 +204,7 @@ export const audioLoaded = fetch('./audio/index.json')
     )
   })
   .catch(() => {})
-export const trackLink = (l) => '#/trilha/' + l.id + (isDoc(l) ? '/docs' : '')
+export const trackLink = (l) => '#/trilha/' + l.id + (shelf(l) ? '/' + shelf(l) : '')
 export const link = (l) => '#/aula/' + l.key
 export const pages = {
   inicio: 'Meus estudos',

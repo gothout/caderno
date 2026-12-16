@@ -38,12 +38,14 @@ def validate(path, chapters, checksum):
         raise ValueError("Os quadros de áudio diferem dos episódios de origem.")
 
 
-def assemble(track, destination, manifest):
+def assemble(track, destination, manifest, integral=False):
     files = ["ffconcat version 1.0"]
     chapters = []
     start = 0
     checksum = hashlib.sha256()
     for key, _, meta in gerar.lessons({track}):
+        if ("/integra-" in key) != integral:
+            continue
         path = gerar.OUT / (key + ".mp3")
         frames = ffmpeg("-i", path, "-map", "0:a", "-c", "copy", "-f", "data", "-")
         checksum.update(frames)
@@ -57,12 +59,14 @@ def assemble(track, destination, manifest):
         chapters.append(chapter(meta["title"], start, start + duration))
         start += duration
 
-    name = f"caderno-{track}.mp3"
+    if not chapters:
+        raise ValueError("Este volume ainda não tem páginas em " + track)
+    name = ("documentacao-" if integral else "caderno-") + track + ".mp3"
     with tempfile.TemporaryDirectory(dir=destination) as temp:
         tmp = Path(temp)
         playlist, tags, result = tmp / "lista.ffconcat", tmp / "livro.txt", tmp / name
         playlist.write_text("\n".join(files) + "\n", encoding="utf8")
-        metadata = (";FFMETADATA1\ntitle=Caderno • " + TITLES.get(track, track)
+        metadata = (";FFMETADATA1\ntitle=Caderno • " + TITLES.get(track, track) + (" • Páginas na íntegra" if integral else "")
                     + "\nalbum=Caderno\nartist=Caderno • Kokoro Santa\n")
         tags.write_text(metadata + "".join(chapters), encoding="utf8")
         ffmpeg("-f", "concat", "-safe", "0", "-i", playlist, "-f", "ffmetadata", "-i", tags,
@@ -80,17 +84,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("trilhas", nargs="*", help="Identificadores das trilhas. O padrão inclui todas.")
     parser.add_argument("--destino", type=Path, default=Path("/tmp/caderno-release"))
+    parser.add_argument("--integral", action="store_true", help="Reunir só as traduções integrais das páginas.")
     args = parser.parse_args()
     known = sorted(path.parent.name for path in gerar.CONTENT.glob("*/index.json"))
-    tracks = list(dict.fromkeys(args.trilhas)) or known
+    tracks = list(dict.fromkeys(args.trilhas)) or (["javascript","go"] if args.integral else known)
     if invalid := set(tracks) - set(known):
         parser.error("Trilhas desconhecidas: " + ", ".join(sorted(invalid)))
-    if subprocess.call([sys.executable, gerar.__file__, "--check", *tracks]):
+    check = [key for key, _, _ in gerar.lessons(set(tracks)) if ("/integra-" in key) == args.integral]
+    if not check or subprocess.call([sys.executable, gerar.__file__, "--check", *check]):
         parser.error("Confira os episódios pendentes antes de montar os livros.")
     manifest = json.loads(gerar.MANIFEST.read_text(encoding="utf8"))
     args.destino.mkdir(exist_ok=True, parents=True)
     for track in tracks:
-        assemble(track, args.destino, manifest)
+        assemble(track, args.destino, manifest, args.integral)
 
 
 if __name__ == "__main__":

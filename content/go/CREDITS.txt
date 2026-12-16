@@ -29,7 +29,7 @@ Conforme https://go.dev/copyright, salvo indicação em contrário, o conteúdo 
 Escopo
 ------
 
-A trilha explica os principais assuntos cobertos pelas fontes acima. Alguns trechos foram condensados, reorganizados ou atualizados para facilitar a prática local. Por exemplo, o servidor de QR Code usa a biblioteca rsc.io/qr para gerar a imagem no computador. Consulte a fonte de cada aula para o texto integral, condições formais e exceções. A trilha não reproduz integralmente os manuais de todos os packages de pkg.go.dev, as notas históricas das versões ou os materiais externos indicados pelos guias.
+As aulas e consultas da primeira edição explicam os principais assuntos cobertos pelas fontes acima. Alguns trechos foram condensados, reorganizados ou atualizados para facilitar a prática local. Por exemplo, o servidor de QR Code usa a biblioteca rsc.io/qr para gerar a imagem no computador. Consulte a fonte de cada aula para o texto integral, condições formais e exceções. A trilha não reproduz integralmente os manuais de todos os packages de pkg.go.dev, as notas históricas das versões ou os materiais externos indicados pelos guias.
 
 Índice de APIs da biblioteca padrão
 ----------------------------------
@@ -42,3 +42,13 @@ Declarações e assinaturas de The Go Authors, sob a licença BSD em LICENSE.txt
 O arquivo simbolos.json reúne declarações públicas por package, extraídas das árvores sintáticas do código-fonte, com tipos inferidos e métodos promovidos complementados pelas listas oficiais de API. O formato de consulta separa campos de structs e métodos de interfaces, condensa espaços e omite implementações, comentários, inicializadores e parte dos valores de constantes. Pode haver variantes conforme sistema operacional, arquitetura, cgo, instrumentação e suporte experimental. As assinaturas servem para consulta e algumas usam nomes auxiliares definidos na documentação original.
 
 O índice cobre as 185 entradas sem segmento internal da biblioteca padrão consultada. Inclui builtin, que documenta nomes da linguagem, e os packages experimentais. Os arrays de runtime/race e time/tzdata estão vazios porque esses packages não declaram símbolos públicos. O arquivo pacotes.json relaciona os nomes aos capítulos em português. Para opções de build e disponibilidade na sua instalação, consulte go doc e a referência vinculada em cada aula.
+
+Na íntegra
+----------
+
+Traduções independentes em português do Brasil dos documentos e telas indicados nos arquivos traducoes-*.json, a partir das fontes do projeto Go e do Tour de Go. Cada registro identifica a página pública, o arquivo de origem e a revisão. Os textos e roteiros incluem atribuição, notas explicativas, perguntas de revisão e descrições próprias dos exemplos. A diagramação e os links foram adaptados ao leitor.
+https://github.com/golang/website/tree/ab22a67e6e471ae7f2d6dbbf77eb336788cb9673/_content
+https://go.dev/doc/
+https://go.dev/tour/
+https://go.dev/copyright
+© The Go Authors. As licenças de texto, narração e código indicadas acima também se aplicam a esta seção.

@@ -1,6 +1,6 @@
 import { chromium } from 'playwright'
 import assert from 'node:assert/strict'
-import { mkdtemp, rm } from 'node:fs/promises'
+import { mkdtemp, readFile, rm } from 'node:fs/promises'
 import { tmpdir } from 'node:os'
 import path from 'node:path'
 const base = process.env.SITE || 'http://127.0.0.1:4317/'
@@ -130,10 +130,10 @@ try {
   await m.goto(base + '#/plano')
   await m.locator('.road .here[data-id="javascript"]').waitFor()
   await m.locator('.road .here .step-actions a:last-child').click()
-  await m.locator('.library-tabs a[aria-current=page]').filter({ hasText: 'Documentação' }).waitFor()
+  await m.locator('.library-tabs a[aria-current=page]').filter({ hasText: 'Na íntegra' }).waitFor()
   await m.locator('.lesson-list .row-link').first().click()
   await m.locator('.prose').waitFor()
-  assert.match(m.url(), /js-ref-/)
+  assert.match(m.url(), /integra-js-inicio$/)
   await m.goto(base + '#/plano')
   await m.locator('.road .here[data-id="javascript"]').waitFor()
   console.log('Importação, áudio e plano no celular passaram.')
@@ -148,19 +148,65 @@ try {
   ])
     await lookup(m, ...args)
   console.log('Consultas técnicas e links para as seis trilhas passaram no celular.')
+  await m.goto(base + '#/trilha/javascript/integra')
+  await m.locator('.source-list summary').click()
+  const filterGuide = m.locator('.source-filters button').filter({ hasText: 'Guia de JavaScript' })
+  await filterGuide.click()
+  await m.getByLabel('Buscar páginas mapeadas').fill('Introduction')
+  const pt = m.locator('.source-list li a').first()
+  assert.match(await pt.getAttribute('href'), /integra-js-introducao$/)
+  await pt.click()
+  await m.locator('.translation-note strong').getByText('Tradução integral').waitFor()
+  await m.locator('.prose').waitFor()
+  await m.locator('.reader-tools .primary').click()
+  await m.waitForFunction(() => {
+    const a = document.querySelector('audio')
+    return a.src.endsWith('/javascript/integra-js-introducao.mp3') && a.currentTime > 0.1
+  })
+  assert.equal(await m.locator('.player .now small').innerText(), 'JavaScript · Página 3')
+  await m.locator('.player .close').click()
+  await m.locator('.article-end button').click()
+  await m.goto(base + '#/trilha/javascript/integra')
+  await m
+    .locator('.track-info p')
+    .filter({ hasText: /1 de .* páginas lidas/ })
+    .waitFor()
+  await m.locator('.track-info button').click()
+  const book = m.locator('.podcast-summary a')
+  assert.match(await book.getAttribute('href'), /audios-v3\/documentacao-javascript.mp3$/)
+  await m.locator('[aria-label="Edição do audiobook"] button').first().click()
+  await m.locator('.podcast-summary a[href*="caderno-javascript.mp3"]').waitFor()
+  assert.match(await book.getAttribute('href'), /audios-v2\/caderno-javascript.mp3$/)
+  await m.goto(base + '#/podcasts/go/integra')
+  await m.reload()
+  await m.locator('.podcast-summary a[href*="documentacao-go.mp3"]').waitFor()
+  await m.goto(base + '#/trilha/go/integra')
+  await m.locator('.source-list summary').click()
+  await m.locator('.source-filters button').filter({ hasText: '103 / 103' }).click()
+  await m.locator('.source-list li a').first().click()
+  await m.locator('.prose').waitFor()
+  assert.match(m.url(), /integra-tour-welcome-1$/)
+  await m.locator('.pager a').last().click()
+  await m.locator('.prose').waitFor()
+  assert.match(m.url(), /integra-tour-welcome-2$/)
+  console.log('Mapa, tradução, conclusão, áudio da página, livros e sequência do Tour passaram.')
   for (const width of [320, 390, 680, 768, 900, 1024, 1200, 1440]) {
     await m.setViewportSize({ width, height: 880 })
     for (const [url, sel] of [
       ['inicio', '.hero'],
       ['plano', '.road'],
       ['trilha/go/docs', '.library-tabs'],
+      ['trilha/javascript/integra', '.source-list'],
+      ['aula/javascript/integra-js-internacionalizacao', '.prose .table-scroll'],
+      ['aula/javascript/integra-js-modulos', '.prose img'],
+      ['aula/go/integra-go-fonte', '.prose .table-scroll'],
       ['trilha/laravel', '.track-detail'],
       ['aula/laravel/installation', '.prose'],
       ['podcasts', '.podcast-summary'],
       ['aula/laravel/validation', '.prose'],
     ]) {
       await m.goto(base + '#/' + url)
-      await m.locator(sel).waitFor()
+      await m.locator(sel).first().waitFor()
       await hasNoOverflow(m)
     }
     console.log('Layout passou em', width, 'px.')
@@ -168,6 +214,17 @@ try {
   await p.waitForFunction(() => !!navigator.serviceWorker.controller, {}, { timeout: 120000 })
   await p.context().setOffline(true)
   await p.reload({ waitUntil: 'domcontentloaded' })
+  await p.goto(base + '#/trilha/go/integra')
+  await p.locator('.source-list summary').click()
+  await p.locator('.source-filters button').first().waitFor()
+  await p.goto(base + '#/aula/javascript/integra-js-modulos')
+  await p.locator('.prose img').first().waitFor()
+  await p.waitForFunction(() => document.querySelector('.prose img')?.naturalWidth > 0)
+  await p.locator('.figure-preview').first().click()
+  await p.locator('dialog.image-viewer[open] .image-stage.large').waitFor()
+  await p.getByText('Ajustar à tela', { exact: true }).click()
+  await p.keyboard.press('Escape')
+  await p.locator('dialog.image-viewer').waitFor({ state: 'detached' })
   await p.goto(base + '#/aula/laravel/deployment')
   await p.locator('.prose').waitFor()
   await p.locator('.bar-tools .search').click()
@@ -183,6 +240,29 @@ try {
   await p.frameLocator('.lab iframe').locator('body').waitFor()
   await lookup(p, 'laravel', 'routing', 'go.laravel.com/routing', /type Router/)
   console.log('Leitor, busca, glossário e laboratório offline passaram.')
+  const catalog = JSON.parse(await readFile(new URL('../src/catalog.json', import.meta.url), 'utf8'))
+  const translations = catalog.flatMap((t) => t.lessons.filter((l) => l.kind === 'integral'))
+  await p.setViewportSize({ width: 320, height: 740 })
+  for (const l of translations) {
+    await p.goto(base + '#/aula/' + l.key)
+    await p.locator('.translation-note a[href="' + l.source + '"]').waitFor()
+    await p.locator('.prose').waitFor()
+    const images = await p.locator('.prose img').evaluateAll(async (imgs) => {
+      return Promise.all(
+        imgs.map(async (img) => {
+          img.loading = 'eager'
+          await img.decode()
+          return img.naturalWidth
+        }),
+      )
+    })
+    assert.ok(
+      images.every((width) => width > 0),
+      l.key,
+    )
+    await hasNoOverflow(p)
+  }
+  console.log(translations.length, 'páginas integrais e suas figuras abriram offline em 320 px.')
   assert.deepEqual(errors, [])
 } catch (e) {
   console.error(errors)

@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "integra-go-escrever",
+    "title": "Como escrever código em Go",
+    "group": "Guias de Go",
+    "source": "https://go.dev/doc/code",
+    "file": "doc/code.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Quando você importa um pacote, como o Go descobre de qual módulo e de qual pasta ele vem?"
+  },
+  {
+    "slug": "integra-go-editores",
+    "title": "Plugins de editor e IDEs",
+    "group": "Guias de Go",
+    "source": "https://go.dev/doc/editors",
+    "file": "doc/editors.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Que ferramentas podem ajudar você a navegar pelo código Go, rodar testes e investigar um erro?"
+  },
+  {
+    "slug": "integra-go-diagnosticos",
+    "title": "Como diagnosticar problemas em Go",
+    "group": "Guias de Go",
+    "source": "https://go.dev/doc/diagnostics",
+    "file": "doc/diagnostics.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Quando um programa fica lento, como descobrir se ele está ocupado fazendo contas ou parado esperando por alguma coisa?"
+  },
+  {
+    "slug": "integra-go-effective",
+    "title": "Effective Go",
+    "group": "Guias de Go",
+    "source": "https://go.dev/doc/effective_go",
+    "file": "doc/effective_go.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "O que faz um programa parecer escrito em Go desde o início, mesmo quando a mesma ideia caberia em outras linguagens?"
+  }
+]

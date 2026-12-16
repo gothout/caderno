@@ -140,8 +140,10 @@ function locate() {
               <a v-if="i === here" class="text-link" :href="link(nextOnPath)"
                 ><Play />{{ state.last ? 'Continuar' : 'Começar' }}</a
               >
-              <a class="text-link" :href="'#/trilha/' + phase.id + '/docs'"
-                ><BookOpen />Documentação</a
+              <a
+                class="text-link"
+                :href="'#/trilha/' + phase.id + (phase.integral ? '/integra' : '/docs')"
+                ><BookOpen />{{ phase.integral ? 'Na íntegra' : 'Documentação' }}</a
               >
             </div>
             <div v-show="open === phase.id" :id="'etapa-' + phase.id" class="steps">

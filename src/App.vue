@@ -36,6 +36,7 @@ import {
 import {
   catalog,
   byId,
+  byKey,
   lessons,
   upcoming,
   trackLink,
@@ -70,9 +71,10 @@ import { terms } from './glossary'
 import { term, glossary } from './store'
 import Reader from './Reader.vue'
 import Player from './Player.vue'
-import { isDoc } from './sequence'
+import { isDoc, shelf } from './sequence'
 import StudyPlan from './StudyPlan.vue'
 import Reference from './Reference.vue'
+import SourceList from './SourceList.vue'
 
 const nav = [
   ['inicio', 'Início', House],
@@ -87,7 +89,21 @@ const tracks = computed(() =>
 )
 const first = computed(() => !state.last)
 const docs = computed(() => route.value[2] === 'docs')
-const filtered = computed(() => track.value?.lessons.filter((l) => isDoc(l) === docs.value) || [])
+const translations = computed(() => track.value?.lessons.filter((l) => l.kind === 'integral') || [])
+const full = computed(() => route.value[2] === 'integra' && translations.value.length > 0)
+const filtered = computed(
+  () =>
+    track.value?.lessons.filter(
+      (l) => shelf(l) === (full.value ? 'integra' : docs.value ? 'docs' : ''),
+    ) || [],
+)
+const chapterList = computed(() => ({
+  lessons:
+    track.value?.lessons.filter(
+      (l) => (l.kind === 'integral') === (lesson.value?.kind === 'integral'),
+    ) || [],
+}))
+
 const trackTarget = computed(
   () => filtered.value.find((l) => !state.done[l.key]) || filtered.value[0],
 )
@@ -99,8 +115,19 @@ function groups(track) {
   }
   return [...sections]
 }
-const libraryId = ref(byId[state.lastAudio.split('/')[0]]?.id || catalog[0].id)
-const showing = computed(() => byId[libraryId.value])
+const podcastTrack = computed(() =>
+  section.value === 'podcasts' && Object.hasOwn(byId, route.value[1]) ? route.value[1] : '',
+)
+const libraryId = computed(() => podcastTrack.value || byKey[state.lastAudio]?.id || catalog[0].id)
+const fullPodcast = computed(() =>
+  podcastTrack.value ? route.value[2] === 'integra' : byKey[state.lastAudio]?.kind === 'integral',
+)
+const hasVolume = computed(() => byId[libraryId.value].lessons.some((l) => l.kind === 'integral'))
+const showing = computed(() => {
+  const t = byId[libraryId.value]
+  const integral = hasVolume.value && fullPodcast.value
+  return { ...t, integral, lessons: t.lessons.filter((l) => (l.kind === 'integral') === integral) }
+})
 const resumeEpisode = computed(
   () => showing.value.lessons.find((l) => l.key === state.lastAudio) || showing.value.lessons[0],
 )
@@ -188,8 +215,6 @@ watch(drawer, async (v) => {
   panel.value?.showModal()
 })
 watch(route, (_, old) => {
-  if (section.value === 'podcasts' && old[0] !== 'trilha' && state.lastAudio)
-    libraryId.value = state.lastAudio.split('/')[0]
   filter.value = 'Todas'
   if (!route.value[3] && old[0] !== route.value[0])
     nextTick(() => document.getElementById('principal')?.focus({ preventScroll: true }))
@@ -208,8 +233,11 @@ function openGoal() {
   drawer.value = false
 }
 function openPodcasts() {
-  libraryId.value = track.value.id
-  location.hash = '#/podcasts'
+  chooseBook(track.value.id, full.value)
+}
+function chooseBook(id, integral) {
+  const show = integral && byId[id].lessons.some((l) => l.page)
+  location.hash = '#/podcasts/' + id + (show ? '/integra' : '')
 }
 function upload(event) {
   importData(event.target.files[0])
@@ -289,7 +317,11 @@ const week = computed(() =>
             <h2>
               <img class="logo" :src="'./marcas/' + track.id + '.svg'" alt="" />{{ track.title }}
             </h2>
-            <details v-for="[name, items] in groups(track)" :key="name" :open="lesson.group === name">
+            <details
+              v-for="[name, items] in groups(chapterList)"
+              :key="name"
+              :open="lesson.group === name"
+            >
               <summary>{{ name }}<ChevronDown /></summary>
               <a
                 v-for="l in items"
@@ -298,7 +330,7 @@ const week = computed(() =>
                 @click="drawer = false"
                 :aria-current="lesson.key === l.key ? 'page' : undefined"
               >
-                <Check v-if="state.done[l.key]" /><span v-else>{{ l.number }}</span
+                <Check v-if="state.done[l.key]" /><span v-else>{{ l.page || l.number }}</span
                 >{{ l.title }}
               </a>
             </details>
@@ -357,7 +389,8 @@ const week = computed(() =>
             <div class="hero-body">
               <div class="hero-meta">
                 <img :src="'./marcas/' + current.id + '.svg'" alt="" />{{ byId[current.id].title
-                }}<i />Aula {{ current.number }} de {{ byId[current.id].lessons.length }}
+                }}<i />{{ current.page ? 'Página' : 'Aula' }} {{ current.page || current.number }} de
+                {{ current.pages || byId[current.id].lessons.filter((l) => !l.page).length }}
               </div>
               <h2>{{ current.title.replace('Laravel Go', 'Laravel Go') }}</h2>
               <div class="hero-detail">
@@ -368,9 +401,13 @@ const week = computed(() =>
                   >{{
                     first
                       ? 'Começar aula'
-                      : state.scroll[current.key]
-                        ? 'Continuar aula'
-                        : 'Abrir aula'
+                      : current.page
+                        ? state.scroll[current.key]
+                          ? 'Retomar leitura'
+                          : 'Ler página'
+                        : state.scroll[current.key]
+                          ? 'Continuar aula'
+                          : 'Abrir aula'
                   }}<ArrowRight
                 /></a>
                 <button class="btn glass" @click="play(current)">
@@ -406,7 +443,10 @@ const week = computed(() =>
                 <span class="scene"></span>
                 <img class="track-logo" :src="'./marcas/' + t.id + '.svg'" alt="" />
                 <h3>{{ t.title }}</h3>
-                <span class="count">{{ t.lessons.length }} aulas</span>
+                <span class="count"
+                  >{{ t.lessons.length }}
+                  {{ t.lessons.some((l) => l.page) ? 'leituras' : 'aulas' }}</span
+                >
                 <div class="meter">
                   <div class="line"><span :style="{ width: progress(t) + '%' }"></span></div>
                   {{ progress(t) }}%
@@ -437,39 +477,62 @@ const week = computed(() =>
             <div class="track-info">
               <span class="hero-meta"
                 ><img :src="'./marcas/' + track.id + '.svg'" alt="" />{{ track.area }}<i />{{
-                  track.lessons.length
+                  filtered.length
                 }}
-                aulas</span
+                {{ full ? 'páginas' : docs ? 'consultas' : 'aulas' }}</span
               >
               <h1>{{ track.title }}</h1>
               <p>
-                {{ track.lessons.filter((l) => state.done[l.key]).length }} de
-                {{ track.lessons.length }} aulas concluídas
+                {{ filtered.filter((l) => state.done[l.key]).length }} de {{ filtered.length }}
+                {{ full ? 'páginas lidas' : docs ? 'consultas concluídas' : 'aulas concluídas' }}
               </p>
               <div class="actions">
                 <a v-if="trackTarget" :href="link(trackTarget)" class="btn primary"
                   >{{
-                    docs
-                      ? 'Ler documentação'
-                      : progress(track) === 100
-                        ? 'Revisar'
-                        : progress(track)
-                          ? 'Continuar'
-                          : 'Começar trilha'
+                    full
+                      ? filtered.some((l) => state.done[l.key])
+                        ? 'Continuar leitura'
+                        : 'Ler na íntegra'
+                      : docs
+                        ? 'Ler documentação'
+                        : progress(track) === 100
+                          ? 'Revisar'
+                          : progress(track)
+                            ? 'Continuar'
+                            : 'Começar trilha'
                   }}<ArrowRight
                 /></a>
                 <button class="btn glass" @click="openPodcasts"><Headphones />Podcasts</button>
               </div>
             </div>
           </section>
-          <nav class="library-tabs" aria-label="Conteúdo da trilha">
-            <a :href="'#/trilha/' + track.id" :aria-current="!docs ? 'page' : undefined"
-              ><List />Aulas <small>{{ track.lessons.filter((l) => !isDoc(l)).length }}</small></a
+          <nav
+            class="library-tabs"
+            :class="{ three: translations.length }"
+            aria-label="Conteúdo da trilha"
+          >
+            <a :href="'#/trilha/' + track.id" :aria-current="!docs && !full ? 'page' : undefined"
+              ><List />Aulas <small>{{ track.lessons.filter((l) => !shelf(l)).length }}</small></a
             >
             <a :href="'#/trilha/' + track.id + '/docs'" :aria-current="docs ? 'page' : undefined"
-              ><BookOpen />Documentação <small>{{ track.lessons.filter(isDoc).length }}</small></a
+              ><BookOpen />{{ translations.length ? 'Consultas' : 'Documentação' }}
+              <small>{{ track.lessons.filter(isDoc).length }}</small></a
+            >
+            <a
+              v-if="translations.length"
+              :href="'#/trilha/' + track.id + '/integra'"
+              :aria-current="full ? 'page' : undefined"
+              ><BookOpen />Na íntegra <small>{{ translations.length }}</small></a
             >
           </nav>
+          <SourceList v-if="full" :track="track" :pages="translations" :key="track.id" />
+          <p class="translation-intro" v-else-if="docs && translations.length">
+            Aqui você encontra guias de estudo e consultas rápidas.
+            <a :href="'#/trilha/' + track.id + '/integra'"
+              >Ver as {{ translations.length }} páginas traduzidas na íntegra <ArrowRight
+            /></a>
+          </p>
+
           <div v-if="track.id === 'laravel'" class="info-line">
             A excursão mostra como uma requisição percorre a aplicação. Nos exemplos do framework, o
             módulo é <strong>go.laravel.com</strong>.
@@ -490,7 +553,7 @@ const week = computed(() =>
                 <a :href="link(l)" class="row-link"
                   ><span :class="['num', { checked: state.done[l.key] }]"
                     ><Check v-if="state.done[l.key]" /><template v-else>{{
-                      String(l.number).padStart(2, '0')
+                      String(l.page || l.number).padStart(2, '0')
                     }}</template></span
                   ><span class="grow">{{ l.title }}</span
                   ><span class="time">{{ l.minutes }} min</span></a
@@ -520,7 +583,7 @@ const week = computed(() =>
               v-for="t in catalog"
               :key="t.id"
               :aria-pressed="libraryId === t.id"
-              @click="libraryId = t.id"
+              @click="chooseBook(t.id, fullPodcast)"
             >
               <img class="logo" :src="'./marcas/' + t.id + '.svg'" alt="" />{{ t.title }}
             </button>
@@ -529,9 +592,18 @@ const week = computed(() =>
             <h2>{{ showing.title }}</h2>
             <span>{{ showing.lessons.length }} episódios</span>
           </div>
+          <div class="filters" v-if="hasVolume" aria-label="Edição do audiobook">
+            <button :aria-pressed="!fullPodcast" @click="chooseBook(libraryId, false)">
+              Aulas e consultas
+            </button>
+            <button :aria-pressed="fullPodcast" @click="chooseBook(libraryId, true)">
+              Na íntegra
+            </button>
+          </div>
           <div class="podcast-summary">
             <div>
-              <strong>Audiobook de {{ showing.title }}</strong
+              <strong
+                >Audiobook de {{ showing.title }}{{ showing.integral ? ' · Na íntegra' : '' }}</strong
               ><small>Voz Santa · {{ bookDuration }} · {{ showing.lessons.length }} capítulos</small>
             </div>
             <div class="actions">
@@ -546,12 +618,13 @@ const week = computed(() =>
               </button>
               <a
                 :href="
-                  'https://github.com/gothout/caderno/releases/download/audios-v2/caderno-' +
+                  'https://github.com/gothout/caderno/releases/download/' +
+                  (showing.integral ? 'audios-v3/documentacao-' : 'audios-v2/caderno-') +
                   showing.id +
                   '.mp3'
                 "
                 class="btn secondary"
-                ><Download />Baixar completo</a
+                ><Download />Baixar MP3</a
               >
             </div>
           </div>
@@ -561,7 +634,7 @@ const week = computed(() =>
                 <Pause v-if="playingNow(l)" /><Play v-else />
               </button>
               <a class="grow" :href="link(l)"
-                >{{ l.number }}. {{ l.title }}<small>{{ l.group }}</small></a
+                >{{ l.page || l.number }}. {{ l.title }}<small>{{ l.group }}</small></a
               >
               <span class="time" v-if="audioItem(l)"
                 >{{ state.audio[l.key] ? format(state.audio[l.key]) + ' / ' : ''

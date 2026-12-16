@@ -16,11 +16,15 @@ import {
   ChevronDown,
   Maximize2,
   Minimize2,
+  ZoomIn,
+  ZoomOut,
+  X,
 } from 'lucide-vue-next'
 import {
   state,
   track,
   trackLink,
+  byKey,
   pathLessons,
   nextOnPath,
   lesson,
@@ -46,6 +50,9 @@ const post = ref(null),
   active = ref(''),
   body = ref(null),
   focus = ref(false)
+const viewer = ref(null),
+  picture = ref(null),
+  large = ref(true)
 const prev = nextLesson(item, -1),
   next = nextLesson(item)
 const done = computed(() => state.done[key])
@@ -85,6 +92,10 @@ async function load() {
     post.value = await res.json()
     await nextTick()
     await document.fonts.ready
+    // Evite restaurar o percentual de leitura antes de saber a altura das figuras.
+    await Promise.all(
+      [...(body.value?.querySelectorAll('img') || [])].map((img) => img.decode().catch(() => {})),
+    )
     requestAnimationFrame(restore)
     const here = document.querySelector('.chapters a[aria-current]')
     if (here) here.closest('.side-scroll').scrollTop = Math.max(0, here.offsetTop - 280)
@@ -110,6 +121,15 @@ function changeFocus() {
   document.body.classList.toggle('focus-mode', focus.value)
 }
 async function onArticleClick(e) {
+  const preview = e.target.closest('.figure-preview')
+  if (preview) {
+    const img = preview.querySelector('img')
+    picture.value = { src: img.src, alt: img.alt }
+    large.value = true
+    await nextTick()
+    viewer.value?.showModal()
+    return
+  }
   if (e.target.dataset.term) return glossary(e.target.dataset.term)
   if (!e.target.matches('[data-copy]')) return
   const b = e.target
@@ -130,11 +150,34 @@ function complete() {
   toggle('done', key)
   if (done.value) {
     state.scroll[key] = 0
-    message('Aula concluída. Seu progresso foi salvo.')
-  } else message('Aula reaberta.')
+    message(
+      item.page
+        ? 'Página concluída. Seu progresso foi salvo.'
+        : 'Aula concluída. Seu progresso foi salvo.',
+    )
+  } else message(item.page ? 'Página reaberta.' : 'Aula reaberta.')
 }
 </script>
 <template>
+  <dialog
+    v-if="picture"
+    class="image-viewer"
+    ref="viewer"
+    aria-label="Imagem da página"
+    @close="picture = null"
+    @click.self="viewer.close()"
+  >
+    <div class="viewer-bar">
+      <button class="text-link" @click="large = !large">
+        <ZoomOut v-if="large" /><ZoomIn v-else />{{ large ? 'Ajustar à tela' : 'Tamanho original' }}
+      </button>
+      <button class="icon" aria-label="Fechar imagem" @click="viewer.close()"><X /></button>
+    </div>
+    <div class="image-stage" :class="{ large }" tabindex="0">
+      <img :src="picture.src" :alt="picture.alt" />
+    </div>
+    <p>{{ picture.alt }}</p>
+  </dialog>
   <div class="read-meter" :style="{ width: fraction * 100 + '%' }" />
   <div class="reading-grid">
     <article :style="{ '--reading-size': state.font + 'px' }">
@@ -146,8 +189,14 @@ function complete() {
       </div>
       <h1>{{ item.title }}</h1>
       <p class="metadata">
-        Aula {{ item.number }} de {{ track.lessons.length }} <i /> <Clock3 /> {{ item.minutes }} min
-        de leitura<button class="text-link glossary-link" @click="glossary()">
+        <template v-if="item.page">Página {{ item.page }} de {{ item.pages }}</template
+        ><template v-else
+          >Aula {{ item.number }} de {{ track.lessons.filter((l) => !l.page).length }}</template
+        >
+        <i /> <Clock3 /> {{ item.minutes }} min de leitura<button
+          class="text-link glossary-link"
+          @click="glossary()"
+        >
           <BookOpenText />Glossário
         </button>
       </p>
@@ -193,6 +242,18 @@ function complete() {
           <Minimize2 v-if="focus" /><Maximize2 v-else />
         </button>
       </div>
+      <div class="translation-note" v-if="item.page">
+        <strong>Tradução integral</strong> ·
+        {{ item.id === 'go' ? 'The Go Authors' : 'MDN Web Docs · Mozilla Contributors' }}
+        <a :href="item.source" target="_blank" rel="noopener">Abrir original <ExternalLink /></a>
+        <a :href="'./biblioteca/' + item.id + '/CREDITS.txt'" target="_blank" rel="noopener"
+          >Créditos e licença</a
+        >
+      </div>
+      <div v-else-if="item.translation" class="translation-note">
+        Guia de estudo
+        <a :href="link(byKey[item.translation])">Ler a página na íntegra <ArrowRight /></a>
+      </div>
       <div class="notice" v-if="track.id === 'laravel' && item.number > 5">
         Exemplos com o módulo <strong>go.laravel.com</strong>.
         <a href="https://laravel.com/go/docs/installation" target="_blank" rel="noopener"
@@ -235,7 +296,9 @@ function complete() {
             >Fonte oficial <ExternalLink
           /></a>
           <button class="btn" :class="done ? 'secondary' : 'primary'" @click="complete">
-            <Check />{{ done ? 'Concluída · Reabrir' : 'Concluir aula' }}
+            <Check />{{
+              done ? 'Concluída · Reabrir' : item.page ? 'Concluir página' : 'Concluir aula'
+            }}
           </button>
         </div>
         <div v-if="done && pathLessons.includes(item)" class="path-next">
@@ -249,14 +312,15 @@ function complete() {
             ><small><ArrowLeft /> Anterior</small>{{ prev.title }}</a
           ><span v-else></span>
           <a v-if="next" :href="link(next)"
-            ><small>Próxima aula <ArrowRight /></small>{{ next.title }}</a
+            ><small>{{ item.page ? 'Próxima página' : 'Próxima aula' }} <ArrowRight /></small
+            >{{ next.title }}</a
           >
           <a v-else href="#/plano">Ver plano de estudos <ArrowRight /></a>
         </div>
       </template>
     </article>
     <aside aria-label="Índice desta aula" class="toc" v-if="post">
-      <h2 v-if="post.headings.length">Nesta aula</h2>
+      <h2 v-if="post.headings.length">{{ item.page ? 'Nesta página' : 'Nesta aula' }}</h2>
       <a
         v-for="h in post.headings"
         :key="h.anchor"

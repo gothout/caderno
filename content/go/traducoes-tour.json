@@ -1,0 +1,929 @@
+[
+  {
+    "slug": "integra-tour-welcome-1",
+    "title": "Olá, 世界",
+    "group": "Tour de Go · Boas-vindas",
+    "question": "Como você faz para mudar um programa em Go e ver o resultado no navegador?",
+    "source": "https://go.dev/tour/welcome/1",
+    "file": "tour/welcome.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-welcome-2",
+    "title": "O Tour no seu idioma",
+    "group": "Tour de Go · Boas-vindas",
+    "question": "Onde você encontra as versões do Tour em outros idiomas?",
+    "source": "https://go.dev/tour/welcome/2",
+    "file": "tour/welcome.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-welcome-3",
+    "title": "Como usar o Tour offline, se preferir",
+    "group": "Tour de Go · Boas-vindas",
+    "question": "Como instalar o Tour para fazer os exercícios sem conexão com a internet?",
+    "source": "https://go.dev/tour/welcome/3",
+    "file": "tour/welcome.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-welcome-4",
+    "title": "O Go Playground",
+    "group": "Tour de Go · Boas-vindas",
+    "question": "Por que o relógio do Go Playground mostra a mesma data em tantas execuções?",
+    "source": "https://go.dev/tour/welcome/4",
+    "file": "tour/welcome.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-welcome-5",
+    "title": "Parabéns pelo primeiro módulo!",
+    "group": "Tour de Go · Boas-vindas",
+    "question": "Como escolher entre consultar o índice do Tour e começar a próxima lição?",
+    "source": "https://go.dev/tour/welcome/5",
+    "file": "tour/welcome.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-1",
+    "title": "Pacotes",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Como saber qual nome usar no código depois de importar um pacote?",
+    "source": "https://go.dev/tour/basics/1",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-2",
+    "title": "Como agrupar imports",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Como escrever vários imports em uma única declaração?",
+    "source": "https://go.dev/tour/basics/2",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-3",
+    "title": "Nomes exportados",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Por que math.Pi funciona e math.pi causa um erro?",
+    "source": "https://go.dev/tour/basics/3",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-4",
+    "title": "Funções",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Onde fica o tipo de cada parâmetro na declaração de uma função em Go?",
+    "source": "https://go.dev/tour/basics/4",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-5",
+    "title": "Funções com parâmetros do mesmo tipo",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Quando dá para escrever uma só vez o tipo de vários parâmetros?",
+    "source": "https://go.dev/tour/basics/5",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-6",
+    "title": "Mais de um resultado",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Como uma função consegue devolver dois valores em uma única chamada?",
+    "source": "https://go.dev/tour/basics/6",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-7",
+    "title": "Valores de retorno nomeados",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Quando um return sem argumentos continua fácil de entender?",
+    "source": "https://go.dev/tour/basics/7",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-8",
+    "title": "Variáveis",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Onde você pode declarar uma variável com var?",
+    "source": "https://go.dev/tour/basics/8",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-9",
+    "title": "Variáveis com valores iniciais",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "O que acontece com o tipo de uma variável quando você já informa o valor inicial?",
+    "source": "https://go.dev/tour/basics/9",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-10",
+    "title": "Declaração curta de variáveis",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Por que a declaração com dois-pontos e igual só funciona dentro de funções?",
+    "source": "https://go.dev/tour/basics/10",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-11",
+    "title": "Tipos básicos",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "O que muda entre int, uint e os tipos inteiros com um número no nome?",
+    "source": "https://go.dev/tour/basics/11",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-12",
+    "title": "O valor zero de cada tipo",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Que valor tem uma variável que você declarou sem inicializar?",
+    "source": "https://go.dev/tour/basics/12",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-13",
+    "title": "Conversões de tipo",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Como transformar um inteiro em um valor de ponto flutuante antes de chamar uma função?",
+    "source": "https://go.dev/tour/basics/13",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-14",
+    "title": "Inferência de tipos",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Como o Go descobre o tipo de uma variável quando você não o escreve?",
+    "source": "https://go.dev/tour/basics/14",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-15",
+    "title": "Constantes",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Como você declara uma constante em Go e que tipos de valor ela pode guardar?",
+    "source": "https://go.dev/tour/basics/15",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-16",
+    "title": "Constantes numéricas",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Por que uma constante muito grande pode caber em um float64 e ultrapassar o limite de int?",
+    "source": "https://go.dev/tour/basics/16",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-basics-17",
+    "title": "Parabéns! Você concluiu a etapa de pacotes, variáveis e funções!",
+    "group": "Tour de Go · Pacotes, variáveis e funções",
+    "question": "Qual foi a ideia mais importante que você aprendeu nesta etapa de pacotes, variáveis e funções?",
+    "source": "https://go.dev/tour/basics/17",
+    "file": "tour/basics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-1",
+    "title": "O laço for",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Em que momento o Go executa cada uma das três partes do for?",
+    "source": "https://go.dev/tour/flowcontrol/1",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-2",
+    "title": "O for sem inicialização nem atualização",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Quais partes do for você pode deixar em branco?",
+    "source": "https://go.dev/tour/flowcontrol/2",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-3",
+    "title": "O for faz o papel do while",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Como escrever um laço que repete enquanto a condição for verdadeira?",
+    "source": "https://go.dev/tour/flowcontrol/3",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-4",
+    "title": "Um laço infinito",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "O que acontece se você omitir a condição do for?",
+    "source": "https://go.dev/tour/flowcontrol/4",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-5",
+    "title": "Condições com if",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Que parte da sintaxe de if é obrigatória mesmo quando o bloco tem uma só linha?",
+    "source": "https://go.dev/tour/flowcontrol/5",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-6",
+    "title": "If com uma instrução curta",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Até onde é possível usar uma variável declarada na abertura do if?",
+    "source": "https://go.dev/tour/flowcontrol/6",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-7",
+    "title": "If e else",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "O else enxerga uma variável criada na instrução curta do if?",
+    "source": "https://go.dev/tour/flowcontrol/7",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-8",
+    "title": "Exercício de laços e funções",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Como usar um laço para se aproximar da raiz quadrada de um número?",
+    "source": "https://go.dev/tour/flowcontrol/8",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-9",
+    "title": "Escolhas com switch",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "O que acontece depois que o Go encontra o primeiro case que corresponde ao valor do switch?",
+    "source": "https://go.dev/tour/flowcontrol/9",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-10",
+    "title": "Ordem de avaliação do switch",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "O Go ainda avalia os próximos casos quando já encontrou uma correspondência?",
+    "source": "https://go.dev/tour/flowcontrol/10",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-11",
+    "title": "Switch sem condição",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Como escrever uma sequência de testes diferentes dentro de um único switch?",
+    "source": "https://go.dev/tour/flowcontrol/11",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-12",
+    "title": "Adiar uma chamada com defer",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Quando os argumentos de uma chamada com defer são avaliados e quando a função é executada?",
+    "source": "https://go.dev/tour/flowcontrol/12",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-13",
+    "title": "A pilha de chamadas com defer",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Em que ordem o Go executa várias chamadas adiadas por defer?",
+    "source": "https://go.dev/tour/flowcontrol/13",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-flowcontrol-14",
+    "title": "Parabéns! Você concluiu a etapa de controle de fluxo!",
+    "group": "Tour de Go · Controle de fluxo",
+    "question": "Qual foi a ideia mais importante que você aprendeu nesta etapa de controle de fluxo?",
+    "source": "https://go.dev/tour/flowcontrol/14",
+    "file": "tour/flowcontrol.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-1",
+    "title": "Ponteiros",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como você pode alterar o valor de uma variável por meio de um ponteiro?",
+    "source": "https://go.dev/tour/moretypes/1",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-2",
+    "title": "Structs",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como reunir vários campos em um único valor?",
+    "source": "https://go.dev/tour/moretypes/2",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-3",
+    "title": "Campos de uma struct",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como você lê ou altera só um campo de uma struct?",
+    "source": "https://go.dev/tour/moretypes/3",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-4",
+    "title": "Ponteiros para structs",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Por que você pode acessar um campo diretamente a partir do ponteiro para uma struct?",
+    "source": "https://go.dev/tour/moretypes/4",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-5",
+    "title": "Literais de struct",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "O que acontece com os campos que você deixa de fora de um literal de struct?",
+    "source": "https://go.dev/tour/moretypes/5",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-6",
+    "title": "Arrays",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Por que você não pode mudar o comprimento de um array em Go?",
+    "source": "https://go.dev/tour/moretypes/6",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-7",
+    "title": "Slices",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Quais índices entram em um slice que vai de um até quatro?",
+    "source": "https://go.dev/tour/moretypes/7",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-8",
+    "title": "Slices funcionam como referências a arrays",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Por que mudar um elemento de um slice pode afetar outro slice?",
+    "source": "https://go.dev/tour/moretypes/8",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-9",
+    "title": "Literais de slice",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Qual detalhe diferencia a escrita de um literal de slice da de um literal de array?",
+    "source": "https://go.dev/tour/moretypes/9",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-10",
+    "title": "Limites padrão de um slice",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Quais limites o Go usa quando você deixa um dos lados dos dois-pontos em branco?",
+    "source": "https://go.dev/tour/moretypes/10",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-11",
+    "title": "Comprimento e capacidade de um slice",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Qual é a diferença entre o comprimento e a capacidade de um slice?",
+    "source": "https://go.dev/tour/moretypes/11",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-12",
+    "title": "Slices com valor nil",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Um slice nil tem um array de base?",
+    "source": "https://go.dev/tour/moretypes/12",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-13",
+    "title": "Como criar slices com make",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Para que serve o terceiro argumento de make ao criar um slice?",
+    "source": "https://go.dev/tour/moretypes/13",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-14",
+    "title": "Slices de slices",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como representar as linhas de um tabuleiro usando slices?",
+    "source": "https://go.dev/tour/moretypes/14",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-15",
+    "title": "Como acrescentar elementos com append",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Por que você precisa guardar o slice devolvido por append?",
+    "source": "https://go.dev/tour/moretypes/15",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-16",
+    "title": "Como percorrer dados com range",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Quais valores o range fornece a cada passagem por um slice?",
+    "source": "https://go.dev/tour/moretypes/16",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-17",
+    "title": "Como ignorar um dos valores de range",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Quando você pode omitir uma variável do range e quando precisa usar o sublinhado?",
+    "source": "https://go.dev/tour/moretypes/17",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-18",
+    "title": "Exercício de slices",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como montar uma imagem usando um slice de linhas e um valor de oito bits para cada pixel?",
+    "source": "https://go.dev/tour/moretypes/18",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-19",
+    "title": "Maps",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "O que você precisa fazer antes de gravar a primeira chave de um map?",
+    "source": "https://go.dev/tour/moretypes/19",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-20",
+    "title": "Literais de map",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "O que você precisa informar em cada entrada de um literal de map?",
+    "source": "https://go.dev/tour/moretypes/20",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-21",
+    "title": "Como simplificar um literal de map",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Quando dá para omitir o nome do tipo nos elementos de um literal?",
+    "source": "https://go.dev/tour/moretypes/21",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-22",
+    "title": "Como modificar e consultar maps",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como distinguir uma chave ausente de uma chave que guarda o valor zero?",
+    "source": "https://go.dev/tour/moretypes/22",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-23",
+    "title": "Exercício de maps",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como contar quantas vezes cada palavra aparece em uma string?",
+    "source": "https://go.dev/tour/moretypes/23",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-24",
+    "title": "Funções como valores",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como passar uma função como argumento de outra função?",
+    "source": "https://go.dev/tour/moretypes/24",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-25",
+    "title": "Closures",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Por que duas funções criadas pelo mesmo adder mantêm somas diferentes?",
+    "source": "https://go.dev/tour/moretypes/25",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-26",
+    "title": "Exercício de closure com Fibonacci",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Como fazer uma função lembrar os dois números de que precisa para gerar o próximo termo de Fibonacci?",
+    "source": "https://go.dev/tour/moretypes/26",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-moretypes-27",
+    "title": "Parabéns! Você concluiu a etapa de structs, slices e maps!",
+    "group": "Tour de Go · Structs, slices e maps",
+    "question": "Qual foi a ideia mais importante que você aprendeu nesta etapa de structs, slices e maps?",
+    "source": "https://go.dev/tour/moretypes/27",
+    "file": "tour/moretypes.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-1",
+    "title": "Métodos",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "O que diferencia um método de uma função comum em Go?",
+    "source": "https://go.dev/tour/methods/1",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-2",
+    "title": "Métodos são funções",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como transformar um método em uma função comum preservando o cálculo?",
+    "source": "https://go.dev/tour/methods/2",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-3",
+    "title": "Métodos em outros tipos",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Você precisa criar uma struct para declarar um método?",
+    "source": "https://go.dev/tour/methods/3",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-4",
+    "title": "Métodos com receiver por ponteiro",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como fazer um método alterar o valor original de uma struct?",
+    "source": "https://go.dev/tour/methods/4",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-5",
+    "title": "Ponteiros em funções",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "O que precisa mudar na chamada de uma função quando você troca um parâmetro de ponteiro por um valor?",
+    "source": "https://go.dev/tour/methods/5",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-6",
+    "title": "Métodos e a indireção de ponteiros",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Em que caso o Go obtém o endereço do receiver automaticamente?",
+    "source": "https://go.dev/tour/methods/6",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-7",
+    "title": "Indireção no sentido inverso",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "O que acontece quando você chama um método com receiver por valor a partir de um ponteiro?",
+    "source": "https://go.dev/tour/methods/7",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-8",
+    "title": "Como escolher o tipo de receiver",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Quais são os dois motivos para usar um receiver por ponteiro?",
+    "source": "https://go.dev/tour/methods/8",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-9",
+    "title": "Interfaces",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Por que um ponteiro para Vertex satisfaz a interface Abser e um valor Vertex não?",
+    "source": "https://go.dev/tour/methods/9",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-10",
+    "title": "Implementação implícita de interfaces",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como um tipo implementa uma interface sem declarar essa intenção?",
+    "source": "https://go.dev/tour/methods/10",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-11",
+    "title": "Valores de interface",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como o Go decide qual método executar quando você chama um método de uma interface?",
+    "source": "https://go.dev/tour/methods/11",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-12",
+    "title": "Interfaces que guardam um valor nil",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como uma interface pode guardar um ponteiro nil sem ser nil?",
+    "source": "https://go.dev/tour/methods/12",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-13",
+    "title": "Uma interface nil",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Por que chamar um método em uma interface nil causa um erro em tempo de execução?",
+    "source": "https://go.dev/tour/methods/13",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-14",
+    "title": "A interface vazia",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Por que um argumento do tipo any pode receber um valor de qualquer tipo?",
+    "source": "https://go.dev/tour/methods/14",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-15",
+    "title": "Type assertions",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como recuperar o valor concreto de uma interface sem provocar um panic se o tipo for diferente?",
+    "source": "https://go.dev/tour/methods/15",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-16",
+    "title": "Type switches",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como tratar vários tipos concretos possíveis dentro de uma interface?",
+    "source": "https://go.dev/tour/methods/16",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-17",
+    "title": "A interface Stringer",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como fazer um valor decidir qual texto o representa na saída do programa?",
+    "source": "https://go.dev/tour/methods/17",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-18",
+    "title": "Exercício de Stringer",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como exibir os quatro bytes de um endereço IP separados por pontos?",
+    "source": "https://go.dev/tour/methods/18",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-19",
+    "title": "Erros",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como quem chama uma função em Go verifica se ela terminou com sucesso?",
+    "source": "https://go.dev/tour/methods/19",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-20",
+    "title": "Exercício de tratamento de erros",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como informar que uma função de raiz quadrada recebeu um número negativo?",
+    "source": "https://go.dev/tour/methods/20",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-21",
+    "title": "Leitura de dados com io.Reader",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como saber quantos bytes do buffer foram preenchidos pela última leitura?",
+    "source": "https://go.dev/tour/methods/21",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-22",
+    "title": "Exercício de Reader",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como criar um leitor que fornece a letra A continuamente?",
+    "source": "https://go.dev/tour/methods/22",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-23",
+    "title": "Exercício de rot13Reader",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como um Reader pode transformar os dados fornecidos por outro Reader?",
+    "source": "https://go.dev/tour/methods/23",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-24",
+    "title": "Imagens",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Quais métodos um tipo precisa ter para representar uma imagem em Go?",
+    "source": "https://go.dev/tour/methods/24",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-25",
+    "title": "Exercício de imagens",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Como gerar uma imagem calculando a cor de cada pixel quando ela é pedida?",
+    "source": "https://go.dev/tour/methods/25",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-methods-26",
+    "title": "Parabéns! Você concluiu a etapa de métodos e interfaces!",
+    "group": "Tour de Go · Métodos e interfaces",
+    "question": "Qual foi a ideia mais importante que você aprendeu nesta etapa de métodos e interfaces?",
+    "source": "https://go.dev/tour/methods/26",
+    "file": "tour/methods.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-generics-1",
+    "title": "Parâmetros de tipo",
+    "group": "Tour de Go · Generics",
+    "question": "Como escrever uma função que procura um valor em slices de tipos diferentes?",
+    "source": "https://go.dev/tour/generics/1",
+    "file": "tour/generics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-generics-2",
+    "title": "Tipos genéricos",
+    "group": "Tour de Go · Generics",
+    "question": "Como declarar uma lista encadeada que possa guardar valores de diferentes tipos?",
+    "source": "https://go.dev/tour/generics/2",
+    "file": "tour/generics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-generics-3",
+    "title": "Parabéns! Você concluiu a etapa de generics!",
+    "group": "Tour de Go · Generics",
+    "question": "Qual foi a ideia mais importante que você aprendeu nesta etapa de generics?",
+    "source": "https://go.dev/tour/generics/3",
+    "file": "tour/generics.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-1",
+    "title": "Goroutines",
+    "group": "Tour de Go · Concorrência",
+    "question": "O que a goroutine atual avalia antes de executar uma função em outra goroutine?",
+    "source": "https://go.dev/tour/concurrency/1",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-2",
+    "title": "Channels",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como duas goroutines usam um channel para trocar valores e sincronizar o trabalho?",
+    "source": "https://go.dev/tour/concurrency/2",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-3",
+    "title": "Channels com buffer",
+    "group": "Tour de Go · Concorrência",
+    "question": "Quando um envio para um channel com buffer precisa esperar?",
+    "source": "https://go.dev/tour/concurrency/3",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-4",
+    "title": "Range e close",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como avisar quem lê um channel de que não haverá novos valores?",
+    "source": "https://go.dev/tour/concurrency/4",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-5",
+    "title": "Select",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como uma goroutine pode aguardar várias operações de comunicação ao mesmo tempo?",
+    "source": "https://go.dev/tour/concurrency/5",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-6",
+    "title": "O caso default em select",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como tentar um envio ou recebimento sem deixar a goroutine bloqueada?",
+    "source": "https://go.dev/tour/concurrency/6",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-7",
+    "title": "Exercício de árvores binárias equivalentes, parte 1",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como árvores com formatos diferentes podem armazenar a mesma sequência de valores?",
+    "source": "https://go.dev/tour/concurrency/7",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-8",
+    "title": "Exercício de árvores binárias equivalentes, parte 2",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como comparar os valores de duas árvores à medida que elas são percorridas?",
+    "source": "https://go.dev/tour/concurrency/8",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-9",
+    "title": "Exclusão mútua com sync.Mutex",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como garantir que só uma goroutine por vez acesse uma variável compartilhada?",
+    "source": "https://go.dev/tour/concurrency/9",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-10",
+    "title": "Exercício de web crawler",
+    "group": "Tour de Go · Concorrência",
+    "question": "Como processar páginas do exemplo em paralelo sem buscar duas vezes o mesmo endereço?",
+    "source": "https://go.dev/tour/concurrency/10",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-tour-concurrency-11",
+    "title": "Por onde continuar os estudos de Go",
+    "group": "Tour de Go · Concorrência",
+    "question": "Que recursos do projeto Go você pode consultar para se aprofundar nos assuntos do Tour?",
+    "source": "https://go.dev/tour/concurrency/11",
+    "file": "tour/concurrency.article",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  }
+]

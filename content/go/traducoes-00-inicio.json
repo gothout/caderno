@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "integra-go-inicio",
+    "title": "Documentação de Go",
+    "group": "Entenda a documentação",
+    "source": "https://go.dev/doc/",
+    "file": "doc/index.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Onde você encontra um tutorial para praticar e onde confere a regra exata de funcionamento do Go?"
+  }
+]

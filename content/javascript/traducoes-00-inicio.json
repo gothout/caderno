@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "integra-js-inicio",
+    "title": "JavaScript",
+    "group": "Entenda a documentação",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "file": "files/en-us/web/javascript/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "Qual é a diferença entre os recursos da linguagem JavaScript e as APIs que o navegador oferece?"
+  }
+]

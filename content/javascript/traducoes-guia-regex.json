@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "integra-js-regex-guia",
+    "title": "Expressões regulares",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions",
+    "question": "Como procurar um padrão em uma string e descobrir exatamente onde ele apareceu?",
+    "file": "files/en-us/web/javascript/guide/regular_expressions/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-regex-assertions",
+    "title": "Assertions em expressões regulares",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Assertions",
+    "question": "Como testar o que vem antes ou depois de uma palavra sem incluir esse texto no resultado da busca?",
+    "file": "files/en-us/web/javascript/guide/regular_expressions/assertions/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-regex-character-classes",
+    "title": "Classes de caracteres",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Character_classes",
+    "question": "Como distinguir uma letra de um dígito, um espaço ou um emoji usando uma expressão regular?",
+    "file": "files/en-us/web/javascript/guide/regular_expressions/character_classes/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-regex-groups-and-backreferences",
+    "title": "Grupos e backreferences",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Groups_and_backreferences",
+    "question": "Como capturar um trecho da string e exigir que ele apareça novamente no mesmo padrão?",
+    "file": "files/en-us/web/javascript/guide/regular_expressions/groups_and_backreferences/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-regex-quantifiers",
+    "title": "Quantificadores",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Quantifiers",
+    "question": "Como indicar a quantidade de repetições que uma expressão regular deve aceitar?",
+    "file": "files/en-us/web/javascript/guide/regular_expressions/quantifiers/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-regex-cheatsheet",
+    "title": "Consulta rápida da sintaxe de expressões regulares",
+    "group": "Guia de JavaScript · Expressões regulares",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_expressions/Cheatsheet",
+    "question": "Onde posso consultar os símbolos de uma expressão regular e o efeito de cada um?",
+    "file": "files/en-us/web/javascript/guide/regular_expressions/cheatsheet/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  }
+]

@@ -34,13 +34,22 @@ export const itinerary = [
 ]
 export const order = itinerary.map(([id]) => id)
 export const isDoc = (l) =>
-  l.kind === 'doc' || (l.id === 'laravel' && l.number > 5) || (l.id === 'go' && l.number > 40)
+  l.kind !== 'integral' &&
+  (l.kind === 'doc' || (l.id === 'laravel' && l.number > 5) || (l.id === 'go' && l.number > 40))
+export const shelf = (l) => (l.kind === 'integral' ? 'integra' : isDoc(l) ? 'docs' : '')
 export function makePlan(tracks) {
   return itinerary.map(([id, name, hint, end]) => {
     const all = tracks[id].lessons
     const pos = all.findIndex((l) => l.slug === end)
     if (pos < 0) throw Error('Etapa sem destino: ' + id)
-    return { id, name, hint, items: all.slice(0, pos + 1), extra: all.length - pos - 1 }
+    return {
+      id,
+      name,
+      hint,
+      items: all.slice(0, pos + 1),
+      extra: all.length - pos - 1,
+      integral: all.some((l) => l.kind === 'integral'),
+    }
   })
 }
 export function pending(list, done, start) {

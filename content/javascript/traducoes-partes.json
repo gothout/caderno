@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "integra-js-colecoes-com-chaves",
+    "title": "Coleções com chaves",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections",
+    "file": "files/en-us/web/javascript/guide/keyed_collections/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "Quando usar um Map, quando usar um Set e o que muda nas versões WeakMap e WeakSet?"
+  },
+  {
+    "slug": "integra-js-iteradores",
+    "title": "Iteradores e geradores",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Iterators_and_generators",
+    "file": "files/en-us/web/javascript/guide/iterators_and_generators/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "O que faz uma função geradora parar, devolver um valor e depois continuar do mesmo ponto?"
+  },
+  {
+    "slug": "integra-js-recursos",
+    "title": "Gerenciamento de recursos",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Resource_management",
+    "file": "files/en-us/web/javascript/guide/resource_management/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "Se a leitura falhar e a limpeza do recurso também, como descobrir o que aconteceu com cada uma?"
+  },
+  {
+    "slug": "integra-js-internacionalizacao",
+    "title": "Internacionalização",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Internationalization",
+    "file": "files/en-us/web/javascript/guide/internationalization/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "Se o dia é o mesmo, por que uma pessoa lê primeiro o mês, outra lê primeiro o dia e uma terceira vê até um ano diferente?"
+  },
+  {
+    "slug": "integra-js-modulos",
+    "title": "Módulos JavaScript",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules",
+    "file": "files/en-us/web/javascript/guide/modules/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "Como dois arquivos podem ter uma função com o mesmo nome sem que uma atrapalhe a outra?"
+  },
+  {
+    "slug": "integra-js-modulos-web",
+    "title": "Como usar módulos na web",
+    "group": "Guia de JavaScript",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules/Modules_on_the_web",
+    "file": "files/en-us/web/javascript/guide/modules/modules_on_the_web/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3",
+    "question": "Por que a página funciona quando você abre pelo servidor e deixa de carregar os módulos quando você abre o arquivo com dois cliques?"
+  }
+]

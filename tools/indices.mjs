@@ -312,7 +312,9 @@ function packages(id) {
 }
 export function buildIndices(catalog, root) {
   for (const { id, lessons } of catalog) {
-    const chapters = lessons.map((l) => ({ ...l, text: read('content/' + l.key + '.md') }))
+    const chapters = lessons
+      .filter((l) => l.kind !== 'integral')
+      .map((l) => ({ ...l, text: read('content/' + l.key + '.md') }))
     const mapped = new Map(),
       tips = new Map()
     const vue = []

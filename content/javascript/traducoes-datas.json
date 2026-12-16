@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "integra-js-datas",
+    "title": "Como representar datas e horários",
+    "question": "Como representar um instante em JavaScript e descobrir que dia e que horas eram em diferentes lugares do mundo?",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times",
+    "group": "Guia de JavaScript",
+    "file": "files/en-us/web/javascript/guide/representing_dates_times/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-datas-receitas",
+    "title": "Receitas com Temporal",
+    "question": "Como usar Temporal no dia a dia para converter datas, comparar fusos e calcular prazos?",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Representing_dates_times/Cookbook",
+    "group": "Guia de JavaScript",
+    "file": "files/en-us/web/javascript/guide/representing_dates_times/cookbook/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  }
+]

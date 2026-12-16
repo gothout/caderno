@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "integra-js-avancados-language-overview",
+    "title": "Visão geral da linguagem JavaScript",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Language_overview",
+    "question": "Como os tipos, as funções, os objetos e o runtime do JavaScript se comparam aos de outras linguagens?",
+    "file": "files/en-us/web/javascript/guide/language_overview/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-data-structures",
+    "title": "Tipos e estruturas de dados do JavaScript",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Data_structures",
+    "question": "Como o JavaScript representa os dados e decide quando converter um valor de um tipo para outro?",
+    "file": "files/en-us/web/javascript/guide/data_structures/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-enumerability-and-ownership-of-properties",
+    "title": "Enumerabilidade e origem das propriedades",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Enumerability_and_ownership_of_properties",
+    "question": "Como descobrir quais propriedades pertencem ao próprio objeto, quais são herdadas e quais aparecem em um laço?",
+    "file": "files/en-us/web/javascript/guide/enumerability_and_ownership_of_properties/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-inheritance-and-the-prototype-chain",
+    "title": "Herança e a cadeia de protótipos",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain",
+    "question": "Em que ordem o JavaScript procura uma propriedade e como várias instâncias compartilham um método?",
+    "file": "files/en-us/web/javascript/guide/inheritance_and_the_prototype_chain/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-equality-comparisons-and-sameness",
+    "title": "Comparações de igualdade e identidade",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Equality_comparisons_and_sameness",
+    "question": "Por que os operadores de igualdade, Object.is() e as buscas em arrays discordam sobre NaN e zero negativo?",
+    "file": "files/en-us/web/javascript/guide/equality_comparisons_and_sameness/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-closures",
+    "title": "Closures",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures",
+    "question": "Como uma função continua acessando variáveis depois que a função que a criou já terminou?",
+    "file": "files/en-us/web/javascript/guide/closures/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-meta-programming",
+    "title": "Metaprogramação com Proxy e Reflect",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Meta_programming",
+    "question": "Como interceptar a leitura de uma propriedade e decidir se a operação deve seguir o comportamento padrão?",
+    "file": "files/en-us/web/javascript/guide/meta_programming/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-memory-management",
+    "title": "Gerenciamento de memória em JavaScript",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Memory_management",
+    "question": "Como o coletor identifica objetos que pode liberar e quando uma referência fraca ajuda a economizar memória?",
+    "file": "files/en-us/web/javascript/guide/memory_management/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-avancados-agent-communication-and-coordination",
+    "title": "Comunicação e coordenação entre agentes",
+    "group": "Guia de JavaScript · Assuntos avançados",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Agent_communication_and_coordination",
+    "question": "Como dois workers podem trocar dados e coordenar o acesso à mesma região de memória?",
+    "file": "files/en-us/web/javascript/guide/agent_communication_and_coordination/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  }
+]

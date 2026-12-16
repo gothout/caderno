@@ -95,9 +95,16 @@ def describe(source,lang):
     if lang in ('text','output','') and len(source)<90 and re.fullmatch(r'[\w ,.!?\náéóãíç]+',source):
         return 'O resultado é ' + source.strip()
 
-def script(title, markdown, key):
+def script(title, markdown, key, question=None):
     slug=key.split('/')[-1]
-    question=QUESTIONS.get(slug)
+    full=slug.startswith("integra-")
+    question=question or QUESTIONS.get(slug)
+    if full:
+        # Separe as falas antes de interpretar Markdown, sem encerrar listas aninhadas.
+        markdown = re.sub(r'(?m)^<a (?:name|id)="[^"]+"></a>[ \t]*$', '', markdown)
+        notes = re.compile(r"<!--\s*fala:\s*([\s\S]+?)\s*-->")
+        speeches = iter(notes.findall(markdown))
+        markdown = notes.sub('',markdown)
     if question:
         yield from phrases(question,960)
     else:
@@ -126,16 +133,25 @@ def script(title, markdown, key):
             if row is not None:
                 row.append(text)
             elif heading:
-                if text.strip().lower() not in ('introdução','solução','exemplo','exemplos'):
+                if full or text.strip().lower() not in ('introdução','solução','exemplo','exemplos'):
                     yield from phrases(text,670)
             else:
                 yield from phrases(text,650 if notice else 430)
         elif t.type in ('code_block','fence'):
+            if full:
+                speech = next(speeches, None)
+                if not speech:
+                    raise ValueError("Exemplo sem narração em " + key)
+                line=re.sub(r"`([^`]+)`", lambda m:inline(m[1]), speech.strip())
+                yield from phrases(line, 680)
+                continue
             summary=describe(t.content,t.info.split(' ')[0])
             if summary:
                 yield from phrases(summary,570)
         elif t.type=='html_block':
             yield from phrases(re.sub(r'<[^>]+>', ' ', t.content),390)
+    if full and next(speeches, None) is not None:
+        raise ValueError("Fala extra em " + key)
     if question:
         yield from phrases('Antes de seguir, tenta responder com as suas palavras.',510)
         yield from phrases(question,1150)

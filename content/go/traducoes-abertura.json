@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "integra-go-instalar",
+    "title": "Download e instalação",
+    "group": "Instalação do Go",
+    "source": "https://go.dev/doc/install",
+    "file": "doc/install.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Que comando confirma se o terminal já reconhece o Go instalado no seu computador?"
+  },
+  {
+    "slug": "integra-go-gerenciar",
+    "title": "Como gerenciar instalações do Go",
+    "group": "Instalação do Go",
+    "source": "https://go.dev/doc/manage-install",
+    "file": "doc/manage-install.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Como dá para testar um programa com duas versões do Go sem trocar a versão principal?"
+  },
+  {
+    "slug": "integra-go-fonte",
+    "title": "Como compilar o Go a partir do código-fonte",
+    "group": "Instalação do Go",
+    "source": "https://go.dev/doc/install/source",
+    "file": "doc/install/source.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673",
+    "question": "Se o próprio compilador do Go é escrito em Go, de onde vem o primeiro compilador?"
+  }
+]

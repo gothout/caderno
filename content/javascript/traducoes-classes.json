@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "integra-js-ref-classes",
+    "title": "Classes",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes",
+    "question": "Como o JavaScript constrói uma classe e em que ordem ele inicializa cada parte?",
+    "file": "files/en-us/web/javascript/reference/classes/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-constructor",
+    "title": "Construtor de uma classe",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/constructor",
+    "question": "O que acontece com a nova instância quando você chama o construtor com new?",
+    "file": "files/en-us/web/javascript/reference/classes/constructor/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-extends",
+    "title": "Herança com extends",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/extends",
+    "question": "Como o extends conecta duas classes e quais são os limites da herança em JavaScript?",
+    "file": "files/en-us/web/javascript/reference/classes/extends/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-campos-publicos",
+    "title": "Campos públicos de instância",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Public_class_fields",
+    "question": "Quando cada campo público ganha um valor e como a ordem das declarações afeta esse resultado?",
+    "file": "files/en-us/web/javascript/reference/classes/public_class_fields/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-elementos-privados",
+    "title": "Elementos privados",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Private_elements",
+    "question": "Onde você pode acessar um nome privado e como verificar se um objeto o declara?",
+    "file": "files/en-us/web/javascript/reference/classes/private_elements/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-static",
+    "title": "Membros estáticos com static",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/static",
+    "question": "Como decidir se uma propriedade pertence à classe ou a cada uma das instâncias?",
+    "file": "files/en-us/web/javascript/reference/classes/static/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  },
+  {
+    "slug": "integra-js-ref-blocos-estaticos",
+    "title": "Blocos de inicialização estática",
+    "group": "Referência · Classes",
+    "source": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes/Static_initialization_blocks",
+    "question": "Como inicializar propriedades estáticas quando uma expressão sozinha não basta?",
+    "file": "files/en-us/web/javascript/reference/classes/static_initialization_blocks/index.md",
+    "revision": "5594ad425195a36bf2d0eafcedaedc0cb08f54d3"
+  }
+]

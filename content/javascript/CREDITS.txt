@@ -10,7 +10,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide
 JavaScript reference
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference
 
-O conteúdo documental do MDN é disponibilizado por Mozilla Contributors sob Creative Commons Attribution-ShareAlike 2.5 ou posterior, salvo indicação específica. A mesma licença se aplica à organização temática adaptada dessas fontes. Não foram reproduzidos os blocos de código do MDN. Os créditos acompanham o material de estudo e as respectivas narrações.
+O conteúdo documental do MDN é disponibilizado por Mozilla Contributors sob Creative Commons Attribution-ShareAlike 2.5 ou posterior, salvo indicação específica. A mesma licença se aplica à organização temática adaptada dessas fontes. Os créditos acompanham o material de estudo e as respectivas narrações.
 https://developer.mozilla.org/en-US/docs/MDN/Writing_guidelines/Attrib_copyright_license
 https://creativecommons.org/licenses/by-sa/2.5/
 
@@ -21,3 +21,15 @@ https://developer.mozilla.org/en-US/docs/Web/API
 https://nodejs.org/api/
 
 A referência agrupa recursos e exemplos por assunto. Para condições de compatibilidade, detalhes normativos, variantes históricas e o catálogo individual de mensagens de erro, consulte os links indicados. Recursos recentes podem exigir um navegador ou runtime mais novo.
+
+Na íntegra
+----------
+
+As páginas integrais e suas narrações são traduções e adaptações independentes para português do Brasil. © Mozilla Contributors. Textos e figuras da MDN Web Docs, traduzidos, diagramados para o leitor, com links locais, perguntas de estudo, notas editoriais e descrições faladas de exemplos. As traduções e narrações correspondentes são compartilhadas sob CC BY-SA 2.5.
+https://creativecommons.org/licenses/by-sa/2.5/
+https://github.com/mdn/content/tree/5594ad425195a36bf2d0eafcedaedc0cb08f54d3/files/en-us/web/javascript
+
+Em cada página, “Abrir original” leva à fonte e ao histórico da MDN. Em traducoes-*.json, os campos source, file e revision registram o endereço e a revisão consultados. Os exemplos do material original foram preservados. Os incorporados à MDN a partir de 20/08/2010 são disponibilizados sob CC0. Os anteriores a essa data usam MIT, com direitos dos respectivos autores e colaboradores da MDN. As licenças originais estão em LICENSE.txt.
+
+As tabelas de compatibilidade usam dados de MDN Browser Compat Data, versão 8.1.13, Mozilla Contributors, CC0 1.0.
+https://github.com/mdn/browser-compat-data

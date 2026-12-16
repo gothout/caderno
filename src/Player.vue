@@ -147,7 +147,10 @@ onBeforeUnmount(() => removeEventListener('toggle-play', togglePlay))
   <section v-if="l" class="player" :class="{ expanded }" aria-label="Reprodutor de podcast">
     <a :href="link(l)" class="now" @click="expanded = false">
       <img class="logo" :src="'./marcas/' + l.id + '.svg'" alt="" /><span
-        >{{ l.title }}<small>{{ byId[l.id].title }} · Aula {{ l.number }}</small></span
+        >{{ l.title
+        }}<small
+          >{{ byId[l.id].title }} · {{ l.page ? 'Página' : 'Aula' }} {{ l.page || l.number }}</small
+        ></span
       >
     </a>
     <div class="transport">
@@ -166,8 +169,7 @@ onBeforeUnmount(() => removeEventListener('toggle-play', togglePlay))
       </button>
     </div>
     <div class="seek">
-      <span>{{ format(at) }}</span
-      ><input
+      <span>{{ format(at) }}</span><input
         type="range"
         min="0"
         :max="total"

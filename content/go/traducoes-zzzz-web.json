@@ -1,0 +1,11 @@
+[
+  {
+    "slug": "integra-web-wiki",
+    "title": "Como escrever aplicações web em Go",
+    "question": "Como transformar uma struct e dois arquivos HTML em uma wiki na qual você consegue ler, editar e salvar páginas?",
+    "source": "https://go.dev/doc/articles/wiki/",
+    "group": "Aplicações web em Go",
+    "file": "doc/articles/wiki/index.html",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  }
+]

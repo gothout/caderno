@@ -1227,3 +1227,118 @@ select {
     display: none;
   }
 }
+
+.translation-note,
+.translation-intro {
+  margin: 15px 0 26px;
+  font-size: 15px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+.translation-note {
+  padding: 13px 0;
+  border-block: 1px solid var(--stroke);
+  font-size: 14px;
+}
+.translation-note strong {
+  color: var(--body);
+}
+.translation-note a,
+.translation-intro a {
+  display: inline-flex;
+  align-items: center;
+  color: var(--accent);
+  gap: 5px;
+  font-weight: 600;
+  margin-right: 8px;
+}
+.translation-intro a {
+  display: flex;
+  width: fit-content;
+}
+.translation-note a:first-of-type {
+  margin-left: 6px;
+}
+.translation-note svg,
+.translation-intro svg {
+  flex: none;
+  width: 15px;
+  height: 15px;
+}
+
+.figure-preview {
+  display: block;
+  margin: 1.25em auto;
+  max-width: 100%;
+  cursor: zoom-in;
+}
+.figure-preview img {
+  display: block;
+  margin: auto;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  background: white;
+}
+.figure-preview span {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+.image-viewer {
+  margin: auto;
+  background: var(--panel);
+  width: min(96vw, 1400px);
+  max-width: 96vw;
+  max-height: 96dvh;
+  border-radius: 14px;
+  box-shadow: 0 12px 55px #0006;
+}
+.viewer-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 12px 6px 20px;
+}
+.image-stage {
+  overflow: auto;
+  max-height: 68dvh;
+  background: white;
+  overscroll-behavior: contain;
+}
+.image-stage img {
+  width: auto;
+  max-height: 65dvh;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: auto;
+}
+.image-stage.large img {
+  max-width: none;
+  max-height: none;
+}
+.image-viewer p {
+  padding: 14px 18px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+@media (max-width: 650px) {
+  .library-tabs.three {
+    justify-content: space-between;
+    gap: 4px;
+  }
+  .library-tabs.three small,
+  .library-tabs.three svg {
+    display: none;
+  }
+  .library-tabs.three a {
+    font-size: clamp(13px, 3.8vw, 15px);
+  }
+  .translation-note a:first-of-type {
+    margin-left: 0;
+  }
+}

@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "integra-bd-index",
+    "title": "Acesso a bancos de dados com Go",
+    "question": "Como escolher entre uma consulta, uma transação e uma conexão dedicada em Go?",
+    "source": "https://go.dev/doc/database/",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/index.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-open-handle",
+    "title": "Como abrir um handle para o banco de dados",
+    "question": "O que acontece quando você chama sql.Open e como verificar se o banco aceita a conexão?",
+    "source": "https://go.dev/doc/database/open-handle",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/open-handle.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-querying",
+    "title": "Como consultar dados",
+    "question": "Como ler uma ou várias linhas, lidar com valores nulos e percorrer mais de um conjunto de resultados?",
+    "source": "https://go.dev/doc/database/querying",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/querying.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-change-data",
+    "title": "Como executar instruções SQL que não retornam dados",
+    "question": "Como inserir um álbum e recuperar o ID gerado pelo banco usando Exec?",
+    "source": "https://go.dev/doc/database/change-data",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/change-data.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-prepared-statements",
+    "title": "Como usar prepared statements",
+    "question": "Como preparar uma instrução SQL uma vez e executá-la várias vezes com parâmetros diferentes?",
+    "source": "https://go.dev/doc/database/prepared-statements",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/prepared-statements.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-execute-transactions",
+    "title": "Como executar transações",
+    "question": "Como fazer a baixa de estoque e a criação de um pedido valerem juntas em uma única transação?",
+    "source": "https://go.dev/doc/database/execute-transactions",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/execute-transactions.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-cancel-operations",
+    "title": "Como cancelar operações em andamento",
+    "question": "Como interromper uma consulta quando o tempo acaba ou o cliente fecha a conexão?",
+    "source": "https://go.dev/doc/database/cancel-operations",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/cancel-operations.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-manage-connections",
+    "title": "Como gerenciar conexões",
+    "question": "Quando vale ajustar o pool de conexões de sql.DB ou reservar uma conexão dedicada?",
+    "source": "https://go.dev/doc/database/manage-connections",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/manage-connections.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-bd-sql-injection",
+    "title": "Como evitar o risco de SQL injection",
+    "question": "Por que passar valores como argumentos de Query protege a consulta contra SQL injection?",
+    "source": "https://go.dev/doc/database/sql-injection",
+    "group": "Go e bancos de dados",
+    "file": "doc/database/sql-injection.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  }
+]

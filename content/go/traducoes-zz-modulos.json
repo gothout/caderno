@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "integra-mod-developing",
+    "title": "Como desenvolver e publicar módulos",
+    "question": "Como reunir pacotes em um módulo, publicá-lo e indicar quais versões são compatíveis?",
+    "source": "https://go.dev/doc/modules/developing",
+    "group": "Módulos em Go",
+    "file": "doc/modules/developing.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-layout",
+    "title": "Como organizar um módulo Go",
+    "question": "Onde colocar os arquivos de um pacote, os comandos e a lógica interna do servidor?",
+    "source": "https://go.dev/doc/modules/layout",
+    "group": "Módulos em Go",
+    "file": "doc/modules/layout.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-managing-dependencies",
+    "title": "Como gerenciar dependências",
+    "question": "Como escolher, instalar, atualizar e testar as dependências de um módulo Go?",
+    "source": "https://go.dev/doc/modules/managing-dependencies",
+    "group": "Módulos em Go",
+    "file": "doc/modules/managing-dependencies.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-version-numbers",
+    "title": "Como numerar as versões de um módulo",
+    "question": "O que os números de versão dizem sobre a estabilidade de um módulo e a compatibilidade com seu código?",
+    "source": "https://go.dev/doc/modules/version-numbers",
+    "group": "Módulos em Go",
+    "file": "doc/modules/version-numbers.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-managing-source",
+    "title": "Como gerenciar o código-fonte de um módulo",
+    "question": "Como organizar repositórios, arquivos e tags para que o Go encontre a versão certa do módulo?",
+    "source": "https://go.dev/doc/modules/managing-source",
+    "group": "Módulos em Go",
+    "file": "doc/modules/managing-source.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-release-workflow",
+    "title": "Fluxo de lançamento e versionamento de módulos",
+    "question": "Como sair dos primeiros testes locais e chegar a uma versão estável sem quebrar o código de quem usa o módulo?",
+    "source": "https://go.dev/doc/modules/release-workflow",
+    "group": "Módulos em Go",
+    "file": "doc/modules/release-workflow.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-publishing",
+    "title": "Como publicar um módulo",
+    "question": "Como publicar a versão de um módulo para que outras pessoas consigam baixá-la com go get?",
+    "source": "https://go.dev/doc/modules/publishing",
+    "group": "Módulos em Go",
+    "file": "doc/modules/publishing.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-major-version",
+    "title": "Como desenvolver uma nova versão major",
+    "question": "Quando vale lançar uma versão major e o que muda no caminho do módulo e nas importações?",
+    "source": "https://go.dev/doc/modules/major-version",
+    "group": "Módulos em Go",
+    "file": "doc/modules/major-version.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  },
+  {
+    "slug": "integra-mod-gomod-ref",
+    "title": "Referência do arquivo go.mod",
+    "question": "Como ler o arquivo go.mod e entender o efeito de cada diretiva na compilação e nas dependências?",
+    "source": "https://go.dev/doc/modules/gomod-ref",
+    "group": "Módulos em Go",
+    "file": "doc/modules/gomod-ref.md",
+    "revision": "ab22a67e6e471ae7f2d6dbbf77eb336788cb9673"
+  }
+]
